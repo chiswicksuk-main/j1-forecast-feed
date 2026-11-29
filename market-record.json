@@ -960,6 +960,156 @@
     "p_draw": 0.258,
     "p_away": 0.421
    }
+  },
+  {
+   "round": 17,
+   "site_match_slug": "mito-hollyhock-vs-v-varen-nagasaki-2026-11-29",
+   "home": "Mito HollyHock",
+   "away": "V-Varen Nagasaki",
+   "score": "1-0",
+   "kickoff_utc": "2026-11-29T05:00:00+00:00",
+   "model_issued_utc": "2026-11-28T02:41:25Z",
+   "model_source_commit": "e5eee5407204856dcb2faa8569f35cdf94db9873",
+   "market_captured_utc": "2026-11-29T03:02:54Z",
+   "model_rps": 0.32018900000000006,
+   "market_rps": 0.247601,
+   "model_probabilities": {
+    "p_home": 0.317,
+    "p_draw": 0.266,
+    "p_away": 0.417
+   },
+   "market_probabilities": {
+    "p_home": 0.379,
+    "p_draw": 0.29,
+    "p_away": 0.331
+   },
+   "issue_market_captured_utc": "2026-11-28T00:26:27Z",
+   "issue_market_rps": 0.28010599999999997,
+   "issue_market_probabilities": {
+    "p_home": 0.346,
+    "p_draw": 0.29,
+    "p_away": 0.364
+   }
+  },
+  {
+   "round": 17,
+   "site_match_slug": "yokohama-f-marinos-vs-fc-tokyo-2026-11-29",
+   "home": "Yokohama F. Marinos",
+   "away": "FC Tokyo",
+   "score": "1-1",
+   "kickoff_utc": "2026-11-29T05:00:00+00:00",
+   "model_issued_utc": "2026-11-28T02:41:25Z",
+   "model_source_commit": "e5eee5407204856dcb2faa8569f35cdf94db9873",
+   "market_captured_utc": "2026-11-29T03:02:54Z",
+   "model_rps": 0.13988362737111487,
+   "market_rps": 0.17772250000000003,
+   "model_probabilities": {
+    "p_home": 0.318,
+    "p_draw": 0.259,
+    "p_away": 0.422
+   },
+   "market_probabilities": {
+    "p_home": 0.199,
+    "p_draw": 0.239,
+    "p_away": 0.562
+   },
+   "issue_market_captured_utc": "2026-11-28T00:26:27Z",
+   "issue_market_rps": 0.17316,
+   "issue_market_probabilities": {
+    "p_home": 0.204,
+    "p_draw": 0.244,
+    "p_away": 0.552
+   }
+  },
+  {
+   "round": 17,
+   "site_match_slug": "kawasaki-frontale-vs-gamba-osaka-2026-11-29",
+   "home": "Kawasaki Frontale",
+   "away": "Gamba Osaka",
+   "score": "1-2",
+   "kickoff_utc": "2026-11-29T06:00:00+00:00",
+   "model_issued_utc": "2026-11-28T02:41:25Z",
+   "model_source_commit": "e5eee5407204856dcb2faa8569f35cdf94db9873",
+   "market_captured_utc": "2026-11-29T03:02:54Z",
+   "model_rps": 0.4043605,
+   "market_rps": 0.38870499999999997,
+   "model_probabilities": {
+    "p_home": 0.511,
+    "p_draw": 0.229,
+    "p_away": 0.26
+   },
+   "market_probabilities": {
+    "p_home": 0.493,
+    "p_draw": 0.238,
+    "p_away": 0.269
+   },
+   "issue_market_captured_utc": "2026-11-28T00:26:27Z",
+   "issue_market_rps": 0.3862176784254707,
+   "issue_market_probabilities": {
+    "p_home": 0.491,
+    "p_draw": 0.239,
+    "p_away": 0.271
+   }
+  },
+  {
+   "round": 17,
+   "site_match_slug": "nagoya-grampus-vs-avispa-fukuoka-2026-11-29",
+   "home": "Nagoya Grampus",
+   "away": "Avispa Fukuoka",
+   "score": "1-0",
+   "kickoff_utc": "2026-11-29T06:00:00+00:00",
+   "model_issued_utc": "2026-11-28T02:41:25Z",
+   "model_source_commit": "e5eee5407204856dcb2faa8569f35cdf94db9873",
+   "market_captured_utc": "2026-11-29T03:02:54Z",
+   "model_rps": 0.1760965,
+   "market_rps": 0.13713999999999998,
+   "model_probabilities": {
+    "p_home": 0.468,
+    "p_draw": 0.269,
+    "p_away": 0.263
+   },
+   "market_probabilities": {
+    "p_home": 0.522,
+    "p_draw": 0.264,
+    "p_away": 0.214
+   },
+   "issue_market_captured_utc": "2026-11-28T00:26:27Z",
+   "issue_market_rps": 0.14752979288443827,
+   "issue_market_probabilities": {
+    "p_home": 0.506,
+    "p_draw": 0.27,
+    "p_away": 0.225
+   }
+  },
+  {
+   "round": 17,
+   "site_match_slug": "machida-zelvia-vs-tokyo-verdy-2026-11-29",
+   "home": "Machida Zelvia",
+   "away": "Tokyo Verdy",
+   "score": "4-1",
+   "kickoff_utc": "2026-11-29T07:00:00+00:00",
+   "model_issued_utc": "2026-11-28T02:41:25Z",
+   "model_source_commit": "e5eee5407204856dcb2faa8569f35cdf94db9873",
+   "market_captured_utc": "2026-11-29T03:02:54Z",
+   "model_rps": 0.10105650000000002,
+   "market_rps": 0.08847450000000001,
+   "model_probabilities": {
+    "p_home": 0.583,
+    "p_draw": 0.249,
+    "p_away": 0.168
+   },
+   "market_probabilities": {
+    "p_home": 0.607,
+    "p_draw": 0.243,
+    "p_away": 0.15
+   },
+   "issue_market_captured_utc": "2026-11-28T00:26:27Z",
+   "issue_market_rps": 0.09075400000000002,
+   "issue_market_probabilities": {
+    "p_home": 0.602,
+    "p_draw": 0.246,
+    "p_away": 0.152
+   }
   }
  ]
 }
