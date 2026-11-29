@@ -1,0 +1,291 @@
+{
+ "schema": "jls-j2-forecast-feed/1",
+ "league": "J2",
+ "season": "2026-27",
+ "created_utc": "2026-11-29T10:40:40+00:00",
+ "results_through_jst": "2026-11-29 15:03",
+ "model": "Connected J1/J2 Elo, with home/draw/away probabilities calibrated on earlier regular J2 seasons",
+ "track_record": {
+  "historical": {
+   "matches": 2146,
+   "model_rps": 0.21778440646182942,
+   "baseline_rps": 0.23064824895346367
+  },
+  "current_season": {
+   "matches": 200,
+   "model_rps": 0.22531046319613945,
+   "baseline_rps": 0.23602227353026461
+  },
+  "by_season": [
+   {
+    "season": "2021",
+    "matches": 462,
+    "model_rps": 0.2111297859089936,
+    "baseline_rps": 0.22962134973915543
+   },
+   {
+    "season": "2022",
+    "matches": 462,
+    "model_rps": 0.2239208626592977,
+    "baseline_rps": 0.2294918668617665
+   },
+   {
+    "season": "2023",
+    "matches": 462,
+    "model_rps": 0.2197017655257403,
+    "baseline_rps": 0.22919938152196695
+   },
+   {
+    "season": "2024",
+    "matches": 380,
+    "model_rps": 0.2149832197317989,
+    "baseline_rps": 0.23599990733961862
+   },
+   {
+    "season": "2025",
+    "matches": 380,
+    "model_rps": 0.21888446699357822,
+    "baseline_rps": 0.22971251876921917
+   },
+   {
+    "season": "2026-27",
+    "matches": 200,
+    "model_rps": 0.22531046319613945,
+    "baseline_rps": 0.23602227353026461
+   }
+  ]
+ },
+ "rounds": [
+  {
+   "round": 21,
+   "matches": [
+    {
+     "home": "Tokushima Vortis",
+     "away": "Jubilo Iwata",
+     "home_id": "tokushima_vortis",
+     "away_id": "jubilo_iwata",
+     "date_jst": "2026-12-05",
+     "kickoff_jst": "14:00",
+     "p_home": 0.3599574990049893,
+     "p_draw": 0.2851821778251172,
+     "p_away": 0.3548603231698935
+    },
+    {
+     "home": "Hokkaido Consadole Sapporo",
+     "away": "Albirex Niigata",
+     "home_id": "hokkaido_consadole_sapporo",
+     "away_id": "albirex_niigata",
+     "date_jst": "2026-12-05",
+     "kickoff_jst": "14:00",
+     "p_home": 0.35164442640262594,
+     "p_draw": 0.28514874153037006,
+     "p_away": 0.363206832067004
+    },
+    {
+     "home": "Tochigi City",
+     "away": "Tegevajaro Miyazaki",
+     "home_id": "tochigi_city",
+     "away_id": "tegevajaro_miyazaki",
+     "date_jst": "2026-12-05",
+     "kickoff_jst": "14:00",
+     "p_home": 0.27675380297531826,
+     "p_draw": 0.27621416743886773,
+     "p_away": 0.447032029585814
+    },
+    {
+     "home": "Yokohama FC",
+     "away": "Vanraure Hachinohe",
+     "home_id": "yokohama_fc",
+     "away_id": "vanraure_hachinohe",
+     "date_jst": "2026-12-05",
+     "kickoff_jst": "14:00",
+     "p_home": 0.6346444863596736,
+     "p_draw": 0.21418954218481662,
+     "p_away": 0.1511659714555098
+    },
+    {
+     "home": "Ventforet Kofu",
+     "away": "Sagan Tosu",
+     "home_id": "ventforet_kofu",
+     "away_id": "sagan_tosu",
+     "date_jst": "2026-12-05",
+     "kickoff_jst": "14:00",
+     "p_home": 0.22831046770066699,
+     "p_draw": 0.2605452033912514,
+     "p_away": 0.5111443289080816
+    },
+    {
+     "home": "Fujieda MYFC",
+     "away": "Blaublitz Akita",
+     "home_id": "fujieda_myfc",
+     "away_id": "blaublitz_akita",
+     "date_jst": "2026-12-05",
+     "kickoff_jst": "14:00",
+     "p_home": 0.34415432727503226,
+     "p_draw": 0.28496857184555136,
+     "p_away": 0.3708771008794164
+    },
+    {
+     "home": "Montedio Yamagata",
+     "away": "Iwaki FC",
+     "home_id": "montedio_yamagata",
+     "away_id": "iwaki_fc",
+     "date_jst": "2026-12-06",
+     "kickoff_jst": "13:00",
+     "p_home": 0.33608517412224836,
+     "p_draw": 0.28461047903356246,
+     "p_away": 0.3793043468441892
+    },
+    {
+     "home": "Vegalta Sendai",
+     "away": "Shonan Bellmare",
+     "home_id": "vegalta_sendai",
+     "away_id": "shonan_bellmare",
+     "date_jst": "2026-12-06",
+     "kickoff_jst": "14:00",
+     "p_home": 0.4378276371470783,
+     "p_draw": 0.2778880203232031,
+     "p_away": 0.2842843425297186
+    },
+    {
+     "home": "Kataller Toyama",
+     "away": "RB Omiya Ardija",
+     "home_id": "kataller_toyama",
+     "away_id": "omiya_ardija",
+     "date_jst": "2026-12-06",
+     "kickoff_jst": "14:00",
+     "p_home": 0.36664277196904016,
+     "p_draw": 0.2850854752725394,
+     "p_away": 0.3482717527584204
+    },
+    {
+     "home": "FC Imabari",
+     "away": "Oita Trinita",
+     "home_id": "fc_imabari",
+     "away_id": "oita_trinita",
+     "date_jst": "2026-12-06",
+     "kickoff_jst": "15:00",
+     "p_home": 0.3542498362102017,
+     "p_draw": 0.28517783396049456,
+     "p_away": 0.36057232982930376
+    }
+   ]
+  },
+  {
+   "round": 22,
+   "matches": [
+    {
+     "home": "Ventforet Kofu",
+     "away": "Blaublitz Akita",
+     "home_id": "ventforet_kofu",
+     "away_id": "blaublitz_akita",
+     "date_jst": "2026-12-12",
+     "kickoff_jst": "13:30",
+     "p_home": 0.26565393884628885,
+     "p_draw": 0.27339271716368907,
+     "p_away": 0.4609533439900221
+    },
+    {
+     "home": "Hokkaido Consadole Sapporo",
+     "away": "Kataller Toyama",
+     "home_id": "hokkaido_consadole_sapporo",
+     "away_id": "kataller_toyama",
+     "date_jst": "2026-12-12",
+     "kickoff_jst": "13:45",
+     "p_home": 0.4012761211804595,
+     "p_draw": 0.282923724482749,
+     "p_away": 0.3158001543367915
+    },
+    {
+     "home": "Oita Trinita",
+     "away": "Tegevajaro Miyazaki",
+     "home_id": "oita_trinita",
+     "away_id": "tegevajaro_miyazaki",
+     "date_jst": "2026-12-12",
+     "kickoff_jst": "14:00",
+     "p_home": 0.3192690556193316,
+     "p_draw": 0.2832945324739808,
+     "p_away": 0.3974364119066876
+    },
+    {
+     "home": "RB Omiya Ardija",
+     "away": "Vegalta Sendai",
+     "home_id": "omiya_ardija",
+     "away_id": "vegalta_sendai",
+     "date_jst": "2026-12-12",
+     "kickoff_jst": "14:00",
+     "p_home": 0.3200815219177071,
+     "p_draw": 0.2833763675159587,
+     "p_away": 0.3965421105663342
+    },
+    {
+     "home": "Fujieda MYFC",
+     "away": "Tochigi City",
+     "home_id": "fujieda_myfc",
+     "away_id": "tochigi_city",
+     "date_jst": "2026-12-12",
+     "kickoff_jst": "14:00",
+     "p_home": 0.4518673196449179,
+     "p_draw": 0.2752731246201602,
+     "p_away": 0.27285955573492193
+    },
+    {
+     "home": "Sagan Tosu",
+     "away": "Yokohama FC",
+     "home_id": "sagan_tosu",
+     "away_id": "yokohama_fc",
+     "date_jst": "2026-12-12",
+     "kickoff_jst": "14:00",
+     "p_home": 0.312994373033191,
+     "p_draw": 0.28259818977947776,
+     "p_away": 0.40440743718733124
+    },
+    {
+     "home": "Iwaki FC",
+     "away": "Tokushima Vortis",
+     "home_id": "iwaki_fc",
+     "away_id": "tokushima_vortis",
+     "date_jst": "2026-12-12",
+     "kickoff_jst": "15:00",
+     "p_home": 0.38819111481199475,
+     "p_draw": 0.284056651332704,
+     "p_away": 0.3277522338553012
+    },
+    {
+     "home": "Montedio Yamagata",
+     "away": "Vanraure Hachinohe",
+     "home_id": "montedio_yamagata",
+     "away_id": "vanraure_hachinohe",
+     "date_jst": "2026-12-13",
+     "kickoff_jst": "13:00",
+     "p_home": 0.4778968326388282,
+     "p_draw": 0.2695083723479776,
+     "p_away": 0.2525947950131942
+    },
+    {
+     "home": "Shonan Bellmare",
+     "away": "FC Imabari",
+     "home_id": "shonan_bellmare",
+     "away_id": "fc_imabari",
+     "date_jst": "2026-12-13",
+     "kickoff_jst": "14:00",
+     "p_home": 0.57760218241594,
+     "p_draw": 0.23790940991221368,
+     "p_away": 0.18448840767184635
+    },
+    {
+     "home": "Jubilo Iwata",
+     "away": "Albirex Niigata",
+     "home_id": "jubilo_iwata",
+     "away_id": "albirex_niigata",
+     "date_jst": "2026-12-13",
+     "kickoff_jst": "14:00",
+     "p_home": 0.37794138950790523,
+     "p_draw": 0.28467955750826535,
+     "p_away": 0.3373790529838294
+    }
+   ]
+  }
+ ],
+ "credit": "J League Scout forecasts. Official J.League results via mokekuma-git/JLeague_Matches-Bar_Graph and k-addtimes/jleague_open_data."
+}
