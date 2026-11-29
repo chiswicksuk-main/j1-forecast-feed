@@ -1,6 +1,6 @@
 {
  "schema": "jls-forecast-feed/1",
- "created_utc": "2026-11-29T00:26:01Z",
+ "created_utc": "2026-11-29T00:39:27Z",
  "data_through_jst": "2026-11-28 16:03",
  "model": {
   "name": "J League Scout forecaster",
@@ -199,14 +199,14 @@
   "method": "Latest eligible snapshot strictly before each fixture's kick-off; average bookmaker implied probabilities with the margin removed proportionally."
  },
  "status": {
-  "model_run_utc": "2026-11-29T00:26:01Z",
-  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/46206221810",
+  "model_run_utc": "2026-11-29T00:39:27Z",
+  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/46207253660",
   "odds_fetched_utc": "2026-11-28T21:44:17Z",
   "odds_note": null,
   "team_news_sync": {
-   "run_utc": "2026-11-28T10:24:10Z",
-   "result": "skipped: next match in 18 days",
-   "round": 16,
+   "run_utc": "2026-11-29T00:35:43Z",
+   "result": "ok",
+   "round": 17,
    "error": null
   },
   "adjustment_warnings": []
@@ -3539,16 +3539,16 @@
      "kickoff_jst": "14:00",
      "venue_ja": "水戸信ス",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.318,
-     "p_draw": 0.266,
-     "p_away": 0.416,
+     "p_home": 0.333,
+     "p_draw": 0.267,
+     "p_away": 0.399,
      "lean": "Open game",
-     "home_xg": 1.16,
-     "away_xg": 1.37,
-     "home_clean_sheet": 0.254,
-     "away_clean_sheet": 0.313,
-     "p_over_2_5": 0.465,
-     "p_btts": 0.513,
+     "home_xg": 1.2,
+     "away_xg": 1.33,
+     "home_clean_sheet": 0.263,
+     "away_clean_sheet": 0.302,
+     "p_over_2_5": 0.464,
+     "p_btts": 0.514,
      "likely_scores": [
       {
        "score": "1-1",
@@ -3560,12 +3560,12 @@
       },
       {
        "score": "1-0",
-       "p": 0.09
+       "p": 0.1
       }
      ],
      "p_home_range80": [
-      0.283,
-      0.36
+      0.298,
+      0.376
      ],
      "confidence": "higher",
      "results_only": {
@@ -3573,16 +3573,25 @@
       "p_draw": 0.266,
       "p_away": 0.416
      },
-     "adjustments": [],
+     "adjustments": [
+      {
+       "side": "away",
+       "team_id": "v_varen_nagasaki",
+       "elo": -5.0,
+       "category": "team_news",
+       "reason": "Campbell Norman out",
+       "source": "official: https://www.jleague.jp/news/article/35474/"
+      }
+     ],
      "market": {
       "p_home": 0.352,
       "p_draw": 0.291,
       "p_away": 0.356,
       "p_over_2_5": 0.461,
       "model_minus_market": {
-       "home": -0.035,
-       "draw": -0.025,
-       "away": 0.06
+       "home": -0.019,
+       "draw": -0.024,
+       "away": 0.043
       },
       "best_price": {
        "home": {
@@ -3685,20 +3694,20 @@
      "kickoff_jst": "15:00",
      "venue_ja": "U等々力",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.511,
-     "p_draw": 0.23,
-     "p_away": 0.259,
+     "p_home": 0.547,
+     "p_draw": 0.219,
+     "p_away": 0.234,
      "lean": "Lean Kawasaki Frontale",
-     "home_xg": 1.82,
-     "away_xg": 1.24,
-     "home_clean_sheet": 0.29,
-     "away_clean_sheet": 0.162,
-     "p_over_2_5": 0.59,
-     "p_btts": 0.595,
+     "home_xg": 1.96,
+     "away_xg": 1.22,
+     "home_clean_sheet": 0.297,
+     "away_clean_sheet": 0.141,
+     "p_over_2_5": 0.615,
+     "p_btts": 0.604,
      "likely_scores": [
       {
        "score": "1-1",
-       "p": 0.11
+       "p": 0.1
       },
       {
        "score": "2-1",
@@ -3706,12 +3715,12 @@
       },
       {
        "score": "1-0",
-       "p": 0.09
+       "p": 0.08
       }
      ],
      "p_home_range80": [
-      0.469,
-      0.558
+      0.505,
+      0.594
      ],
      "confidence": "medium",
      "results_only": {
@@ -3727,6 +3736,14 @@
        "category": "acl_congestion",
        "reason": "ACL Elite match 4 days earlier (H v Port FC; rotation not recorded)",
        "source": "reference/acl_2026_27.csv; base effect src/audit/acl_effect.py, bands D-035"
+      },
+      {
+       "side": "away",
+       "team_id": "gamba_osaka",
+       "elo": -10.0,
+       "category": "team_news",
+       "reason": "Hatsuse Ryo out",
+       "source": "official: https://data.j-league.or.jp/SFIN03/"
       }
      ],
      "market": {
@@ -3735,9 +3752,9 @@
       "p_away": 0.269,
       "p_over_2_5": 0.623,
       "model_minus_market": {
-       "home": 0.019,
-       "draw": -0.008,
-       "away": -0.01
+       "home": 0.054,
+       "draw": -0.019,
+       "away": -0.035
       },
       "best_price": {
        "home": {
@@ -3767,16 +3784,16 @@
      "kickoff_jst": "16:00",
      "venue_ja": "Gスタ",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.583,
-     "p_draw": 0.249,
-     "p_away": 0.168,
+     "p_home": 0.617,
+     "p_draw": 0.236,
+     "p_away": 0.148,
      "lean": "Strong lean Machida Zelvia",
-     "home_xg": 1.59,
-     "away_xg": 0.72,
-     "home_clean_sheet": 0.486,
-     "away_clean_sheet": 0.203,
-     "p_over_2_5": 0.408,
-     "p_btts": 0.41,
+     "home_xg": 1.7,
+     "away_xg": 0.69,
+     "home_clean_sheet": 0.503,
+     "away_clean_sheet": 0.184,
+     "p_over_2_5": 0.426,
+     "p_btts": 0.405,
      "likely_scores": [
       {
        "score": "1-0",
@@ -3792,8 +3809,8 @@
       }
      ],
      "p_home_range80": [
-      0.545,
-      0.625
+      0.58,
+      0.658
      ],
      "confidence": "higher",
      "results_only": {
@@ -3809,6 +3826,14 @@
        "category": "acl_congestion",
        "reason": "ACL Two match 3 days earlier (A v Preah Khan Reach Svay Rieng; rotation not recorded, 4,378 km away trip)",
        "source": "reference/acl_2026_27.csv; base effect src/audit/acl_effect.py, bands D-035"
+      },
+      {
+       "side": "away",
+       "team_id": "tokyo_verdy",
+       "elo": -10.0,
+       "category": "team_news",
+       "reason": "Arai Yuta out",
+       "source": "official: https://www.jleague.jp/news/article/35474/"
       }
      ],
      "market": {
@@ -3817,9 +3842,9 @@
       "p_away": 0.15,
       "p_over_2_5": 0.443,
       "model_minus_market": {
-       "home": -0.023,
-       "draw": 0.006,
-       "away": 0.017
+       "home": 0.011,
+       "draw": -0.008,
+       "away": -0.002
       },
       "best_price": {
        "home": {
