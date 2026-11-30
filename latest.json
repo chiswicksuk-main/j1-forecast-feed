@@ -1,6 +1,6 @@
 {
  "schema": "jls-forecast-feed/1",
- "created_utc": "2026-11-30T06:25:04Z",
+ "created_utc": "2026-11-30T12:24:56Z",
  "data_through_jst": "2026-11-29 16:03",
  "model": {
   "name": "J League Scout forecaster",
@@ -189,28 +189,22 @@
  "market_odds": {
   "available": true,
   "source": "The Odds API",
-  "fetched_utc": "2026-11-29T03:02:54Z",
+  "fetched_utc": "2026-11-30T12:24:45Z",
   "regions": "eu",
-  "events_in_snapshot": 6,
-  "matched_fixtures": 1,
+  "events_in_snapshot": 10,
+  "matched_fixtures": 10,
   "unmatched_names": [],
-  "events_not_on_card": [
-   "Yokohama F Marinos vs FC Tokyo (2026-11-29 14:00 JST)",
-   "Mito HollyHock vs V-Varen Nagasaki (2026-11-29 14:00 JST)",
-   "Nagoya Grampus vs Avispa Fukuoka (2026-11-29 15:00 JST)",
-   "Kawasaki Frontale vs Gamba Osaka (2026-11-29 15:00 JST)",
-   "FC Machida Zelvia vs Tokyo Verdy (2026-11-29 16:00 JST)"
-  ],
-  "quota_remaining": "386",
+  "events_not_on_card": [],
+  "quota_remaining": "384",
   "method": "Latest eligible snapshot strictly before each fixture's kick-off; average bookmaker implied probabilities with the margin removed proportionally."
  },
  "status": {
-  "model_run_utc": "2026-11-30T06:25:04Z",
-  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/46366076657",
-  "odds_fetched_utc": "2026-11-29T03:02:54Z",
+  "model_run_utc": "2026-11-30T12:24:56Z",
+  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/46418297211",
+  "odds_fetched_utc": "2026-11-30T12:24:45Z",
   "odds_note": null,
   "team_news_sync": {
-   "run_utc": "2026-11-30T05:23:55Z",
+   "run_utc": "2026-11-30T10:24:09Z",
    "result": "skipped: next match in 4 days",
    "round": 18,
    "error": null
@@ -3507,7 +3501,33 @@
       "p_away": 0.242
      },
      "adjustments": [],
-     "market": null
+     "market": {
+      "p_home": 0.557,
+      "p_draw": 0.226,
+      "p_away": 0.217,
+      "p_over_2_5": 0.619,
+      "model_minus_market": {
+       "home": -0.033,
+       "draw": 0.008,
+       "away": 0.025
+      },
+      "best_price": {
+       "home": {
+        "price": 1.7,
+        "bookmaker": "LeoVegas (SE)"
+       },
+       "draw": {
+        "price": 4.31,
+        "bookmaker": "Pinnacle"
+       },
+       "away": {
+        "price": 4.51,
+        "bookmaker": "1xBet"
+       }
+      },
+      "bookmakers": 18,
+      "fetched_utc": "2026-11-30T12:24:45Z"
+     }
     },
     {
      "site_match_slug": "jef-united-chiba-vs-kashima-antlers-2026-12-05",
@@ -3564,18 +3584,18 @@
       }
      ],
      "market": {
-      "p_home": 0.186,
-      "p_draw": 0.238,
-      "p_away": 0.576,
-      "p_over_2_5": 0.531,
+      "p_home": 0.188,
+      "p_draw": 0.24,
+      "p_away": 0.573,
+      "p_over_2_5": 0.533,
       "model_minus_market": {
-       "home": 0.034,
-       "draw": 0.004,
-       "away": -0.038
+       "home": 0.032,
+       "draw": 0.003,
+       "away": -0.035
       },
       "best_price": {
        "home": {
-        "price": 5.5,
+        "price": 5.25,
         "bookmaker": "Coolbet"
        },
        "draw": {
@@ -3583,12 +3603,12 @@
         "bookmaker": "1xBet"
        },
        "away": {
-        "price": 1.64,
-        "bookmaker": "Pinnacle"
+        "price": 1.65,
+        "bookmaker": "Coolbet"
        }
       },
-      "bookmakers": 13,
-      "fetched_utc": "2026-11-29T03:02:54Z"
+      "bookmakers": 18,
+      "fetched_utc": "2026-11-30T12:24:45Z"
      }
     },
     {
@@ -3645,7 +3665,33 @@
        "source": "reference/acl_2026_27.csv; base effect src/audit/acl_effect.py, bands D-035"
       }
      ],
-     "market": null
+     "market": {
+      "p_home": 0.346,
+      "p_draw": 0.298,
+      "p_away": 0.356,
+      "p_over_2_5": 0.424,
+      "model_minus_market": {
+       "home": -0.008,
+       "draw": -0.019,
+       "away": 0.027
+      },
+      "best_price": {
+       "home": {
+        "price": 2.75,
+        "bookmaker": "Coolbet"
+       },
+       "draw": {
+        "price": 3.27,
+        "bookmaker": "1xBet"
+       },
+       "away": {
+        "price": 2.72,
+        "bookmaker": "Pinnacle"
+       }
+      },
+      "bookmakers": 18,
+      "fetched_utc": "2026-11-30T12:24:45Z"
+     }
     },
     {
      "site_match_slug": "urawa-red-diamonds-vs-nagoya-grampus-2026-12-05",
@@ -3692,7 +3738,33 @@
       "p_away": 0.293
      },
      "adjustments": [],
-     "market": null
+     "market": {
+      "p_home": 0.437,
+      "p_draw": 0.259,
+      "p_away": 0.305,
+      "p_over_2_5": 0.568,
+      "model_minus_market": {
+       "home": 0.01,
+       "draw": 0.001,
+       "away": -0.011
+      },
+      "best_price": {
+       "home": {
+        "price": 2.22,
+        "bookmaker": "Pinnacle"
+       },
+       "draw": {
+        "price": 3.75,
+        "bookmaker": "Coolbet"
+       },
+       "away": {
+        "price": 3.35,
+        "bookmaker": "Unibet (SE)"
+       }
+      },
+      "bookmakers": 18,
+      "fetched_utc": "2026-11-30T12:24:45Z"
+     }
     },
     {
      "site_match_slug": "v-varen-nagasaki-vs-shimizu-s-pulse-2026-12-05",
@@ -3739,7 +3811,33 @@
       "p_away": 0.306
      },
      "adjustments": [],
-     "market": null
+     "market": {
+      "p_home": 0.346,
+      "p_draw": 0.292,
+      "p_away": 0.362,
+      "p_over_2_5": 0.458,
+      "model_minus_market": {
+       "home": 0.077,
+       "draw": -0.022,
+       "away": -0.055
+      },
+      "best_price": {
+       "home": {
+        "price": 2.82,
+        "bookmaker": "Pinnacle"
+       },
+       "draw": {
+        "price": 3.39,
+        "bookmaker": "1xBet"
+       },
+       "away": {
+        "price": 2.65,
+        "bookmaker": "Coolbet"
+       }
+      },
+      "bookmakers": 18,
+      "fetched_utc": "2026-11-30T12:24:45Z"
+     }
     },
     {
      "site_match_slug": "cerezo-osaka-vs-mito-hollyhock-2026-12-05",
@@ -3786,7 +3884,33 @@
       "p_away": 0.215
      },
      "adjustments": [],
-     "market": null
+     "market": {
+      "p_home": 0.523,
+      "p_draw": 0.246,
+      "p_away": 0.23,
+      "p_over_2_5": 0.541,
+      "model_minus_market": {
+       "home": 0.026,
+       "draw": -0.011,
+       "away": -0.015
+      },
+      "best_price": {
+       "home": {
+        "price": 1.84,
+        "bookmaker": "1xBet"
+       },
+       "draw": {
+        "price": 3.93,
+        "bookmaker": "Pinnacle"
+       },
+       "away": {
+        "price": 4.5,
+        "bookmaker": "LeoVegas (SE)"
+       }
+      },
+      "bookmakers": 18,
+      "fetched_utc": "2026-11-30T12:24:45Z"
+     }
     },
     {
      "site_match_slug": "sanfrecce-hiroshima-vs-vissel-kobe-2026-12-06",
@@ -3833,7 +3957,33 @@
       "p_away": 0.291
      },
      "adjustments": [],
-     "market": null
+     "market": {
+      "p_home": 0.497,
+      "p_draw": 0.247,
+      "p_away": 0.256,
+      "p_over_2_5": 0.574,
+      "model_minus_market": {
+       "home": -0.059,
+       "draw": 0.023,
+       "away": 0.036
+      },
+      "best_price": {
+       "home": {
+        "price": 1.93,
+        "bookmaker": "Pinnacle"
+       },
+       "draw": {
+        "price": 3.91,
+        "bookmaker": "Pinnacle"
+       },
+       "away": {
+        "price": 3.88,
+        "bookmaker": "1xBet"
+       }
+      },
+      "bookmakers": 14,
+      "fetched_utc": "2026-11-30T12:24:45Z"
+     }
     },
     {
      "site_match_slug": "gamba-osaka-vs-yokohama-f-marinos-2026-12-06",
@@ -3889,7 +4039,33 @@
        "source": "reference/acl_2026_27.csv; base effect src/audit/acl_effect.py, bands D-035"
       }
      ],
-     "market": null
+     "market": {
+      "p_home": 0.423,
+      "p_draw": 0.266,
+      "p_away": 0.311,
+      "p_over_2_5": 0.573,
+      "model_minus_market": {
+       "home": -0.084,
+       "draw": -0.011,
+       "away": 0.094
+      },
+      "best_price": {
+       "home": {
+        "price": 2.24,
+        "bookmaker": "Pinnacle"
+       },
+       "draw": {
+        "price": 3.73,
+        "bookmaker": "1xBet"
+       },
+       "away": {
+        "price": 3.11,
+        "bookmaker": "Pinnacle"
+       }
+      },
+      "bookmakers": 14,
+      "fetched_utc": "2026-11-30T12:24:45Z"
+     }
     },
     {
      "site_match_slug": "kashiwa-reysol-vs-avispa-fukuoka-2026-12-06",
@@ -3936,7 +4112,33 @@
       "p_away": 0.172
      },
      "adjustments": [],
-     "market": null
+     "market": {
+      "p_home": 0.608,
+      "p_draw": 0.23,
+      "p_away": 0.161,
+      "p_over_2_5": 0.507,
+      "model_minus_market": {
+       "home": -0.015,
+       "draw": 0.004,
+       "away": 0.011
+      },
+      "best_price": {
+       "home": {
+        "price": 1.56,
+        "bookmaker": "1xBet"
+       },
+       "draw": {
+        "price": 4.2,
+        "bookmaker": "Coolbet"
+       },
+       "away": {
+        "price": 6.5,
+        "bookmaker": "Coolbet"
+       }
+      },
+      "bookmakers": 14,
+      "fetched_utc": "2026-11-30T12:24:45Z"
+     }
     },
     {
      "site_match_slug": "machida-zelvia-vs-fagiano-okayama-2026-12-06",
@@ -3992,7 +4194,33 @@
        "source": "reference/acl_2026_27.csv; base effect src/audit/acl_effect.py, bands D-035"
       }
      ],
-     "market": null
+     "market": {
+      "p_home": 0.511,
+      "p_draw": 0.268,
+      "p_away": 0.221,
+      "p_over_2_5": 0.491,
+      "model_minus_market": {
+       "home": 0.048,
+       "draw": -0.017,
+       "away": -0.032
+      },
+      "best_price": {
+       "home": {
+        "price": 1.87,
+        "bookmaker": "1xBet"
+       },
+       "draw": {
+        "price": 3.67,
+        "bookmaker": "1xBet"
+       },
+       "away": {
+        "price": 4.43,
+        "bookmaker": "Pinnacle"
+       }
+      },
+      "bookmakers": 13,
+      "fetched_utc": "2026-11-30T12:24:45Z"
+     }
     }
    ]
   },
