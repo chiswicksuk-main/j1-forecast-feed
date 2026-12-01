@@ -1,6 +1,6 @@
 {
  "schema": "jls-forecast-feed/1",
- "created_utc": "2026-11-30T12:24:56Z",
+ "created_utc": "2026-12-01T06:48:49Z",
  "data_through_jst": "2026-11-29 16:03",
  "model": {
   "name": "J League Scout forecaster",
@@ -189,25 +189,25 @@
  "market_odds": {
   "available": true,
   "source": "The Odds API",
-  "fetched_utc": "2026-11-30T12:24:45Z",
+  "fetched_utc": "2026-12-01T06:48:35Z",
   "regions": "eu",
   "events_in_snapshot": 10,
   "matched_fixtures": 10,
   "unmatched_names": [],
   "events_not_on_card": [],
-  "quota_remaining": "384",
+  "quota_remaining": "498",
   "method": "Latest eligible snapshot strictly before each fixture's kick-off; average bookmaker implied probabilities with the margin removed proportionally."
  },
  "status": {
-  "model_run_utc": "2026-11-30T12:24:56Z",
-  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/46418297211",
-  "odds_fetched_utc": "2026-11-30T12:24:45Z",
+  "model_run_utc": "2026-12-01T06:48:49Z",
+  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/46593251275",
+  "odds_fetched_utc": "2026-12-01T06:48:35Z",
   "odds_note": null,
   "team_news_sync": {
-   "run_utc": "2026-11-30T10:24:09Z",
-   "result": "skipped: next match in 4 days",
+   "run_utc": "2026-12-01T05:24:00Z",
+   "result": "error",
    "round": 18,
-   "error": null
+   "error": "ValueError: GW tab parsed to only 0 player rows (expected about 600): check the saved ranges"
   },
   "adjustment_warnings": []
  },
@@ -3234,10 +3234,10 @@
     "team": "Avispa Fukuoka",
     "team_slug": "avispa-fukuoka",
     "points": 8,
-    "projected_points": 32.1,
+    "projected_points": 32.0,
     "p_title": 0.0,
     "p_top3": 0.0,
-    "p_relegation": 0.778
+    "p_relegation": 0.7809
    },
    {
     "after_round": 15,
@@ -3247,7 +3247,7 @@
     "projected_points": 47.2,
     "p_title": 0.0,
     "p_top3": 0.0006,
-    "p_relegation": 0.0519
+    "p_relegation": 0.0539
    },
    {
     "after_round": 15,
@@ -3255,8 +3255,8 @@
     "team_slug": "fc-tokyo",
     "points": 36,
     "projected_points": 75.5,
-    "p_title": 0.4746,
-    "p_top3": 0.8529,
+    "p_title": 0.4734,
+    "p_top3": 0.8504,
     "p_relegation": 0.0
    },
    {
@@ -3267,7 +3267,7 @@
     "projected_points": 47.5,
     "p_title": 0.0,
     "p_top3": 0.0004,
-    "p_relegation": 0.0378
+    "p_relegation": 0.0392
    },
    {
     "after_round": 15,
@@ -3277,7 +3277,7 @@
     "projected_points": 42.3,
     "p_title": 0.0,
     "p_top3": 0.0,
-    "p_relegation": 0.1724
+    "p_relegation": 0.1754
    },
    {
     "after_round": 15,
@@ -3287,16 +3287,16 @@
     "projected_points": 39.8,
     "p_title": 0.0,
     "p_top3": 0.0,
-    "p_relegation": 0.3095
+    "p_relegation": 0.3075
    },
    {
     "after_round": 15,
     "team": "Kashima Antlers",
     "team_slug": "kashima-antlers",
     "points": 24,
-    "projected_points": 64.1,
-    "p_title": 0.0264,
-    "p_top3": 0.1902,
+    "projected_points": 64.0,
+    "p_title": 0.0252,
+    "p_top3": 0.1894,
     "p_relegation": 0.0
    },
    {
@@ -3305,8 +3305,8 @@
     "team_slug": "kashiwa-reysol",
     "points": 31,
     "projected_points": 67.3,
-    "p_title": 0.0669,
-    "p_top3": 0.346,
+    "p_title": 0.0654,
+    "p_top3": 0.3475,
     "p_relegation": 0.0
    },
    {
@@ -3315,9 +3315,9 @@
     "team_slug": "kawasaki-frontale",
     "points": 25,
     "projected_points": 58.6,
-    "p_title": 0.0039,
-    "p_top3": 0.046,
-    "p_relegation": 0.0002
+    "p_title": 0.004,
+    "p_top3": 0.0471,
+    "p_relegation": 0.0005
    },
    {
     "after_round": 15,
@@ -3326,7 +3326,7 @@
     "points": 19,
     "projected_points": 50.5,
     "p_title": 0.0001,
-    "p_top3": 0.0022,
+    "p_top3": 0.0025,
     "p_relegation": 0.0158
    },
    {
@@ -3335,8 +3335,8 @@
     "team_slug": "machida-zelvia",
     "points": 30,
     "projected_points": 70.1,
-    "p_title": 0.143,
-    "p_top3": 0.5674,
+    "p_title": 0.1442,
+    "p_top3": 0.5675,
     "p_relegation": 0.0
    },
    {
@@ -3347,7 +3347,7 @@
     "projected_points": 33.4,
     "p_title": 0.0,
     "p_top3": 0.0,
-    "p_relegation": 0.7383
+    "p_relegation": 0.734
    },
    {
     "after_round": 15,
@@ -3356,8 +3356,8 @@
     "points": 15,
     "projected_points": 44.5,
     "p_title": 0.0,
-    "p_top3": 0.0,
-    "p_relegation": 0.1081
+    "p_top3": 0.0002,
+    "p_relegation": 0.1052
    },
    {
     "after_round": 15,
@@ -3365,8 +3365,8 @@
     "team_slug": "sanfrecce-hiroshima",
     "points": 31,
     "projected_points": 72.2,
-    "p_title": 0.2431,
-    "p_top3": 0.699,
+    "p_title": 0.246,
+    "p_top3": 0.7006,
     "p_relegation": 0.0
    },
    {
@@ -3377,7 +3377,7 @@
     "projected_points": 40.3,
     "p_title": 0.0,
     "p_top3": 0.0,
-    "p_relegation": 0.2947
+    "p_relegation": 0.293
    },
    {
     "after_round": 15,
@@ -3387,17 +3387,17 @@
     "projected_points": 40.1,
     "p_title": 0.0,
     "p_top3": 0.0,
-    "p_relegation": 0.2943
+    "p_relegation": 0.2901
    },
    {
     "after_round": 15,
     "team": "Urawa Red Diamonds",
     "team_slug": "urawa-red-diamonds",
     "points": 22,
-    "projected_points": 54.5,
-    "p_title": 0.0007,
-    "p_top3": 0.0112,
-    "p_relegation": 0.0032
+    "projected_points": 54.6,
+    "p_title": 0.0008,
+    "p_top3": 0.0103,
+    "p_relegation": 0.0033
    },
    {
     "after_round": 15,
@@ -3407,7 +3407,7 @@
     "projected_points": 41.7,
     "p_title": 0.0,
     "p_top3": 0.0,
-    "p_relegation": 0.195
+    "p_relegation": 0.2003
    },
    {
     "after_round": 15,
@@ -3415,8 +3415,8 @@
     "team_slug": "vissel-kobe",
     "points": 27,
     "projected_points": 65.6,
-    "p_title": 0.0394,
-    "p_top3": 0.2589,
+    "p_title": 0.0393,
+    "p_top3": 0.2594,
     "p_relegation": 0.0
    },
    {
@@ -3425,9 +3425,9 @@
     "team_slug": "yokohama-f-marinos",
     "points": 23,
     "projected_points": 56.6,
-    "p_title": 0.0018,
-    "p_top3": 0.0252,
-    "p_relegation": 0.0007
+    "p_title": 0.0016,
+    "p_top3": 0.0241,
+    "p_relegation": 0.0008
    }
   ]
  },
@@ -3502,14 +3502,14 @@
      },
      "adjustments": [],
      "market": {
-      "p_home": 0.557,
-      "p_draw": 0.226,
-      "p_away": 0.217,
-      "p_over_2_5": 0.619,
+      "p_home": 0.556,
+      "p_draw": 0.228,
+      "p_away": 0.216,
+      "p_over_2_5": 0.615,
       "model_minus_market": {
-       "home": -0.033,
-       "draw": 0.008,
-       "away": 0.025
+       "home": -0.032,
+       "draw": 0.006,
+       "away": 0.026
       },
       "best_price": {
        "home": {
@@ -3521,12 +3521,12 @@
         "bookmaker": "Pinnacle"
        },
        "away": {
-        "price": 4.51,
-        "bookmaker": "1xBet"
+        "price": 4.75,
+        "bookmaker": "Coolbet"
        }
       },
-      "bookmakers": 18,
-      "fetched_utc": "2026-11-30T12:24:45Z"
+      "bookmakers": 19,
+      "fetched_utc": "2026-12-01T06:48:35Z"
      }
     },
     {
@@ -3585,13 +3585,13 @@
      ],
      "market": {
       "p_home": 0.188,
-      "p_draw": 0.24,
-      "p_away": 0.573,
+      "p_draw": 0.242,
+      "p_away": 0.57,
       "p_over_2_5": 0.533,
       "model_minus_market": {
        "home": 0.032,
-       "draw": 0.003,
-       "away": -0.035
+       "draw": 0.001,
+       "away": -0.032
       },
       "best_price": {
        "home": {
@@ -3608,7 +3608,7 @@
        }
       },
       "bookmakers": 18,
-      "fetched_utc": "2026-11-30T12:24:45Z"
+      "fetched_utc": "2026-12-01T06:48:35Z"
      }
     },
     {
@@ -3666,14 +3666,14 @@
       }
      ],
      "market": {
-      "p_home": 0.346,
-      "p_draw": 0.298,
-      "p_away": 0.356,
+      "p_home": 0.351,
+      "p_draw": 0.297,
+      "p_away": 0.352,
       "p_over_2_5": 0.424,
       "model_minus_market": {
-       "home": -0.008,
-       "draw": -0.019,
-       "away": 0.027
+       "home": -0.013,
+       "draw": -0.018,
+       "away": 0.031
       },
       "best_price": {
        "home": {
@@ -3685,12 +3685,12 @@
         "bookmaker": "1xBet"
        },
        "away": {
-        "price": 2.72,
+        "price": 2.71,
         "bookmaker": "Pinnacle"
        }
       },
       "bookmakers": 18,
-      "fetched_utc": "2026-11-30T12:24:45Z"
+      "fetched_utc": "2026-12-01T06:48:35Z"
      }
     },
     {
@@ -3739,14 +3739,14 @@
      },
      "adjustments": [],
      "market": {
-      "p_home": 0.437,
-      "p_draw": 0.259,
-      "p_away": 0.305,
+      "p_home": 0.442,
+      "p_draw": 0.261,
+      "p_away": 0.298,
       "p_over_2_5": 0.568,
       "model_minus_market": {
-       "home": 0.01,
-       "draw": 0.001,
-       "away": -0.011
+       "home": 0.005,
+       "draw": -0.001,
+       "away": -0.004
       },
       "best_price": {
        "home": {
@@ -3754,8 +3754,8 @@
         "bookmaker": "Pinnacle"
        },
        "draw": {
-        "price": 3.75,
-        "bookmaker": "Coolbet"
+        "price": 3.71,
+        "bookmaker": "Pinnacle"
        },
        "away": {
         "price": 3.35,
@@ -3763,7 +3763,7 @@
        }
       },
       "bookmakers": 18,
-      "fetched_utc": "2026-11-30T12:24:45Z"
+      "fetched_utc": "2026-12-01T06:48:35Z"
      }
     },
     {
@@ -3812,14 +3812,14 @@
      },
      "adjustments": [],
      "market": {
-      "p_home": 0.346,
-      "p_draw": 0.292,
-      "p_away": 0.362,
-      "p_over_2_5": 0.458,
+      "p_home": 0.35,
+      "p_draw": 0.29,
+      "p_away": 0.361,
+      "p_over_2_5": 0.461,
       "model_minus_market": {
-       "home": 0.077,
-       "draw": -0.022,
-       "away": -0.055
+       "home": 0.073,
+       "draw": -0.019,
+       "away": -0.054
       },
       "best_price": {
        "home": {
@@ -3836,7 +3836,7 @@
        }
       },
       "bookmakers": 18,
-      "fetched_utc": "2026-11-30T12:24:45Z"
+      "fetched_utc": "2026-12-01T06:48:35Z"
      }
     },
     {
@@ -3885,19 +3885,19 @@
      },
      "adjustments": [],
      "market": {
-      "p_home": 0.523,
-      "p_draw": 0.246,
-      "p_away": 0.23,
-      "p_over_2_5": 0.541,
+      "p_home": 0.518,
+      "p_draw": 0.249,
+      "p_away": 0.233,
+      "p_over_2_5": 0.542,
       "model_minus_market": {
-       "home": 0.026,
-       "draw": -0.011,
-       "away": -0.015
+       "home": 0.031,
+       "draw": -0.014,
+       "away": -0.017
       },
       "best_price": {
        "home": {
         "price": 1.84,
-        "bookmaker": "1xBet"
+        "bookmaker": "BetOnline.ag"
        },
        "draw": {
         "price": 3.93,
@@ -3909,7 +3909,7 @@
        }
       },
       "bookmakers": 18,
-      "fetched_utc": "2026-11-30T12:24:45Z"
+      "fetched_utc": "2026-12-01T06:48:35Z"
      }
     },
     {
@@ -3958,14 +3958,14 @@
      },
      "adjustments": [],
      "market": {
-      "p_home": 0.497,
-      "p_draw": 0.247,
-      "p_away": 0.256,
-      "p_over_2_5": 0.574,
+      "p_home": 0.484,
+      "p_draw": 0.256,
+      "p_away": 0.259,
+      "p_over_2_5": 0.559,
       "model_minus_market": {
-       "home": -0.059,
-       "draw": 0.023,
-       "away": 0.036
+       "home": -0.046,
+       "draw": 0.014,
+       "away": 0.032
       },
       "best_price": {
        "home": {
@@ -3981,8 +3981,8 @@
         "bookmaker": "1xBet"
        }
       },
-      "bookmakers": 14,
-      "fetched_utc": "2026-11-30T12:24:45Z"
+      "bookmakers": 19,
+      "fetched_utc": "2026-12-01T06:48:35Z"
      }
     },
     {
@@ -4040,19 +4040,19 @@
       }
      ],
      "market": {
-      "p_home": 0.423,
-      "p_draw": 0.266,
-      "p_away": 0.311,
-      "p_over_2_5": 0.573,
+      "p_home": 0.419,
+      "p_draw": 0.263,
+      "p_away": 0.319,
+      "p_over_2_5": 0.57,
       "model_minus_market": {
-       "home": -0.084,
-       "draw": -0.011,
-       "away": 0.094
+       "home": -0.079,
+       "draw": -0.008,
+       "away": 0.087
       },
       "best_price": {
        "home": {
-        "price": 2.24,
-        "bookmaker": "Pinnacle"
+        "price": 2.25,
+        "bookmaker": "Unibet (SE)"
        },
        "draw": {
         "price": 3.73,
@@ -4063,8 +4063,8 @@
         "bookmaker": "Pinnacle"
        }
       },
-      "bookmakers": 14,
-      "fetched_utc": "2026-11-30T12:24:45Z"
+      "bookmakers": 18,
+      "fetched_utc": "2026-12-01T06:48:35Z"
      }
     },
     {
@@ -4113,13 +4113,13 @@
      },
      "adjustments": [],
      "market": {
-      "p_home": 0.608,
-      "p_draw": 0.23,
+      "p_home": 0.605,
+      "p_draw": 0.234,
       "p_away": 0.161,
-      "p_over_2_5": 0.507,
+      "p_over_2_5": 0.505,
       "model_minus_market": {
-       "home": -0.015,
-       "draw": 0.004,
+       "home": -0.011,
+       "draw": -0.0,
        "away": 0.011
       },
       "best_price": {
@@ -4132,12 +4132,12 @@
         "bookmaker": "Coolbet"
        },
        "away": {
-        "price": 6.5,
-        "bookmaker": "Coolbet"
+        "price": 6.8,
+        "bookmaker": "Betfair"
        }
       },
-      "bookmakers": 14,
-      "fetched_utc": "2026-11-30T12:24:45Z"
+      "bookmakers": 15,
+      "fetched_utc": "2026-12-01T06:48:35Z"
      }
     },
     {
@@ -4195,14 +4195,14 @@
       }
      ],
      "market": {
-      "p_home": 0.511,
-      "p_draw": 0.268,
-      "p_away": 0.221,
-      "p_over_2_5": 0.491,
+      "p_home": 0.495,
+      "p_draw": 0.271,
+      "p_away": 0.234,
+      "p_over_2_5": 0.49,
       "model_minus_market": {
-       "home": 0.048,
-       "draw": -0.017,
-       "away": -0.032
+       "home": 0.064,
+       "draw": -0.019,
+       "away": -0.045
       },
       "best_price": {
        "home": {
@@ -4218,8 +4218,8 @@
         "bookmaker": "Pinnacle"
        }
       },
-      "bookmakers": 13,
-      "fetched_utc": "2026-11-30T12:24:45Z"
+      "bookmakers": 14,
+      "fetched_utc": "2026-12-01T06:48:35Z"
      }
     }
    ]
@@ -5798,7 +5798,7 @@
      "home_slug": "tokyo-verdy",
      "away_slug": "urawa-red-diamonds",
      "date_jst": "2027-02-14",
-     "kickoff_jst": "",
+     "kickoff_jst": "14:00",
      "venue_ja": "MUFG国立",
      "fixture_check": "official schedule; matches June PDF round",
      "p_home": 0.294,
@@ -5851,9 +5851,9 @@
    "goals_against_vs_avg": 0.97,
    "points_now": 38,
    "projected_points": 74.6,
-   "projected_gd": 39.4,
-   "p_title": 0.4225,
-   "p_top3": 0.8157,
+   "projected_gd": 39.5,
+   "p_title": 0.4242,
+   "p_top3": 0.8176,
    "p_relegation": 0.0
   },
   {
@@ -5866,8 +5866,8 @@
    "points_now": 33,
    "projected_points": 71.7,
    "projected_gd": 35.4,
-   "p_title": 0.2293,
-   "p_top3": 0.6522,
+   "p_title": 0.2263,
+   "p_top3": 0.6542,
    "p_relegation": 0.0
   },
   {
@@ -5880,8 +5880,8 @@
    "points_now": 32,
    "projected_points": 69.6,
    "projected_gd": 33.1,
-   "p_title": 0.1364,
-   "p_top3": 0.5235,
+   "p_title": 0.14,
+   "p_top3": 0.5203,
    "p_relegation": 0.0
   },
   {
@@ -5892,10 +5892,10 @@
    "goals_for_vs_avg": 1.41,
    "goals_against_vs_avg": 1.1,
    "points_now": 34,
-   "projected_points": 69.5,
+   "projected_points": 69.6,
    "projected_gd": 19.8,
-   "p_title": 0.1239,
-   "p_top3": 0.4802,
+   "p_title": 0.1236,
+   "p_top3": 0.4799,
    "p_relegation": 0.0
   },
   {
@@ -5907,9 +5907,9 @@
    "goals_against_vs_avg": 0.95,
    "points_now": 30,
    "projected_points": 66.9,
-   "projected_gd": 19.8,
-   "p_title": 0.0617,
-   "p_top3": 0.316,
+   "projected_gd": 19.9,
+   "p_title": 0.0616,
+   "p_top3": 0.3155,
    "p_relegation": 0.0
   },
   {
@@ -5922,22 +5922,8 @@
    "points_now": 25,
    "projected_points": 63.0,
    "projected_gd": 16.6,
-   "p_title": 0.0192,
-   "p_top3": 0.1368,
-   "p_relegation": 0.0001
-  },
-  {
-   "team": "Yokohama F. Marinos",
-   "team_slug": "yokohama-f-marinos",
-   "elo": 1590,
-   "rating": 48.9,
-   "goals_for_vs_avg": 1.35,
-   "goals_against_vs_avg": 1.23,
-   "points_now": 27,
-   "projected_points": 58.3,
-   "projected_gd": 10.6,
-   "p_title": 0.0032,
-   "p_top3": 0.0352,
+   "p_title": 0.0182,
+   "p_top3": 0.1358,
    "p_relegation": 0.0001
   },
   {
@@ -5950,8 +5936,22 @@
    "points_now": 28,
    "projected_points": 58.3,
    "projected_gd": 7.0,
-   "p_title": 0.0034,
-   "p_top3": 0.0321,
+   "p_title": 0.0031,
+   "p_top3": 0.0332,
+   "p_relegation": 0.0001
+  },
+  {
+   "team": "Yokohama F. Marinos",
+   "team_slug": "yokohama-f-marinos",
+   "elo": 1590,
+   "rating": 48.9,
+   "goals_for_vs_avg": 1.35,
+   "goals_against_vs_avg": 1.23,
+   "points_now": 27,
+   "projected_points": 58.3,
+   "projected_gd": 10.6,
+   "p_title": 0.0028,
+   "p_top3": 0.0347,
    "p_relegation": 0.0002
   },
   {
@@ -5965,8 +5965,8 @@
    "projected_points": 52.9,
    "projected_gd": 1.0,
    "p_title": 0.0002,
-   "p_top3": 0.005,
-   "p_relegation": 0.0046
+   "p_top3": 0.0048,
+   "p_relegation": 0.004
   },
   {
    "team": "Urawa Red Diamonds",
@@ -5978,8 +5978,8 @@
    "points_now": 23,
    "projected_points": 52.0,
    "projected_gd": -7.8,
-   "p_title": 0.0,
-   "p_top3": 0.002,
+   "p_title": 0.0001,
+   "p_top3": 0.0027,
    "p_relegation": 0.0053
   },
   {
@@ -5992,8 +5992,8 @@
    "points_now": 24,
    "projected_points": 49.7,
    "projected_gd": -7.4,
-   "p_title": 0.0001,
-   "p_top3": 0.0008,
+   "p_title": 0.0,
+   "p_top3": 0.0009,
    "p_relegation": 0.0112
   },
   {
@@ -6007,8 +6007,8 @@
    "projected_points": 48.0,
    "projected_gd": -8.7,
    "p_title": 0.0,
-   "p_top3": 0.0001,
-   "p_relegation": 0.0255
+   "p_top3": 0.0003,
+   "p_relegation": 0.0252
   },
   {
    "team": "Cerezo Osaka",
@@ -6019,10 +6019,10 @@
    "goals_against_vs_avg": 1.39,
    "points_now": 18,
    "projected_points": 45.3,
-   "projected_gd": -17.4,
+   "projected_gd": -17.5,
    "p_title": 0.0,
-   "p_top3": 0.0003,
-   "p_relegation": 0.0707
+   "p_top3": 0.0001,
+   "p_relegation": 0.0716
   },
   {
    "team": "Gamba Osaka",
@@ -6036,7 +6036,7 @@
    "projected_gd": -8.9,
    "p_title": 0.0,
    "p_top3": 0.0001,
-   "p_relegation": 0.0791
+   "p_relegation": 0.0785
   },
   {
    "team": "Shimizu S-Pulse",
@@ -6050,7 +6050,7 @@
    "projected_gd": -22.8,
    "p_title": 0.0,
    "p_top3": 0.0,
-   "p_relegation": 0.2326
+   "p_relegation": 0.2308
   },
   {
    "team": "V-Varen Nagasaki",
@@ -6060,11 +6060,11 @@
    "goals_for_vs_avg": 1.12,
    "goals_against_vs_avg": 1.36,
    "points_now": 14,
-   "projected_points": 38.3,
+   "projected_points": 38.2,
    "projected_gd": -14.1,
    "p_title": 0.0,
    "p_top3": 0.0,
-   "p_relegation": 0.3489
+   "p_relegation": 0.3537
   },
   {
    "team": "Mito HollyHock",
@@ -6078,7 +6078,7 @@
    "projected_gd": -25.4,
    "p_title": 0.0,
    "p_top3": 0.0,
-   "p_relegation": 0.4368
+   "p_relegation": 0.436
   },
   {
    "team": "JEF United Chiba",
@@ -6092,7 +6092,7 @@
    "projected_gd": -21.9,
    "p_title": 0.0,
    "p_top3": 0.0,
-   "p_relegation": 0.4442
+   "p_relegation": 0.4434
   },
   {
    "team": "Tokyo Verdy",
@@ -6106,7 +6106,7 @@
    "projected_gd": -23.8,
    "p_title": 0.0,
    "p_top3": 0.0,
-   "p_relegation": 0.4634
+   "p_relegation": 0.4631
   },
   {
    "team": "Avispa Fukuoka",
@@ -6120,7 +6120,7 @@
    "projected_gd": -24.6,
    "p_title": 0.0,
    "p_top3": 0.0,
-   "p_relegation": 0.8773
+   "p_relegation": 0.877
   }
  ],
  "season_history": [
