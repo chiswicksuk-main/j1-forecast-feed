@@ -1,0 +1,1083 @@
+{
+ "schema": "jls-round-snapshot/1",
+ "round": 18,
+ "source": "published",
+ "issued_utc": "2026-12-04T06:24:50Z",
+ "source_commit": "5454213cbc3fa038159dbb5568b801dd4ce815e4",
+ "season": [
+  {
+   "team": "FC Tokyo",
+   "team_slug": "fc-tokyo",
+   "elo": 1619,
+   "rating": 57.5,
+   "goals_for_vs_avg": 1.41,
+   "goals_against_vs_avg": 0.97,
+   "points_now": 38,
+   "projected_points": 74.6,
+   "projected_gd": 39.5,
+   "p_title": 0.4242,
+   "p_top3": 0.8176,
+   "p_relegation": 0.0
+  },
+  {
+   "team": "Machida Zelvia",
+   "team_slug": "machida-zelvia",
+   "elo": 1620,
+   "rating": 58.9,
+   "goals_for_vs_avg": 1.37,
+   "goals_against_vs_avg": 0.86,
+   "points_now": 33,
+   "projected_points": 71.7,
+   "projected_gd": 35.4,
+   "p_title": 0.2263,
+   "p_top3": 0.6542,
+   "p_relegation": 0.0
+  },
+  {
+   "team": "Sanfrecce Hiroshima",
+   "team_slug": "sanfrecce-hiroshima",
+   "elo": 1622,
+   "rating": 59.9,
+   "goals_for_vs_avg": 1.49,
+   "goals_against_vs_avg": 0.92,
+   "points_now": 32,
+   "projected_points": 69.6,
+   "projected_gd": 33.1,
+   "p_title": 0.14,
+   "p_top3": 0.5203,
+   "p_relegation": 0.0
+  },
+  {
+   "team": "Kashiwa Reysol",
+   "team_slug": "kashiwa-reysol",
+   "elo": 1604,
+   "rating": 53.5,
+   "goals_for_vs_avg": 1.41,
+   "goals_against_vs_avg": 1.1,
+   "points_now": 34,
+   "projected_points": 69.6,
+   "projected_gd": 19.8,
+   "p_title": 0.1236,
+   "p_top3": 0.4799,
+   "p_relegation": 0.0
+  },
+  {
+   "team": "Vissel Kobe",
+   "team_slug": "vissel-kobe",
+   "elo": 1614,
+   "rating": 56.3,
+   "goals_for_vs_avg": 1.34,
+   "goals_against_vs_avg": 0.95,
+   "points_now": 30,
+   "projected_points": 66.9,
+   "projected_gd": 19.9,
+   "p_title": 0.0616,
+   "p_top3": 0.3155,
+   "p_relegation": 0.0
+  },
+  {
+   "team": "Kashima Antlers",
+   "team_slug": "kashima-antlers",
+   "elo": 1620,
+   "rating": 58.5,
+   "goals_for_vs_avg": 1.46,
+   "goals_against_vs_avg": 0.97,
+   "points_now": 25,
+   "projected_points": 63.0,
+   "projected_gd": 16.6,
+   "p_title": 0.0182,
+   "p_top3": 0.1358,
+   "p_relegation": 0.0001
+  },
+  {
+   "team": "Kawasaki Frontale",
+   "team_slug": "kawasaki-frontale",
+   "elo": 1589,
+   "rating": 48.6,
+   "goals_for_vs_avg": 1.52,
+   "goals_against_vs_avg": 1.42,
+   "points_now": 28,
+   "projected_points": 58.3,
+   "projected_gd": 7.0,
+   "p_title": 0.0031,
+   "p_top3": 0.0332,
+   "p_relegation": 0.0001
+  },
+  {
+   "team": "Yokohama F. Marinos",
+   "team_slug": "yokohama-f-marinos",
+   "elo": 1590,
+   "rating": 48.9,
+   "goals_for_vs_avg": 1.35,
+   "goals_against_vs_avg": 1.23,
+   "points_now": 27,
+   "projected_points": 58.3,
+   "projected_gd": 10.6,
+   "p_title": 0.0028,
+   "p_top3": 0.0347,
+   "p_relegation": 0.0002
+  },
+  {
+   "team": "Kyoto Sanga",
+   "team_slug": "kyoto-sanga",
+   "elo": 1580,
+   "rating": 45.9,
+   "goals_for_vs_avg": 1.27,
+   "goals_against_vs_avg": 1.27,
+   "points_now": 22,
+   "projected_points": 52.9,
+   "projected_gd": 1.0,
+   "p_title": 0.0002,
+   "p_top3": 0.0048,
+   "p_relegation": 0.004
+  },
+  {
+   "team": "Urawa Red Diamonds",
+   "team_slug": "urawa-red-diamonds",
+   "elo": 1578,
+   "rating": 45.5,
+   "goals_for_vs_avg": 1.2,
+   "goals_against_vs_avg": 1.2,
+   "points_now": 23,
+   "projected_points": 52.0,
+   "projected_gd": -7.8,
+   "p_title": 0.0001,
+   "p_top3": 0.0027,
+   "p_relegation": 0.0053
+  },
+  {
+   "team": "Fagiano Okayama",
+   "team_slug": "fagiano-okayama",
+   "elo": 1567,
+   "rating": 41.4,
+   "goals_for_vs_avg": 0.99,
+   "goals_against_vs_avg": 1.15,
+   "points_now": 24,
+   "projected_points": 49.7,
+   "projected_gd": -7.4,
+   "p_title": 0.0,
+   "p_top3": 0.0009,
+   "p_relegation": 0.0112
+  },
+  {
+   "team": "Nagoya Grampus",
+   "team_slug": "nagoya-grampus",
+   "elo": 1569,
+   "rating": 42.0,
+   "goals_for_vs_avg": 1.16,
+   "goals_against_vs_avg": 1.32,
+   "points_now": 21,
+   "projected_points": 48.0,
+   "projected_gd": -8.7,
+   "p_title": 0.0,
+   "p_top3": 0.0003,
+   "p_relegation": 0.0252
+  },
+  {
+   "team": "Cerezo Osaka",
+   "team_slug": "cerezo-osaka",
+   "elo": 1571,
+   "rating": 42.9,
+   "goals_for_vs_avg": 1.26,
+   "goals_against_vs_avg": 1.39,
+   "points_now": 18,
+   "projected_points": 45.3,
+   "projected_gd": -17.5,
+   "p_title": 0.0,
+   "p_top3": 0.0001,
+   "p_relegation": 0.0716
+  },
+  {
+   "team": "Gamba Osaka",
+   "team_slug": "gamba-osaka",
+   "elo": 1573,
+   "rating": 44.5,
+   "goals_for_vs_avg": 1.24,
+   "goals_against_vs_avg": 1.26,
+   "points_now": 15,
+   "projected_points": 44.7,
+   "projected_gd": -8.9,
+   "p_title": 0.0,
+   "p_top3": 0.0001,
+   "p_relegation": 0.0785
+  },
+  {
+   "team": "Shimizu S-Pulse",
+   "team_slug": "shimizu-s-pulse",
+   "elo": 1549,
+   "rating": 36.4,
+   "goals_for_vs_avg": 0.94,
+   "goals_against_vs_avg": 1.28,
+   "points_now": 18,
+   "projected_points": 40.8,
+   "projected_gd": -22.8,
+   "p_title": 0.0,
+   "p_top3": 0.0,
+   "p_relegation": 0.2308
+  },
+  {
+   "team": "V-Varen Nagasaki",
+   "team_slug": "v-varen-nagasaki",
+   "elo": 1547,
+   "rating": 38.1,
+   "goals_for_vs_avg": 1.12,
+   "goals_against_vs_avg": 1.36,
+   "points_now": 14,
+   "projected_points": 38.2,
+   "projected_gd": -14.1,
+   "p_title": 0.0,
+   "p_top3": 0.0,
+   "p_relegation": 0.3537
+  },
+  {
+   "team": "Mito HollyHock",
+   "team_slug": "mito-hollyhock",
+   "elo": 1528,
+   "rating": 31.0,
+   "goals_for_vs_avg": 0.89,
+   "goals_against_vs_avg": 1.46,
+   "points_now": 18,
+   "projected_points": 37.5,
+   "projected_gd": -25.4,
+   "p_title": 0.0,
+   "p_top3": 0.0,
+   "p_relegation": 0.436
+  },
+  {
+   "team": "JEF United Chiba",
+   "team_slug": "jef-united-chiba",
+   "elo": 1533,
+   "rating": 34.1,
+   "goals_for_vs_avg": 1.06,
+   "goals_against_vs_avg": 1.47,
+   "points_now": 16,
+   "projected_points": 37.2,
+   "projected_gd": -21.9,
+   "p_title": 0.0,
+   "p_top3": 0.0,
+   "p_relegation": 0.4434
+  },
+  {
+   "team": "Tokyo Verdy",
+   "team_slug": "tokyo-verdy",
+   "elo": 1548,
+   "rating": 35.1,
+   "goals_for_vs_avg": 0.83,
+   "goals_against_vs_avg": 1.23,
+   "points_now": 15,
+   "projected_points": 37.0,
+   "projected_gd": -23.8,
+   "p_title": 0.0,
+   "p_top3": 0.0,
+   "p_relegation": 0.4631
+  },
+  {
+   "team": "Avispa Fukuoka",
+   "team_slug": "avispa-fukuoka",
+   "elo": 1544,
+   "rating": 35.0,
+   "goals_for_vs_avg": 0.83,
+   "goals_against_vs_avg": 1.2,
+   "points_now": 8,
+   "projected_points": 29.4,
+   "projected_gd": -24.6,
+   "p_title": 0.0,
+   "p_top3": 0.0,
+   "p_relegation": 0.877
+  }
+ ],
+ "matches": [
+  {
+   "site_match_slug": "fc-tokyo-vs-kawasaki-frontale-2026-12-04",
+   "home": "FC Tokyo",
+   "away": "Kawasaki Frontale",
+   "home_slug": "fc-tokyo",
+   "away_slug": "kawasaki-frontale",
+   "date_jst": "2026-12-04",
+   "kickoff_jst": "18:30",
+   "venue_ja": "MUFG国立",
+   "fixture_check": "official schedule; matches June PDF round",
+   "p_home": 0.489,
+   "p_draw": 0.242,
+   "p_away": 0.269,
+   "lean": "Lean FC Tokyo",
+   "home_xg": 1.67,
+   "away_xg": 1.17,
+   "home_clean_sheet": 0.309,
+   "away_clean_sheet": 0.189,
+   "p_over_2_5": 0.54,
+   "p_btts": 0.56,
+   "likely_scores": [
+    {
+     "score": "1-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    }
+   ],
+   "p_home_range80": [
+    0.442,
+    0.534
+   ],
+   "confidence": "medium",
+   "results_only": {
+    "p_home": 0.524,
+    "p_draw": 0.234,
+    "p_away": 0.242
+   },
+   "adjustments": [
+    {
+     "side": "home",
+     "team_id": "fc_tokyo",
+     "elo": -10.0,
+     "category": "team_news",
+     "reason": "Bangnagande Kashif out",
+     "source": "official: https://www.fctokyo.co.jp/news/details/344613/"
+    }
+   ],
+   "market": {
+    "p_home": 0.571,
+    "p_draw": 0.222,
+    "p_away": 0.206,
+    "p_over_2_5": 0.626,
+    "model_minus_market": {
+     "home": -0.082,
+     "draw": 0.02,
+     "away": 0.063
+    },
+    "best_price": {
+     "home": {
+      "price": 1.68,
+      "bookmaker": "Pinnacle"
+     },
+     "draw": {
+      "price": 4.6,
+      "bookmaker": "Betfair"
+     },
+     "away": {
+      "price": 4.9,
+      "bookmaker": "Betfair"
+     }
+    },
+    "bookmakers": 20,
+    "fetched_utc": "2026-12-04T06:24:37Z"
+   }
+  },
+  {
+   "site_match_slug": "jef-united-chiba-vs-kashima-antlers-2026-12-05",
+   "home": "JEF United Chiba",
+   "away": "Kashima Antlers",
+   "home_slug": "jef-united-chiba",
+   "away_slug": "kashima-antlers",
+   "date_jst": "2026-12-05",
+   "kickoff_jst": "13:00",
+   "venue_ja": "フクアリ",
+   "fixture_check": "official schedule; matches June PDF round",
+   "p_home": 0.22,
+   "p_draw": 0.242,
+   "p_away": 0.538,
+   "lean": "Lean Kashima Antlers",
+   "home_xg": 0.98,
+   "away_xg": 1.68,
+   "home_clean_sheet": 0.187,
+   "away_clean_sheet": 0.376,
+   "p_over_2_5": 0.495,
+   "p_btts": 0.507,
+   "likely_scores": [
+    {
+     "score": "0-1",
+     "p": 0.12
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "0-2",
+     "p": 0.1
+    }
+   ],
+   "p_home_range80": [
+    0.191,
+    0.255
+   ],
+   "confidence": "higher",
+   "results_only": {
+    "p_home": 0.188,
+    "p_draw": 0.222,
+    "p_away": 0.589
+   },
+   "adjustments": [
+    {
+     "side": "away",
+     "team_id": "kashima_antlers",
+     "elo": -15.0,
+     "category": "acl_congestion",
+     "reason": "ACL Elite match 3 days earlier (A v Port FC; rotation not recorded, 4,692 km away trip)",
+     "source": "reference/acl_2026_27.csv; base effect src/audit/acl_effect.py, bands D-035"
+    }
+   ],
+   "market": {
+    "p_home": 0.186,
+    "p_draw": 0.241,
+    "p_away": 0.574,
+    "p_over_2_5": 0.534,
+    "model_minus_market": {
+     "home": 0.034,
+     "draw": 0.002,
+     "away": -0.036
+    },
+    "best_price": {
+     "home": {
+      "price": 5.5,
+      "bookmaker": "Betfair"
+     },
+     "draw": {
+      "price": 4.1,
+      "bookmaker": "Matchbook"
+     },
+     "away": {
+      "price": 1.68,
+      "bookmaker": "Betfair"
+     }
+    },
+    "bookmakers": 19,
+    "fetched_utc": "2026-12-04T06:24:37Z"
+   }
+  },
+  {
+   "site_match_slug": "tokyo-verdy-vs-kyoto-sanga-2026-12-05",
+   "home": "Tokyo Verdy",
+   "away": "Kyoto Sanga",
+   "home_slug": "tokyo-verdy",
+   "away_slug": "kyoto-sanga",
+   "date_jst": "2026-12-05",
+   "kickoff_jst": "14:00",
+   "venue_ja": "味スタ",
+   "fixture_check": "official schedule; matches June PDF round",
+   "p_home": 0.307,
+   "p_draw": 0.276,
+   "p_away": 0.417,
+   "lean": "Open game",
+   "home_xg": 1.08,
+   "away_xg": 1.3,
+   "home_clean_sheet": 0.272,
+   "away_clean_sheet": 0.341,
+   "p_over_2_5": 0.424,
+   "p_btts": 0.48,
+   "likely_scores": [
+    {
+     "score": "1-1",
+     "p": 0.13
+    },
+    {
+     "score": "0-1",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.1
+    }
+   ],
+   "p_home_range80": [
+    0.266,
+    0.345
+   ],
+   "confidence": "higher",
+   "results_only": {
+    "p_home": 0.292,
+    "p_draw": 0.274,
+    "p_away": 0.434
+   },
+   "adjustments": [
+    {
+     "side": "home",
+     "team_id": "tokyo_verdy",
+     "elo": -10.0,
+     "category": "team_news",
+     "reason": "Arai Yuta out",
+     "source": "official: https://www.jleague.jp/news/article/35474/"
+    },
+    {
+     "side": "away",
+     "team_id": "kyoto_sanga",
+     "elo": -15.0,
+     "category": "acl_congestion",
+     "reason": "ACL Elite match 4 days earlier (A v Buriram United; rotation not recorded, 3,930 km away trip)",
+     "source": "reference/acl_2026_27.csv; base effect src/audit/acl_effect.py, bands D-035"
+    }
+   ],
+   "market": {
+    "p_home": 0.336,
+    "p_draw": 0.297,
+    "p_away": 0.367,
+    "p_over_2_5": 0.42,
+    "model_minus_market": {
+     "home": -0.029,
+     "draw": -0.021,
+     "away": 0.05
+    },
+    "best_price": {
+     "home": {
+      "price": 2.96,
+      "bookmaker": "Betfair"
+     },
+     "draw": {
+      "price": 3.27,
+      "bookmaker": "1xBet"
+     },
+     "away": {
+      "price": 2.68,
+      "bookmaker": "Betfair"
+     }
+    },
+    "bookmakers": 20,
+    "fetched_utc": "2026-12-04T06:24:37Z"
+   }
+  },
+  {
+   "site_match_slug": "urawa-red-diamonds-vs-nagoya-grampus-2026-12-05",
+   "home": "Urawa Red Diamonds",
+   "away": "Nagoya Grampus",
+   "home_slug": "urawa-red-diamonds",
+   "away_slug": "nagoya-grampus",
+   "date_jst": "2026-12-05",
+   "kickoff_jst": "14:00",
+   "venue_ja": "埼玉",
+   "fixture_check": "official schedule; matches June PDF round",
+   "p_home": 0.447,
+   "p_draw": 0.259,
+   "p_away": 0.293,
+   "lean": "Open game",
+   "home_xg": 1.47,
+   "away_xg": 1.14,
+   "home_clean_sheet": 0.321,
+   "away_clean_sheet": 0.23,
+   "p_over_2_5": 0.483,
+   "p_btts": 0.523,
+   "likely_scores": [
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.09
+    }
+   ],
+   "p_home_range80": [
+    0.399,
+    0.487
+   ],
+   "confidence": "medium",
+   "results_only": {
+    "p_home": 0.447,
+    "p_draw": 0.259,
+    "p_away": 0.293
+   },
+   "adjustments": [],
+   "market": {
+    "p_home": 0.434,
+    "p_draw": 0.26,
+    "p_away": 0.306,
+    "p_over_2_5": 0.567,
+    "model_minus_market": {
+     "home": 0.013,
+     "draw": -0.001,
+     "away": -0.013
+    },
+    "best_price": {
+     "home": {
+      "price": 2.26,
+      "bookmaker": "Betfair"
+     },
+     "draw": {
+      "price": 3.76,
+      "bookmaker": "Pinnacle"
+     },
+     "away": {
+      "price": 3.15,
+      "bookmaker": "Unibet (SE)"
+     }
+    },
+    "bookmakers": 20,
+    "fetched_utc": "2026-12-04T06:24:37Z"
+   }
+  },
+  {
+   "site_match_slug": "v-varen-nagasaki-vs-shimizu-s-pulse-2026-12-05",
+   "home": "V-Varen Nagasaki",
+   "away": "Shimizu S-Pulse",
+   "home_slug": "v-varen-nagasaki",
+   "away_slug": "shimizu-s-pulse",
+   "date_jst": "2026-12-05",
+   "kickoff_jst": "15:00",
+   "venue_ja": "ピースタ",
+   "fixture_check": "official schedule; matches June PDF round",
+   "p_home": 0.423,
+   "p_draw": 0.271,
+   "p_away": 0.306,
+   "lean": "Open game",
+   "home_xg": 1.35,
+   "away_xg": 1.11,
+   "home_clean_sheet": 0.331,
+   "away_clean_sheet": 0.26,
+   "p_over_2_5": 0.444,
+   "p_btts": 0.495,
+   "likely_scores": [
+    {
+     "score": "1-1",
+     "p": 0.13
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "0-1",
+     "p": 0.09
+    }
+   ],
+   "p_home_range80": [
+    0.382,
+    0.464
+   ],
+   "confidence": "medium",
+   "results_only": {
+    "p_home": 0.423,
+    "p_draw": 0.271,
+    "p_away": 0.306
+   },
+   "adjustments": [],
+   "market": {
+    "p_home": 0.342,
+    "p_draw": 0.293,
+    "p_away": 0.365,
+    "p_over_2_5": 0.449,
+    "model_minus_market": {
+     "home": 0.081,
+     "draw": -0.022,
+     "away": -0.059
+    },
+    "best_price": {
+     "home": {
+      "price": 2.88,
+      "bookmaker": "Betfair"
+     },
+     "draw": {
+      "price": 3.33,
+      "bookmaker": "1xBet"
+     },
+     "away": {
+      "price": 2.66,
+      "bookmaker": "Pinnacle"
+     }
+    },
+    "bookmakers": 20,
+    "fetched_utc": "2026-12-04T06:24:37Z"
+   }
+  },
+  {
+   "site_match_slug": "cerezo-osaka-vs-mito-hollyhock-2026-12-05",
+   "home": "Cerezo Osaka",
+   "away": "Mito HollyHock",
+   "home_slug": "cerezo-osaka",
+   "away_slug": "mito-hollyhock",
+   "date_jst": "2026-12-05",
+   "kickoff_jst": "15:00",
+   "venue_ja": "ハナサカ",
+   "fixture_check": "official schedule; matches June PDF round",
+   "p_home": 0.549,
+   "p_draw": 0.236,
+   "p_away": 0.215,
+   "lean": "Lean Cerezo Osaka",
+   "home_xg": 1.75,
+   "away_xg": 1.0,
+   "home_clean_sheet": 0.367,
+   "away_clean_sheet": 0.174,
+   "p_over_2_5": 0.519,
+   "p_btts": 0.523,
+   "likely_scores": [
+    {
+     "score": "1-1",
+     "p": 0.11
+    },
+    {
+     "score": "1-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    }
+   ],
+   "p_home_range80": [
+    0.504,
+    0.596
+   ],
+   "confidence": "medium",
+   "results_only": {
+    "p_home": 0.549,
+    "p_draw": 0.236,
+    "p_away": 0.215
+   },
+   "adjustments": [],
+   "market": {
+    "p_home": 0.518,
+    "p_draw": 0.25,
+    "p_away": 0.232,
+    "p_over_2_5": 0.541,
+    "model_minus_market": {
+     "home": 0.031,
+     "draw": -0.015,
+     "away": -0.016
+    },
+    "best_price": {
+     "home": {
+      "price": 1.87,
+      "bookmaker": "Betfair"
+     },
+     "draw": {
+      "price": 3.91,
+      "bookmaker": "Pinnacle"
+     },
+     "away": {
+      "price": 4.5,
+      "bookmaker": "LeoVegas (SE)"
+     }
+    },
+    "bookmakers": 20,
+    "fetched_utc": "2026-12-04T06:24:37Z"
+   }
+  },
+  {
+   "site_match_slug": "sanfrecce-hiroshima-vs-vissel-kobe-2026-12-06",
+   "home": "Sanfrecce Hiroshima",
+   "away": "Vissel Kobe",
+   "home_slug": "sanfrecce-hiroshima",
+   "away_slug": "vissel-kobe",
+   "date_jst": "2026-12-06",
+   "kickoff_jst": "14:00",
+   "venue_ja": "Eピース",
+   "fixture_check": "official schedule; matches June PDF round",
+   "p_home": 0.438,
+   "p_draw": 0.271,
+   "p_away": 0.291,
+   "lean": "Open game",
+   "home_xg": 1.37,
+   "away_xg": 1.06,
+   "home_clean_sheet": 0.345,
+   "away_clean_sheet": 0.255,
+   "p_over_2_5": 0.439,
+   "p_btts": 0.488,
+   "likely_scores": [
+    {
+     "score": "1-1",
+     "p": 0.13
+    },
+    {
+     "score": "1-0",
+     "p": 0.12
+    },
+    {
+     "score": "0-1",
+     "p": 0.09
+    }
+   ],
+   "p_home_range80": [
+    0.399,
+    0.483
+   ],
+   "confidence": "medium",
+   "results_only": {
+    "p_home": 0.438,
+    "p_draw": 0.271,
+    "p_away": 0.291
+   },
+   "adjustments": [],
+   "market": {
+    "p_home": 0.496,
+    "p_draw": 0.249,
+    "p_away": 0.256,
+    "p_over_2_5": 0.56,
+    "model_minus_market": {
+     "home": -0.058,
+     "draw": 0.022,
+     "away": 0.036
+    },
+    "best_price": {
+     "home": {
+      "price": 1.93,
+      "bookmaker": "Betfair"
+     },
+     "draw": {
+      "price": 3.99,
+      "bookmaker": "Pinnacle"
+     },
+     "away": {
+      "price": 3.88,
+      "bookmaker": "1xBet"
+     }
+    },
+    "bookmakers": 18,
+    "fetched_utc": "2026-12-04T06:24:37Z"
+   }
+  },
+  {
+   "site_match_slug": "gamba-osaka-vs-yokohama-f-marinos-2026-12-06",
+   "home": "Gamba Osaka",
+   "away": "Yokohama F. Marinos",
+   "home_slug": "gamba-osaka",
+   "away_slug": "yokohama-f-marinos",
+   "date_jst": "2026-12-06",
+   "kickoff_jst": "15:00",
+   "venue_ja": "パナスタ",
+   "fixture_check": "official schedule; matches June PDF round",
+   "p_home": 0.309,
+   "p_draw": 0.25,
+   "p_away": 0.441,
+   "lean": "Open game",
+   "home_xg": 1.25,
+   "away_xg": 1.54,
+   "home_clean_sheet": 0.214,
+   "away_clean_sheet": 0.285,
+   "p_over_2_5": 0.53,
+   "p_btts": 0.562,
+   "likely_scores": [
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "0-1",
+     "p": 0.09
+    },
+    {
+     "score": "1-2",
+     "p": 0.09
+    }
+   ],
+   "p_home_range80": [
+    0.27,
+    0.346
+   ],
+   "confidence": "higher",
+   "results_only": {
+    "p_home": 0.371,
+    "p_draw": 0.258,
+    "p_away": 0.372
+   },
+   "adjustments": [
+    {
+     "side": "home",
+     "team_id": "gamba_osaka",
+     "elo": -10.0,
+     "category": "acl_congestion",
+     "reason": "ACL Elite match 4 days earlier (A v Jeonbuk Hyundai Motors; rotation not recorded)",
+     "source": "reference/acl_2026_27.csv; base effect src/audit/acl_effect.py, bands D-035"
+    },
+    {
+     "side": "home",
+     "team_id": "gamba_osaka",
+     "elo": -10.0,
+     "category": "team_news",
+     "reason": "Miura Genta out",
+     "source": "official: https://www.gamba-osaka.net/news/index/no/21377/"
+    }
+   ],
+   "market": {
+    "p_home": 0.419,
+    "p_draw": 0.262,
+    "p_away": 0.319,
+    "p_over_2_5": 0.567,
+    "model_minus_market": {
+     "home": -0.11,
+     "draw": -0.012,
+     "away": 0.122
+    },
+    "best_price": {
+     "home": {
+      "price": 2.25,
+      "bookmaker": "Coolbet"
+     },
+     "draw": {
+      "price": 3.73,
+      "bookmaker": "1xBet"
+     },
+     "away": {
+      "price": 3.11,
+      "bookmaker": "Pinnacle"
+     }
+    },
+    "bookmakers": 18,
+    "fetched_utc": "2026-12-04T06:24:37Z"
+   }
+  },
+  {
+   "site_match_slug": "kashiwa-reysol-vs-avispa-fukuoka-2026-12-06",
+   "home": "Kashiwa Reysol",
+   "away": "Avispa Fukuoka",
+   "home_slug": "kashiwa-reysol",
+   "away_slug": "avispa-fukuoka",
+   "date_jst": "2026-12-06",
+   "kickoff_jst": "16:00",
+   "venue_ja": "三協F柏",
+   "fixture_check": "official schedule; matches June PDF round",
+   "p_home": 0.594,
+   "p_draw": 0.234,
+   "p_away": 0.172,
+   "lean": "Strong lean Kashiwa Reysol",
+   "home_xg": 1.74,
+   "away_xg": 0.81,
+   "home_clean_sheet": 0.443,
+   "away_clean_sheet": 0.176,
+   "p_over_2_5": 0.47,
+   "p_btts": 0.459,
+   "likely_scores": [
+    {
+     "score": "1-0",
+     "p": 0.14
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    },
+    {
+     "score": "1-1",
+     "p": 0.11
+    }
+   ],
+   "p_home_range80": [
+    0.551,
+    0.636
+   ],
+   "confidence": "medium",
+   "results_only": {
+    "p_home": 0.594,
+    "p_draw": 0.234,
+    "p_away": 0.172
+   },
+   "adjustments": [],
+   "market": {
+    "p_home": 0.616,
+    "p_draw": 0.23,
+    "p_away": 0.154,
+    "p_over_2_5": 0.504,
+    "model_minus_market": {
+     "home": -0.022,
+     "draw": 0.004,
+     "away": 0.019
+    },
+    "best_price": {
+     "home": {
+      "price": 1.56,
+      "bookmaker": "1xBet"
+     },
+     "draw": {
+      "price": 4.2,
+      "bookmaker": "Coolbet"
+     },
+     "away": {
+      "price": 7.0,
+      "bookmaker": "Betfair"
+     }
+    },
+    "bookmakers": 18,
+    "fetched_utc": "2026-12-04T06:24:37Z"
+   }
+  },
+  {
+   "site_match_slug": "machida-zelvia-vs-fagiano-okayama-2026-12-06",
+   "home": "Machida Zelvia",
+   "away": "Fagiano Okayama",
+   "home_slug": "machida-zelvia",
+   "away_slug": "fagiano-okayama",
+   "date_jst": "2026-12-06",
+   "kickoff_jst": "16:00",
+   "venue_ja": "Gスタ",
+   "fixture_check": "official schedule; matches June PDF round",
+   "p_home": 0.559,
+   "p_draw": 0.252,
+   "p_away": 0.19,
+   "lean": "Strong lean Machida Zelvia",
+   "home_xg": 1.59,
+   "away_xg": 0.8,
+   "home_clean_sheet": 0.447,
+   "away_clean_sheet": 0.205,
+   "p_over_2_5": 0.428,
+   "p_btts": 0.439,
+   "likely_scores": [
+    {
+     "score": "1-0",
+     "p": 0.15
+    },
+    {
+     "score": "1-1",
+     "p": 0.12
+    },
+    {
+     "score": "2-0",
+     "p": 0.12
+    }
+   ],
+   "p_home_range80": [
+    0.516,
+    0.598
+   ],
+   "confidence": "medium",
+   "results_only": {
+    "p_home": 0.576,
+    "p_draw": 0.245,
+    "p_away": 0.179
+   },
+   "adjustments": [
+    {
+     "side": "home",
+     "team_id": "machida_zelvia",
+     "elo": -5.0,
+     "category": "acl_congestion",
+     "reason": "ACL Two match 3 days earlier (H v Tampines Rovers; rotation not recorded)",
+     "source": "reference/acl_2026_27.csv; base effect src/audit/acl_effect.py, bands D-035"
+    }
+   ],
+   "market": {
+    "p_home": 0.503,
+    "p_draw": 0.27,
+    "p_away": 0.227,
+    "p_over_2_5": 0.47,
+    "model_minus_market": {
+     "home": 0.056,
+     "draw": -0.018,
+     "away": -0.038
+    },
+    "best_price": {
+     "home": {
+      "price": 1.93,
+      "bookmaker": "LeoVegas (SE)"
+     },
+     "draw": {
+      "price": 3.67,
+      "bookmaker": "1xBet"
+     },
+     "away": {
+      "price": 4.43,
+      "bookmaker": "Pinnacle"
+     }
+    },
+    "bookmakers": 18,
+    "fetched_utc": "2026-12-04T06:24:37Z"
+   }
+  }
+ ],
+ "results": []
+}
