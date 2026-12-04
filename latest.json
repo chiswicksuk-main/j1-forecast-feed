@@ -1,7 +1,7 @@
 {
  "schema": "jls-forecast-feed/1",
- "created_utc": "2026-12-04T12:25:03Z",
- "data_through_jst": "2026-12-04 18:30",
+ "created_utc": "2026-12-04T16:57:07Z",
+ "data_through_jst": "2026-12-04 18:33",
  "model": {
   "name": "J League Scout forecaster",
   "version": "blend-0.2.0 w_elo=0.4 | markets v2 (lambda tilt) | elo-0.1.1 fb3a832281",
@@ -198,21 +198,19 @@
  "market_odds": {
   "available": true,
   "source": "The Odds API",
-  "fetched_utc": "2026-12-04T10:25:42Z",
+  "fetched_utc": "2026-12-04T16:56:54Z",
   "regions": "eu",
-  "events_in_snapshot": 10,
+  "events_in_snapshot": 9,
   "matched_fixtures": 9,
   "unmatched_names": [],
-  "events_not_on_card": [
-   "FC Tokyo vs Kawasaki Frontale (2026-12-04 18:30 JST)"
-  ],
-  "quota_remaining": "482",
+  "events_not_on_card": [],
+  "quota_remaining": "480",
   "method": "Latest eligible snapshot strictly before each fixture's kick-off; average bookmaker implied probabilities with the margin removed proportionally."
  },
  "status": {
-  "model_run_utc": "2026-12-04T12:25:03Z",
-  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/47333944169",
-  "odds_fetched_utc": "2026-12-04T10:25:42Z",
+  "model_run_utc": "2026-12-04T16:57:07Z",
+  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/47381510840",
+  "odds_fetched_utc": "2026-12-04T16:56:54Z",
   "odds_note": null,
   "team_news_sync": {
    "run_utc": "2026-12-04T10:24:52Z",
@@ -3522,18 +3520,18 @@
       }
      ],
      "market": {
-      "p_home": 0.186,
-      "p_draw": 0.241,
-      "p_away": 0.573,
+      "p_home": 0.188,
+      "p_draw": 0.242,
+      "p_away": 0.571,
       "p_over_2_5": 0.533,
       "model_minus_market": {
-       "home": 0.034,
-       "draw": 0.002,
-       "away": -0.036
+       "home": 0.032,
+       "draw": 0.001,
+       "away": -0.033
       },
       "best_price": {
        "home": {
-        "price": 5.5,
+        "price": 5.4,
         "bookmaker": "Betfair"
        },
        "draw": {
@@ -3541,12 +3539,12 @@
         "bookmaker": "1xBet"
        },
        "away": {
-        "price": 1.68,
+        "price": 1.7,
         "bookmaker": "Betfair"
        }
       },
       "bookmakers": 19,
-      "fetched_utc": "2026-12-04T10:25:42Z"
+      "fetched_utc": "2026-12-04T16:56:54Z"
      }
     },
     {
@@ -3612,18 +3610,18 @@
       }
      ],
      "market": {
-      "p_home": 0.336,
-      "p_draw": 0.297,
-      "p_away": 0.367,
+      "p_home": 0.329,
+      "p_draw": 0.298,
+      "p_away": 0.374,
       "p_over_2_5": 0.42,
       "model_minus_market": {
-       "home": -0.028,
-       "draw": -0.021,
-       "away": 0.049
+       "home": -0.021,
+       "draw": -0.022,
+       "away": 0.042
       },
       "best_price": {
        "home": {
-        "price": 2.96,
+        "price": 3.0,
         "bookmaker": "Betfair"
        },
        "draw": {
@@ -3631,12 +3629,12 @@
         "bookmaker": "1xBet"
        },
        "away": {
-        "price": 2.66,
+        "price": 2.62,
         "bookmaker": "Betfair"
        }
       },
       "bookmakers": 20,
-      "fetched_utc": "2026-12-04T10:25:42Z"
+      "fetched_utc": "2026-12-04T16:56:54Z"
      }
     },
     {
@@ -3694,14 +3692,14 @@
       }
      ],
      "market": {
-      "p_home": 0.434,
+      "p_home": 0.435,
       "p_draw": 0.26,
-      "p_away": 0.306,
+      "p_away": 0.305,
       "p_over_2_5": 0.567,
       "model_minus_market": {
-       "home": 0.084,
+       "home": 0.082,
        "draw": -0.015,
-       "away": -0.069
+       "away": -0.067
       },
       "best_price": {
        "home": {
@@ -3709,16 +3707,16 @@
         "bookmaker": "Betfair"
        },
        "draw": {
-        "price": 3.8,
-        "bookmaker": "Betfair"
+        "price": 3.78,
+        "bookmaker": "Pinnacle"
        },
        "away": {
         "price": 3.15,
-        "bookmaker": "Unibet (SE)"
+        "bookmaker": "Pinnacle"
        }
       },
       "bookmakers": 20,
-      "fetched_utc": "2026-12-04T10:25:42Z"
+      "fetched_utc": "2026-12-04T16:56:54Z"
      }
     },
     {
@@ -3768,30 +3766,30 @@
      "adjustments": [],
      "market": {
       "p_home": 0.342,
-      "p_draw": 0.293,
+      "p_draw": 0.294,
       "p_away": 0.364,
-      "p_over_2_5": 0.448,
+      "p_over_2_5": 0.447,
       "model_minus_market": {
        "home": 0.081,
-       "draw": -0.023,
-       "away": -0.058
+       "draw": -0.024,
+       "away": -0.057
       },
       "best_price": {
        "home": {
-        "price": 2.86,
-        "bookmaker": "Pinnacle"
+        "price": 2.88,
+        "bookmaker": "Betfair"
        },
        "draw": {
         "price": 3.33,
         "bookmaker": "1xBet"
        },
        "away": {
-        "price": 2.7,
+        "price": 2.74,
         "bookmaker": "Betfair"
        }
       },
       "bookmakers": 20,
-      "fetched_utc": "2026-12-04T10:25:42Z"
+      "fetched_utc": "2026-12-04T16:56:54Z"
      }
     },
     {
@@ -3852,7 +3850,7 @@
       "best_price": {
        "home": {
         "price": 1.9,
-        "bookmaker": "Pinnacle"
+        "bookmaker": "BetOnline.ag"
        },
        "draw": {
         "price": 3.9,
@@ -3864,7 +3862,7 @@
        }
       },
       "bookmakers": 20,
-      "fetched_utc": "2026-12-04T10:25:42Z"
+      "fetched_utc": "2026-12-04T16:56:54Z"
      }
     },
     {
@@ -3914,12 +3912,12 @@
      "adjustments": [],
      "market": {
       "p_home": 0.496,
-      "p_draw": 0.248,
-      "p_away": 0.256,
+      "p_draw": 0.249,
+      "p_away": 0.255,
       "p_over_2_5": 0.567,
       "model_minus_market": {
-       "home": -0.058,
-       "draw": 0.022,
+       "home": -0.057,
+       "draw": 0.021,
        "away": 0.036
       },
       "best_price": {
@@ -3936,8 +3934,8 @@
         "bookmaker": "1xBet"
        }
       },
-      "bookmakers": 18,
-      "fetched_utc": "2026-12-04T10:25:42Z"
+      "bookmakers": 19,
+      "fetched_utc": "2026-12-04T16:56:54Z"
      }
     },
     {
@@ -4004,13 +4002,13 @@
      ],
      "market": {
       "p_home": 0.417,
-      "p_draw": 0.26,
-      "p_away": 0.323,
+      "p_draw": 0.261,
+      "p_away": 0.322,
       "p_over_2_5": 0.568,
       "model_minus_market": {
        "home": -0.108,
        "draw": -0.011,
-       "away": 0.118
+       "away": 0.119
       },
       "best_price": {
        "home": {
@@ -4019,15 +4017,15 @@
        },
        "draw": {
         "price": 3.75,
-        "bookmaker": "Coolbet"
+        "bookmaker": "Betfair"
        },
        "away": {
         "price": 3.02,
         "bookmaker": "1xBet"
        }
       },
-      "bookmakers": 18,
-      "fetched_utc": "2026-12-04T10:25:42Z"
+      "bookmakers": 19,
+      "fetched_utc": "2026-12-04T16:56:54Z"
      }
     },
     {
@@ -4076,13 +4074,13 @@
      },
      "adjustments": [],
      "market": {
-      "p_home": 0.616,
+      "p_home": 0.617,
       "p_draw": 0.23,
       "p_away": 0.154,
-      "p_over_2_5": 0.505,
+      "p_over_2_5": 0.504,
       "model_minus_market": {
        "home": -0.022,
-       "draw": 0.003,
+       "draw": 0.004,
        "away": 0.019
       },
       "best_price": {
@@ -4091,16 +4089,16 @@
         "bookmaker": "1xBet"
        },
        "draw": {
-        "price": 4.2,
-        "bookmaker": "Coolbet"
+        "price": 4.3,
+        "bookmaker": "Betfair"
        },
        "away": {
         "price": 7.2,
         "bookmaker": "Betfair"
        }
       },
-      "bookmakers": 18,
-      "fetched_utc": "2026-12-04T10:25:42Z"
+      "bookmakers": 19,
+      "fetched_utc": "2026-12-04T16:56:54Z"
      }
     },
     {
@@ -4158,14 +4156,14 @@
       }
      ],
      "market": {
-      "p_home": 0.501,
+      "p_home": 0.498,
       "p_draw": 0.27,
-      "p_away": 0.229,
-      "p_over_2_5": 0.47,
+      "p_away": 0.231,
+      "p_over_2_5": 0.471,
       "model_minus_market": {
-       "home": 0.058,
-       "draw": -0.018,
-       "away": -0.039
+       "home": 0.061,
+       "draw": -0.019,
+       "away": -0.042
       },
       "best_price": {
        "home": {
@@ -4181,8 +4179,8 @@
         "bookmaker": "Betfair"
        }
       },
-      "bookmakers": 18,
-      "fetched_utc": "2026-12-04T10:25:42Z"
+      "bookmakers": 19,
+      "fetched_utc": "2026-12-04T16:56:54Z"
      }
     }
    ]
@@ -4822,7 +4820,7 @@
      "venue_ja": "サンガS",
      "fixture_check": "official schedule; matches June PDF round",
      "p_home": 0.449,
-     "p_draw": 0.267,
+     "p_draw": 0.266,
      "p_away": 0.284,
      "lean": "Open game",
      "home_xg": 1.41,
@@ -4852,7 +4850,7 @@
      "confidence": "medium",
      "results_only": {
       "p_home": 0.449,
-      "p_draw": 0.267,
+      "p_draw": 0.266,
       "p_away": 0.284
      },
      "adjustments": [],
@@ -5150,7 +5148,7 @@
      "kickoff_jst": "15:00",
      "venue_ja": "MUFG国立",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.64,
+     "p_home": 0.641,
      "p_draw": 0.217,
      "p_away": 0.142,
      "lean": "Strong lean Kashima Antlers",
@@ -5180,7 +5178,7 @@
      ],
      "confidence": "medium",
      "results_only": {
-      "p_home": 0.64,
+      "p_home": 0.641,
       "p_draw": 0.217,
       "p_away": 0.142
      },
@@ -5815,8 +5813,8 @@
    "points_now": 41,
    "projected_points": 75.8,
    "projected_gd": 39.9,
-   "p_title": 0.4844,
-   "p_top3": 0.8642,
+   "p_title": 0.4843,
+   "p_top3": 0.8645,
    "p_relegation": 0.0
   },
   {
@@ -5830,7 +5828,7 @@
    "projected_points": 71.7,
    "projected_gd": 35.5,
    "p_title": 0.2056,
-   "p_top3": 0.6512,
+   "p_top3": 0.6511,
    "p_relegation": 0.0
   },
   {
@@ -5857,8 +5855,8 @@
    "points_now": 32,
    "projected_points": 69.5,
    "projected_gd": 32.9,
-   "p_title": 0.1207,
-   "p_top3": 0.5048,
+   "p_title": 0.1208,
+   "p_top3": 0.5044,
    "p_relegation": 0.0
   },
   {
@@ -5871,8 +5869,8 @@
    "points_now": 30,
    "projected_points": 67.0,
    "projected_gd": 19.9,
-   "p_title": 0.0566,
-   "p_top3": 0.3106,
+   "p_title": 0.0565,
+   "p_top3": 0.311,
    "p_relegation": 0.0
   },
   {
@@ -5885,8 +5883,8 @@
    "points_now": 25,
    "projected_points": 63.0,
    "projected_gd": 16.7,
-   "p_title": 0.0149,
-   "p_top3": 0.1354,
+   "p_title": 0.015,
+   "p_top3": 0.1353,
    "p_relegation": 0.0
   },
   {
@@ -5899,7 +5897,7 @@
    "points_now": 27,
    "projected_points": 58.3,
    "projected_gd": 10.6,
-   "p_title": 0.003,
+   "p_title": 0.0031,
    "p_top3": 0.0333,
    "p_relegation": 0.0002
   },
@@ -5957,7 +5955,7 @@
    "projected_gd": -7.4,
    "p_title": 0.0,
    "p_top3": 0.001,
-   "p_relegation": 0.011
+   "p_relegation": 0.0109
   },
   {
    "team": "Nagoya Grampus",
@@ -5971,7 +5969,7 @@
    "projected_gd": -8.5,
    "p_title": 0.0,
    "p_top3": 0.0004,
-   "p_relegation": 0.0259
+   "p_relegation": 0.0257
   },
   {
    "team": "Cerezo Osaka",
@@ -5999,7 +5997,7 @@
    "projected_gd": -8.5,
    "p_title": 0.0,
    "p_top3": 0.0001,
-   "p_relegation": 0.0722
+   "p_relegation": 0.0726
   },
   {
    "team": "Shimizu S-Pulse",
@@ -6027,7 +6025,7 @@
    "projected_gd": -13.9,
    "p_title": 0.0,
    "p_top3": 0.0,
-   "p_relegation": 0.344
+   "p_relegation": 0.3437
   },
   {
    "team": "Mito HollyHock",
@@ -6041,7 +6039,7 @@
    "projected_gd": -25.6,
    "p_title": 0.0,
    "p_top3": 0.0,
-   "p_relegation": 0.437
+   "p_relegation": 0.4373
   },
   {
    "team": "JEF United Chiba",
@@ -6069,7 +6067,7 @@
    "projected_gd": -23.9,
    "p_title": 0.0,
    "p_top3": 0.0,
-   "p_relegation": 0.4647
+   "p_relegation": 0.4644
   },
   {
    "team": "Avispa Fukuoka",
@@ -6083,7 +6081,7 @@
    "projected_gd": -24.5,
    "p_title": 0.0,
    "p_top3": 0.0,
-   "p_relegation": 0.8747
+   "p_relegation": 0.8749
   }
  ],
  "season_history": [
