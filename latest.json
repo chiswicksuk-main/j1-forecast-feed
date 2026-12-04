@@ -1,7 +1,7 @@
 {
  "schema": "jls-forecast-feed/1",
- "created_utc": "2026-12-04T10:25:52Z",
- "data_through_jst": "2026-11-29 16:03",
+ "created_utc": "2026-12-04T12:25:03Z",
+ "data_through_jst": "2026-12-04 18:30",
  "model": {
   "name": "J League Scout forecaster",
   "version": "blend-0.2.0 w_elo=0.4 | markets v2 (lambda tilt) | elo-0.1.1 fb3a832281",
@@ -10,10 +10,10 @@
  },
  "track_record": {
   "this_season": {
-   "matches": 167,
-   "rounds": 17,
-   "published_rounds": 4,
-   "model_rps": 0.2141,
+   "matches": 168,
+   "rounds": 18,
+   "published_rounds": 5,
+   "model_rps": 0.2138,
    "baseline_rps": 0.2307,
    "note": "Ranked probability score, lower is better; baseline = league home/draw/away rates"
   },
@@ -170,14 +170,23 @@
     "model_running_avg": 0.2141,
     "baseline_running_avg": 0.2307,
     "source": "published"
+   },
+   {
+    "round": 18,
+    "matches": 1,
+    "model_rps": 0.1667,
+    "baseline_rps": 0.2253,
+    "model_running_avg": 0.2138,
+    "baseline_running_avg": 0.2307,
+    "source": "published"
    }
   ],
   "team_news_test": {
-   "matches": 25,
-   "with_adjustments": 0.2569,
-   "results_only": 0.2435,
-   "difference": 0.0134,
-   "difference_se": 0.0076,
+   "matches": 26,
+   "with_adjustments": 0.2535,
+   "results_only": 0.2396,
+   "difference": 0.0139,
+   "difference_se": 0.0073,
    "note": "Ranked probability score, lower is better. Negative difference = team news made forecasts better."
   },
   "tested_2021_to_now": {
@@ -192,15 +201,17 @@
   "fetched_utc": "2026-12-04T10:25:42Z",
   "regions": "eu",
   "events_in_snapshot": 10,
-  "matched_fixtures": 10,
+  "matched_fixtures": 9,
   "unmatched_names": [],
-  "events_not_on_card": [],
+  "events_not_on_card": [
+   "FC Tokyo vs Kawasaki Frontale (2026-12-04 18:30 JST)"
+  ],
   "quota_remaining": "482",
   "method": "Latest eligible snapshot strictly before each fixture's kick-off; average bookmaker implied probabilities with the margin removed proportionally."
  },
  "status": {
-  "model_run_utc": "2026-12-04T10:25:52Z",
-  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/47315732084",
+  "model_run_utc": "2026-12-04T12:25:03Z",
+  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/47333944169",
   "odds_fetched_utc": "2026-12-04T10:25:42Z",
   "odds_note": null,
   "team_news_sync": {
@@ -3457,88 +3468,6 @@
    "round": 18,
    "matches": [
     {
-     "site_match_slug": "fc-tokyo-vs-kawasaki-frontale-2026-12-04",
-     "home": "FC Tokyo",
-     "away": "Kawasaki Frontale",
-     "home_slug": "fc-tokyo",
-     "away_slug": "kawasaki-frontale",
-     "date_jst": "2026-12-04",
-     "kickoff_jst": "18:30",
-     "venue_ja": "MUFG国立",
-     "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.489,
-     "p_draw": 0.242,
-     "p_away": 0.269,
-     "lean": "Lean FC Tokyo",
-     "home_xg": 1.67,
-     "away_xg": 1.17,
-     "home_clean_sheet": 0.309,
-     "away_clean_sheet": 0.189,
-     "p_over_2_5": 0.54,
-     "p_btts": 0.56,
-     "likely_scores": [
-      {
-       "score": "1-1",
-       "p": 0.11
-      },
-      {
-       "score": "1-0",
-       "p": 0.1
-      },
-      {
-       "score": "2-1",
-       "p": 0.1
-      }
-     ],
-     "p_home_range80": [
-      0.442,
-      0.534
-     ],
-     "confidence": "medium",
-     "results_only": {
-      "p_home": 0.524,
-      "p_draw": 0.234,
-      "p_away": 0.242
-     },
-     "adjustments": [
-      {
-       "side": "home",
-       "team_id": "fc_tokyo",
-       "elo": -10.0,
-       "category": "team_news",
-       "reason": "Bangnagande Kashif out",
-       "source": "official: https://www.fctokyo.co.jp/news/details/344613/"
-      }
-     ],
-     "market": {
-      "p_home": 0.571,
-      "p_draw": 0.222,
-      "p_away": 0.206,
-      "p_over_2_5": 0.626,
-      "model_minus_market": {
-       "home": -0.082,
-       "draw": 0.02,
-       "away": 0.063
-      },
-      "best_price": {
-       "home": {
-        "price": 1.68,
-        "bookmaker": "Pinnacle"
-       },
-       "draw": {
-        "price": 4.6,
-        "bookmaker": "Betfair"
-       },
-       "away": {
-        "price": 4.9,
-        "bookmaker": "Betfair"
-       }
-      },
-      "bookmakers": 20,
-      "fetched_utc": "2026-12-04T06:24:37Z"
-     }
-    },
-    {
      "site_match_slug": "jef-united-chiba-vs-kashima-antlers-2026-12-05",
      "home": "JEF United Chiba",
      "away": "Kashima Antlers",
@@ -3578,7 +3507,7 @@
      ],
      "confidence": "higher",
      "results_only": {
-      "p_home": 0.188,
+      "p_home": 0.189,
       "p_draw": 0.222,
       "p_away": 0.589
      },
@@ -3630,16 +3559,16 @@
      "kickoff_jst": "14:00",
      "venue_ja": "味スタ",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.307,
+     "p_home": 0.308,
      "p_draw": 0.276,
-     "p_away": 0.417,
+     "p_away": 0.416,
      "lean": "Open game",
      "home_xg": 1.08,
      "away_xg": 1.3,
-     "home_clean_sheet": 0.272,
+     "home_clean_sheet": 0.273,
      "away_clean_sheet": 0.341,
      "p_over_2_5": 0.424,
-     "p_btts": 0.48,
+     "p_btts": 0.479,
      "likely_scores": [
       {
        "score": "1-1",
@@ -3655,14 +3584,14 @@
       }
      ],
      "p_home_range80": [
-      0.266,
-      0.345
+      0.267,
+      0.346
      ],
      "confidence": "higher",
      "results_only": {
-      "p_home": 0.292,
+      "p_home": 0.293,
       "p_draw": 0.274,
-      "p_away": 0.434
+      "p_away": 0.433
      },
      "adjustments": [
       {
@@ -3688,9 +3617,9 @@
       "p_away": 0.367,
       "p_over_2_5": 0.42,
       "model_minus_market": {
-       "home": -0.029,
+       "home": -0.028,
        "draw": -0.021,
-       "away": 0.05
+       "away": 0.049
       },
       "best_price": {
        "home": {
@@ -3721,15 +3650,15 @@
      "venue_ja": "埼玉",
      "fixture_check": "official schedule; matches June PDF round",
      "p_home": 0.518,
-     "p_draw": 0.245,
-     "p_away": 0.237,
+     "p_draw": 0.244,
+     "p_away": 0.238,
      "lean": "Lean Urawa Red Diamonds",
-     "home_xg": 1.65,
+     "home_xg": 1.66,
      "away_xg": 1.04,
-     "home_clean_sheet": 0.355,
+     "home_clean_sheet": 0.354,
      "away_clean_sheet": 0.191,
-     "p_over_2_5": 0.504,
-     "p_btts": 0.522,
+     "p_over_2_5": 0.505,
+     "p_btts": 0.523,
      "likely_scores": [
       {
        "score": "1-1",
@@ -3745,14 +3674,14 @@
       }
      ],
      "p_home_range80": [
-      0.467,
-      0.558
+      0.466,
+      0.557
      ],
      "confidence": "medium",
      "results_only": {
       "p_home": 0.447,
       "p_draw": 0.259,
-      "p_away": 0.293
+      "p_away": 0.294
      },
      "adjustments": [
       {
@@ -3803,13 +3732,13 @@
      "venue_ja": "ピースタ",
      "fixture_check": "official schedule; matches June PDF round",
      "p_home": 0.423,
-     "p_draw": 0.271,
+     "p_draw": 0.27,
      "p_away": 0.306,
      "lean": "Open game",
      "home_xg": 1.35,
-     "away_xg": 1.11,
+     "away_xg": 1.1,
      "home_clean_sheet": 0.331,
-     "away_clean_sheet": 0.26,
+     "away_clean_sheet": 0.259,
      "p_over_2_5": 0.444,
      "p_btts": 0.495,
      "likely_scores": [
@@ -3833,7 +3762,7 @@
      "confidence": "medium",
      "results_only": {
       "p_home": 0.423,
-      "p_draw": 0.271,
+      "p_draw": 0.27,
       "p_away": 0.306
      },
      "adjustments": [],
@@ -3875,16 +3804,16 @@
      "kickoff_jst": "15:00",
      "venue_ja": "ハナサカ",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.549,
-     "p_draw": 0.236,
+     "p_home": 0.55,
+     "p_draw": 0.235,
      "p_away": 0.215,
-     "lean": "Lean Cerezo Osaka",
+     "lean": "Strong lean Cerezo Osaka",
      "home_xg": 1.75,
      "away_xg": 1.0,
      "home_clean_sheet": 0.367,
-     "away_clean_sheet": 0.174,
-     "p_over_2_5": 0.519,
-     "p_btts": 0.523,
+     "away_clean_sheet": 0.173,
+     "p_over_2_5": 0.52,
+     "p_btts": 0.524,
      "likely_scores": [
       {
        "score": "1-1",
@@ -3900,13 +3829,13 @@
       }
      ],
      "p_home_range80": [
-      0.504,
-      0.596
+      0.505,
+      0.597
      ],
      "confidence": "medium",
      "results_only": {
-      "p_home": 0.549,
-      "p_draw": 0.236,
+      "p_home": 0.55,
+      "p_draw": 0.235,
       "p_away": 0.215
      },
      "adjustments": [],
@@ -3916,8 +3845,8 @@
       "p_away": 0.237,
       "p_over_2_5": 0.538,
       "model_minus_market": {
-       "home": 0.038,
-       "draw": -0.016,
+       "home": 0.039,
+       "draw": -0.017,
        "away": -0.022
       },
       "best_price": {
@@ -3948,16 +3877,16 @@
      "kickoff_jst": "14:00",
      "venue_ja": "Eピース",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.438,
-     "p_draw": 0.271,
+     "p_home": 0.439,
+     "p_draw": 0.27,
      "p_away": 0.291,
      "lean": "Open game",
      "home_xg": 1.37,
-     "away_xg": 1.06,
-     "home_clean_sheet": 0.345,
-     "away_clean_sheet": 0.255,
-     "p_over_2_5": 0.439,
-     "p_btts": 0.488,
+     "away_xg": 1.07,
+     "home_clean_sheet": 0.344,
+     "away_clean_sheet": 0.253,
+     "p_over_2_5": 0.44,
+     "p_btts": 0.489,
      "likely_scores": [
       {
        "score": "1-1",
@@ -3974,12 +3903,12 @@
      ],
      "p_home_range80": [
       0.399,
-      0.483
+      0.484
      ],
      "confidence": "medium",
      "results_only": {
-      "p_home": 0.438,
-      "p_draw": 0.271,
+      "p_home": 0.439,
+      "p_draw": 0.27,
       "p_away": 0.291
      },
      "adjustments": [],
@@ -4026,9 +3955,9 @@
      "p_away": 0.441,
      "lean": "Open game",
      "home_xg": 1.25,
-     "away_xg": 1.54,
-     "home_clean_sheet": 0.214,
-     "away_clean_sheet": 0.285,
+     "away_xg": 1.55,
+     "home_clean_sheet": 0.213,
+     "away_clean_sheet": 0.286,
      "p_over_2_5": 0.53,
      "p_btts": 0.562,
      "likely_scores": [
@@ -4046,12 +3975,12 @@
       }
      ],
      "p_home_range80": [
-      0.27,
-      0.346
+      0.269,
+      0.345
      ],
      "confidence": "higher",
      "results_only": {
-      "p_home": 0.371,
+      "p_home": 0.37,
       "p_draw": 0.258,
       "p_away": 0.372
      },
@@ -4079,7 +4008,7 @@
       "p_away": 0.323,
       "p_over_2_5": 0.568,
       "model_minus_market": {
-       "home": -0.107,
+       "home": -0.108,
        "draw": -0.011,
        "away": 0.118
       },
@@ -4112,19 +4041,19 @@
      "venue_ja": "三協F柏",
      "fixture_check": "official schedule; matches June PDF round",
      "p_home": 0.594,
-     "p_draw": 0.234,
-     "p_away": 0.172,
+     "p_draw": 0.233,
+     "p_away": 0.173,
      "lean": "Strong lean Kashiwa Reysol",
      "home_xg": 1.74,
-     "away_xg": 0.81,
-     "home_clean_sheet": 0.443,
-     "away_clean_sheet": 0.176,
-     "p_over_2_5": 0.47,
-     "p_btts": 0.459,
+     "away_xg": 0.82,
+     "home_clean_sheet": 0.442,
+     "away_clean_sheet": 0.175,
+     "p_over_2_5": 0.471,
+     "p_btts": 0.46,
      "likely_scores": [
       {
        "score": "1-0",
-       "p": 0.14
+       "p": 0.13
       },
       {
        "score": "2-0",
@@ -4137,13 +4066,13 @@
      ],
      "p_home_range80": [
       0.551,
-      0.636
+      0.637
      ],
      "confidence": "medium",
      "results_only": {
       "p_home": 0.594,
-      "p_draw": 0.234,
-      "p_away": 0.172
+      "p_draw": 0.233,
+      "p_away": 0.173
      },
      "adjustments": [],
      "market": {
@@ -4152,8 +4081,8 @@
       "p_away": 0.154,
       "p_over_2_5": 0.505,
       "model_minus_market": {
-       "home": -0.023,
-       "draw": 0.004,
+       "home": -0.022,
+       "draw": 0.003,
        "away": 0.019
       },
       "best_price": {
@@ -4185,7 +4114,7 @@
      "venue_ja": "Gスタ",
      "fixture_check": "official schedule; matches June PDF round",
      "p_home": 0.559,
-     "p_draw": 0.252,
+     "p_draw": 0.251,
      "p_away": 0.19,
      "lean": "Strong lean Machida Zelvia",
      "home_xg": 1.59,
@@ -4193,7 +4122,7 @@
      "home_clean_sheet": 0.447,
      "away_clean_sheet": 0.205,
      "p_over_2_5": 0.428,
-     "p_btts": 0.439,
+     "p_btts": 0.44,
      "likely_scores": [
       {
        "score": "1-0",
@@ -4271,16 +4200,16 @@
      "kickoff_jst": "14:00",
      "venue_ja": "アイスタ",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.218,
+     "p_home": 0.219,
      "p_draw": 0.257,
      "p_away": 0.524,
      "lean": "Lean Vissel Kobe",
      "home_xg": 0.89,
      "away_xg": 1.54,
      "home_clean_sheet": 0.215,
-     "away_clean_sheet": 0.41,
-     "p_over_2_5": 0.438,
-     "p_btts": 0.463,
+     "away_clean_sheet": 0.409,
+     "p_over_2_5": 0.439,
+     "p_btts": 0.464,
      "likely_scores": [
       {
        "score": "0-1",
@@ -4296,12 +4225,12 @@
       }
      ],
      "p_home_range80": [
-      0.193,
-      0.246
+      0.194,
+      0.247
      ],
      "confidence": "higher",
      "results_only": {
-      "p_home": 0.218,
+      "p_home": 0.219,
       "p_draw": 0.257,
       "p_away": 0.524
      },
@@ -4318,16 +4247,16 @@
      "kickoff_jst": "14:00",
      "venue_ja": "ハナサカ",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.249,
+     "p_home": 0.25,
      "p_draw": 0.252,
      "p_away": 0.499,
      "lean": "Lean Machida Zelvia",
-     "home_xg": 1.03,
-     "away_xg": 1.57,
+     "home_xg": 1.04,
+     "away_xg": 1.58,
      "home_clean_sheet": 0.207,
-     "away_clean_sheet": 0.356,
-     "p_over_2_5": 0.484,
-     "p_btts": 0.511,
+     "away_clean_sheet": 0.354,
+     "p_over_2_5": 0.485,
+     "p_btts": 0.512,
      "likely_scores": [
       {
        "score": "1-1",
@@ -4344,11 +4273,11 @@
      ],
      "p_home_range80": [
       0.217,
-      0.286
+      0.287
      ],
      "confidence": "higher",
      "results_only": {
-      "p_home": 0.249,
+      "p_home": 0.25,
       "p_draw": 0.252,
       "p_away": 0.499
      },
@@ -4366,15 +4295,15 @@
      "venue_ja": "パナスタ",
      "fixture_check": "official schedule; matches June PDF round",
      "p_home": 0.503,
-     "p_draw": 0.262,
-     "p_away": 0.236,
+     "p_draw": 0.261,
+     "p_away": 0.235,
      "lean": "Lean Gamba Osaka",
-     "home_xg": 1.49,
+     "home_xg": 1.5,
      "away_xg": 0.93,
-     "home_clean_sheet": 0.394,
-     "away_clean_sheet": 0.225,
-     "p_over_2_5": 0.437,
-     "p_btts": 0.47,
+     "home_clean_sheet": 0.393,
+     "away_clean_sheet": 0.224,
+     "p_over_2_5": 0.438,
+     "p_btts": 0.471,
      "likely_scores": [
       {
        "score": "1-0",
@@ -4396,8 +4325,8 @@
      "confidence": "medium",
      "results_only": {
       "p_home": 0.503,
-      "p_draw": 0.262,
-      "p_away": 0.236
+      "p_draw": 0.261,
+      "p_away": 0.235
      },
      "adjustments": [],
      "market": null
@@ -4414,14 +4343,14 @@
      "fixture_check": "official schedule; matches June PDF round",
      "p_home": 0.532,
      "p_draw": 0.236,
-     "p_away": 0.233,
+     "p_away": 0.232,
      "lean": "Lean Yokohama F. Marinos",
      "home_xg": 1.75,
      "away_xg": 1.07,
      "home_clean_sheet": 0.342,
      "away_clean_sheet": 0.174,
-     "p_over_2_5": 0.536,
-     "p_btts": 0.544,
+     "p_over_2_5": 0.535,
+     "p_btts": 0.543,
      "likely_scores": [
       {
        "score": "1-1",
@@ -4437,14 +4366,14 @@
       }
      ],
      "p_home_range80": [
-      0.484,
-      0.583
+      0.485,
+      0.584
      ],
      "confidence": "medium",
      "results_only": {
       "p_home": 0.532,
       "p_draw": 0.236,
-      "p_away": 0.233
+      "p_away": 0.232
      },
      "adjustments": [],
      "market": null
@@ -4459,13 +4388,13 @@
      "kickoff_jst": "14:00",
      "venue_ja": "サンガS",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.547,
+     "p_home": 0.546,
      "p_draw": 0.232,
-     "p_away": 0.221,
+     "p_away": 0.222,
      "lean": "Lean Kyoto Sanga",
      "home_xg": 1.79,
      "away_xg": 1.05,
-     "home_clean_sheet": 0.349,
+     "home_clean_sheet": 0.348,
      "away_clean_sheet": 0.167,
      "p_over_2_5": 0.541,
      "p_btts": 0.543,
@@ -4484,14 +4413,14 @@
       }
      ],
      "p_home_range80": [
-      0.496,
-      0.589
+      0.495,
+      0.588
      ],
      "confidence": "medium",
      "results_only": {
-      "p_home": 0.547,
+      "p_home": 0.546,
       "p_draw": 0.232,
-      "p_away": 0.221
+      "p_away": 0.222
      },
      "adjustments": [],
      "market": null
@@ -4512,9 +4441,9 @@
      "lean": "Open game",
      "home_xg": 1.06,
      "away_xg": 1.38,
-     "home_clean_sheet": 0.251,
+     "home_clean_sheet": 0.25,
      "away_clean_sheet": 0.345,
-     "p_over_2_5": 0.442,
+     "p_over_2_5": 0.443,
      "p_btts": 0.491,
      "likely_scores": [
       {
@@ -4554,14 +4483,14 @@
      "venue_ja": "Eピース",
      "fixture_check": "official schedule; matches June PDF round",
      "p_home": 0.421,
-     "p_draw": 0.268,
+     "p_draw": 0.267,
      "p_away": 0.311,
      "lean": "Open game",
      "home_xg": 1.37,
-     "away_xg": 1.13,
+     "away_xg": 1.14,
      "home_clean_sheet": 0.321,
-     "away_clean_sheet": 0.255,
-     "p_over_2_5": 0.457,
+     "away_clean_sheet": 0.254,
+     "p_over_2_5": 0.458,
      "p_btts": 0.506,
      "likely_scores": [
       {
@@ -4584,7 +4513,7 @@
      "confidence": "medium",
      "results_only": {
       "p_home": 0.421,
-      "p_draw": 0.268,
+      "p_draw": 0.267,
       "p_away": 0.311
      },
      "adjustments": [],
@@ -4606,10 +4535,10 @@
      "lean": "Lean Nagoya Grampus",
      "home_xg": 1.66,
      "away_xg": 0.98,
-     "home_clean_sheet": 0.377,
+     "home_clean_sheet": 0.376,
      "away_clean_sheet": 0.19,
-     "p_over_2_5": 0.49,
-     "p_btts": 0.504,
+     "p_over_2_5": 0.491,
+     "p_btts": 0.505,
      "likely_scores": [
       {
        "score": "1-0",
@@ -4647,39 +4576,39 @@
      "kickoff_jst": "15:00",
      "venue_ja": "埼玉",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.39,
+     "p_home": 0.392,
      "p_draw": 0.251,
-     "p_away": 0.359,
+     "p_away": 0.357,
      "lean": "Open game",
      "home_xg": 1.45,
-     "away_xg": 1.38,
-     "home_clean_sheet": 0.25,
+     "away_xg": 1.37,
+     "home_clean_sheet": 0.253,
      "away_clean_sheet": 0.234,
-     "p_over_2_5": 0.54,
-     "p_btts": 0.574,
+     "p_over_2_5": 0.537,
+     "p_btts": 0.572,
      "likely_scores": [
       {
        "score": "1-1",
        "p": 0.12
       },
       {
-       "score": "2-1",
+       "score": "1-0",
        "p": 0.09
       },
       {
-       "score": "1-0",
+       "score": "2-1",
        "p": 0.09
       }
      ],
      "p_home_range80": [
-      0.345,
-      0.429
+      0.347,
+      0.431
      ],
      "confidence": "medium",
      "results_only": {
-      "p_home": 0.39,
+      "p_home": 0.392,
       "p_draw": 0.251,
-      "p_away": 0.359
+      "p_away": 0.357
      },
      "adjustments": [],
      "market": null
@@ -4694,16 +4623,16 @@
      "kickoff_jst": "15:00",
      "venue_ja": "ベススタ",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.199,
+     "p_home": 0.196,
      "p_draw": 0.254,
-     "p_away": 0.547,
+     "p_away": 0.55,
      "lean": "Lean FC Tokyo",
-     "home_xg": 0.83,
+     "home_xg": 0.82,
      "away_xg": 1.56,
      "home_clean_sheet": 0.209,
-     "away_clean_sheet": 0.437,
-     "p_over_2_5": 0.428,
-     "p_btts": 0.445,
+     "away_clean_sheet": 0.441,
+     "p_over_2_5": 0.426,
+     "p_btts": 0.442,
      "likely_scores": [
       {
        "score": "0-1",
@@ -4719,14 +4648,14 @@
       }
      ],
      "p_home_range80": [
-      0.172,
-      0.228
+      0.17,
+      0.225
      ],
      "confidence": "higher",
      "results_only": {
-      "p_home": 0.199,
+      "p_home": 0.196,
       "p_draw": 0.254,
-      "p_away": 0.547
+      "p_away": 0.55
      },
      "adjustments": [],
      "market": null
@@ -4752,9 +4681,9 @@
      "lean": "Open game",
      "home_xg": 1.25,
      "away_xg": 1.13,
-     "home_clean_sheet": 0.324,
-     "away_clean_sheet": 0.286,
-     "p_over_2_5": 0.425,
+     "home_clean_sheet": 0.323,
+     "away_clean_sheet": 0.285,
+     "p_over_2_5": 0.426,
      "p_btts": 0.483,
      "likely_scores": [
       {
@@ -4793,16 +4722,16 @@
      "kickoff_jst": "19:00",
      "venue_ja": "パナスタ",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.322,
+     "p_home": 0.323,
      "p_draw": 0.258,
-     "p_away": 0.42,
+     "p_away": 0.419,
      "lean": "Open game",
      "home_xg": 1.23,
      "away_xg": 1.44,
-     "home_clean_sheet": 0.237,
-     "away_clean_sheet": 0.292,
-     "p_over_2_5": 0.499,
-     "p_btts": 0.54,
+     "home_clean_sheet": 0.236,
+     "away_clean_sheet": 0.291,
+     "p_over_2_5": 0.5,
+     "p_btts": 0.541,
      "likely_scores": [
       {
        "score": "1-1",
@@ -4823,9 +4752,9 @@
      ],
      "confidence": "higher",
      "results_only": {
-      "p_home": 0.322,
+      "p_home": 0.323,
       "p_draw": 0.258,
-      "p_away": 0.42
+      "p_away": 0.419
      },
      "adjustments": [],
      "market": null
@@ -4842,14 +4771,14 @@
      "fixture_check": "official schedule; matches June PDF round",
      "p_home": 0.302,
      "p_draw": 0.264,
-     "p_away": 0.434,
+     "p_away": 0.435,
      "lean": "Open game",
      "home_xg": 1.13,
      "away_xg": 1.42,
      "home_clean_sheet": 0.243,
      "away_clean_sheet": 0.322,
      "p_over_2_5": 0.469,
-     "p_btts": 0.513,
+     "p_btts": 0.514,
      "likely_scores": [
       {
        "score": "1-1",
@@ -4872,7 +4801,7 @@
      "results_only": {
       "p_home": 0.302,
       "p_draw": 0.264,
-      "p_away": 0.434
+      "p_away": 0.435
      },
      "adjustments": [],
      "market": null
@@ -4892,15 +4821,15 @@
      "kickoff_jst": "13:00",
      "venue_ja": "サンガS",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.45,
-     "p_draw": 0.266,
-     "p_away": 0.283,
-     "lean": "Lean Kyoto Sanga",
-     "home_xg": 1.42,
+     "p_home": 0.449,
+     "p_draw": 0.267,
+     "p_away": 0.284,
+     "lean": "Open game",
+     "home_xg": 1.41,
      "away_xg": 1.06,
      "home_clean_sheet": 0.345,
-     "away_clean_sheet": 0.243,
-     "p_over_2_5": 0.451,
+     "away_clean_sheet": 0.244,
+     "p_over_2_5": 0.45,
      "p_btts": 0.496,
      "likely_scores": [
       {
@@ -4912,19 +4841,19 @@
        "p": 0.12
       },
       {
-       "score": "2-1",
+       "score": "0-1",
        "p": 0.09
       }
      ],
      "p_home_range80": [
       0.408,
-      0.491
+      0.49
      ],
      "confidence": "medium",
      "results_only": {
-      "p_home": 0.45,
-      "p_draw": 0.266,
-      "p_away": 0.283
+      "p_home": 0.449,
+      "p_draw": 0.267,
+      "p_away": 0.284
      },
      "adjustments": [],
      "market": null
@@ -4941,14 +4870,14 @@
      "fixture_check": "official schedule; matches June PDF round",
      "p_home": 0.323,
      "p_draw": 0.252,
-     "p_away": 0.425,
+     "p_away": 0.426,
      "lean": "Open game",
      "home_xg": 1.28,
-     "away_xg": 1.5,
+     "away_xg": 1.51,
      "home_clean_sheet": 0.222,
-     "away_clean_sheet": 0.279,
-     "p_over_2_5": 0.526,
-     "p_btts": 0.561,
+     "away_clean_sheet": 0.278,
+     "p_over_2_5": 0.527,
+     "p_btts": 0.562,
      "likely_scores": [
       {
        "score": "1-1",
@@ -4971,7 +4900,7 @@
      "results_only": {
       "p_home": 0.323,
       "p_draw": 0.252,
-      "p_away": 0.425
+      "p_away": 0.426
      },
      "adjustments": [],
      "market": null
@@ -4992,10 +4921,10 @@
      "lean": "Lean Sanfrecce Hiroshima",
      "home_xg": 1.02,
      "away_xg": 1.63,
-     "home_clean_sheet": 0.197,
-     "away_clean_sheet": 0.36,
-     "p_over_2_5": 0.493,
-     "p_btts": 0.514,
+     "home_clean_sheet": 0.196,
+     "away_clean_sheet": 0.359,
+     "p_over_2_5": 0.494,
+     "p_btts": 0.515,
      "likely_scores": [
       {
        "score": "1-1",
@@ -5003,7 +4932,7 @@
       },
       {
        "score": "0-1",
-       "p": 0.12
+       "p": 0.11
       },
       {
        "score": "1-2",
@@ -5033,24 +4962,24 @@
      "kickoff_jst": "14:00",
      "venue_ja": "水戸信ス",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.17,
+     "p_home": 0.168,
      "p_draw": 0.224,
-     "p_away": 0.606,
+     "p_away": 0.608,
      "lean": "Strong lean FC Tokyo",
-     "home_xg": 0.85,
-     "away_xg": 1.84,
+     "home_xg": 0.84,
+     "away_xg": 1.83,
      "home_clean_sheet": 0.16,
-     "away_clean_sheet": 0.425,
-     "p_over_2_5": 0.504,
-     "p_btts": 0.483,
+     "away_clean_sheet": 0.43,
+     "p_over_2_5": 0.501,
+     "p_btts": 0.479,
      "likely_scores": [
       {
        "score": "0-1",
-       "p": 0.12
+       "p": 0.13
       },
       {
        "score": "0-2",
-       "p": 0.11
+       "p": 0.12
       },
       {
        "score": "1-1",
@@ -5058,14 +4987,14 @@
       }
      ],
      "p_home_range80": [
-      0.148,
-      0.201
+      0.146,
+      0.199
      ],
      "confidence": "higher",
      "results_only": {
-      "p_home": 0.17,
+      "p_home": 0.168,
       "p_draw": 0.224,
-      "p_away": 0.606
+      "p_away": 0.608
      },
      "adjustments": [],
      "market": null
@@ -5080,7 +5009,7 @@
      "kickoff_jst": "14:30",
      "venue_ja": "ベススタ",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.373,
+     "p_home": 0.374,
      "p_draw": 0.296,
      "p_away": 0.331,
      "lean": "Open game",
@@ -5110,7 +5039,7 @@
      ],
      "confidence": "higher",
      "results_only": {
-      "p_home": 0.373,
+      "p_home": 0.374,
       "p_draw": 0.296,
       "p_away": 0.331
      },
@@ -5132,9 +5061,9 @@
      "p_away": 0.402,
      "lean": "Open game",
      "home_xg": 1.22,
-     "away_xg": 1.37,
+     "away_xg": 1.36,
      "home_clean_sheet": 0.255,
-     "away_clean_sheet": 0.296,
+     "away_clean_sheet": 0.295,
      "p_over_2_5": 0.478,
      "p_btts": 0.525,
      "likely_scores": [
@@ -5152,7 +5081,7 @@
       }
      ],
      "p_home_range80": [
-      0.296,
+      0.297,
       0.377
      ],
      "confidence": "medium",
@@ -5174,15 +5103,15 @@
      "kickoff_jst": "15:00",
      "venue_ja": "ノエスタ",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.493,
+     "p_home": 0.492,
      "p_draw": 0.253,
-     "p_away": 0.255,
+     "p_away": 0.256,
      "lean": "Lean Vissel Kobe",
      "home_xg": 1.57,
      "away_xg": 1.05,
-     "home_clean_sheet": 0.35,
+     "home_clean_sheet": 0.348,
      "away_clean_sheet": 0.209,
-     "p_over_2_5": 0.486,
+     "p_over_2_5": 0.487,
      "p_btts": 0.515,
      "likely_scores": [
       {
@@ -5199,14 +5128,14 @@
       }
      ],
      "p_home_range80": [
-      0.447,
-      0.536
+      0.446,
+      0.535
      ],
      "confidence": "medium",
      "results_only": {
-      "p_home": 0.493,
+      "p_home": 0.492,
       "p_draw": 0.253,
-      "p_away": 0.255
+      "p_away": 0.256
      },
      "adjustments": [],
      "market": null
@@ -5268,16 +5197,16 @@
      "kickoff_jst": "16:00",
      "venue_ja": "U等々力",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.365,
+     "p_home": 0.362,
      "p_draw": 0.248,
-     "p_away": 0.388,
+     "p_away": 0.39,
      "lean": "Open game",
-     "home_xg": 1.42,
+     "home_xg": 1.41,
      "away_xg": 1.48,
-     "home_clean_sheet": 0.229,
-     "away_clean_sheet": 0.241,
-     "p_over_2_5": 0.554,
-     "p_btts": 0.586,
+     "home_clean_sheet": 0.228,
+     "away_clean_sheet": 0.244,
+     "p_over_2_5": 0.552,
+     "p_btts": 0.584,
      "likely_scores": [
       {
        "score": "1-1",
@@ -5288,19 +5217,19 @@
        "p": 0.09
       },
       {
-       "score": "2-1",
+       "score": "0-1",
        "p": 0.08
       }
      ],
      "p_home_range80": [
-      0.32,
-      0.41
+      0.317,
+      0.407
      ],
      "confidence": "medium",
      "results_only": {
-      "p_home": 0.365,
+      "p_home": 0.362,
       "p_draw": 0.248,
-      "p_away": 0.388
+      "p_away": 0.39
      },
      "adjustments": [],
      "market": null
@@ -5321,10 +5250,10 @@
      "lean": "Lean Machida Zelvia",
      "home_xg": 1.03,
      "away_xg": 1.48,
-     "home_clean_sheet": 0.228,
-     "away_clean_sheet": 0.358,
-     "p_over_2_5": 0.458,
-     "p_btts": 0.496,
+     "home_clean_sheet": 0.227,
+     "away_clean_sheet": 0.357,
+     "p_over_2_5": 0.459,
+     "p_btts": 0.497,
      "likely_scores": [
       {
        "score": "1-1",
@@ -5367,16 +5296,16 @@
      "kickoff_jst": "",
      "venue_ja": "サンガS",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.353,
-     "p_draw": 0.255,
-     "p_away": 0.392,
+     "p_home": 0.351,
+     "p_draw": 0.256,
+     "p_away": 0.393,
      "lean": "Open game",
-     "home_xg": 1.33,
+     "home_xg": 1.32,
      "away_xg": 1.42,
-     "home_clean_sheet": 0.243,
-     "away_clean_sheet": 0.264,
-     "p_over_2_5": 0.518,
-     "p_btts": 0.557,
+     "home_clean_sheet": 0.242,
+     "away_clean_sheet": 0.266,
+     "p_over_2_5": 0.516,
+     "p_btts": 0.556,
      "likely_scores": [
       {
        "score": "1-1",
@@ -5392,14 +5321,14 @@
       }
      ],
      "p_home_range80": [
-      0.311,
-      0.392
+      0.309,
+      0.39
      ],
      "confidence": "medium",
      "results_only": {
-      "p_home": 0.385,
+      "p_home": 0.383,
       "p_draw": 0.256,
-      "p_away": 0.359
+      "p_away": 0.36
      },
      "adjustments": [
       {
@@ -5423,16 +5352,16 @@
      "kickoff_jst": "",
      "venue_ja": "未定",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.259,
-     "p_draw": 0.253,
-     "p_away": 0.488,
+     "p_home": 0.255,
+     "p_draw": 0.254,
+     "p_away": 0.491,
      "lean": "Lean FC Tokyo",
-     "home_xg": 1.06,
+     "home_xg": 1.05,
      "away_xg": 1.56,
      "home_clean_sheet": 0.211,
-     "away_clean_sheet": 0.346,
-     "p_over_2_5": 0.486,
-     "p_btts": 0.516,
+     "away_clean_sheet": 0.351,
+     "p_over_2_5": 0.483,
+     "p_btts": 0.513,
      "likely_scores": [
       {
        "score": "1-1",
@@ -5440,7 +5369,7 @@
       },
       {
        "score": "0-1",
-       "p": 0.11
+       "p": 0.12
       },
       {
        "score": "1-2",
@@ -5448,14 +5377,14 @@
       }
      ],
      "p_home_range80": [
-      0.226,
-      0.297
+      0.223,
+      0.293
      ],
      "confidence": "higher",
      "results_only": {
-      "p_home": 0.259,
-      "p_draw": 0.253,
-      "p_away": 0.488
+      "p_home": 0.255,
+      "p_draw": 0.254,
+      "p_away": 0.491
      },
      "adjustments": [],
      "market": null
@@ -5471,15 +5400,15 @@
      "venue_ja": "Eピース",
      "fixture_check": "official schedule; matches June PDF round",
      "p_home": 0.591,
-     "p_draw": 0.235,
+     "p_draw": 0.234,
      "p_away": 0.175,
      "lean": "Strong lean Sanfrecce Hiroshima",
-     "home_xg": 1.73,
+     "home_xg": 1.74,
      "away_xg": 0.82,
-     "home_clean_sheet": 0.44,
-     "away_clean_sheet": 0.177,
-     "p_over_2_5": 0.47,
-     "p_btts": 0.461,
+     "home_clean_sheet": 0.439,
+     "away_clean_sheet": 0.176,
+     "p_over_2_5": 0.471,
+     "p_btts": 0.462,
      "likely_scores": [
       {
        "score": "1-0",
@@ -5501,7 +5430,7 @@
      "confidence": "medium",
      "results_only": {
       "p_home": 0.591,
-      "p_draw": 0.235,
+      "p_draw": 0.234,
       "p_away": 0.175
      },
      "adjustments": [],
@@ -5525,8 +5454,8 @@
      "away_xg": 0.91,
      "home_clean_sheet": 0.401,
      "away_clean_sheet": 0.188,
-     "p_over_2_5": 0.477,
-     "p_btts": 0.486,
+     "p_over_2_5": 0.478,
+     "p_btts": 0.487,
      "likely_scores": [
       {
        "score": "1-0",
@@ -5542,7 +5471,7 @@
       }
      ],
      "p_home_range80": [
-      0.507,
+      0.508,
       0.598
      ],
      "confidence": "medium",
@@ -5582,7 +5511,7 @@
      "home_clean_sheet": 0.451,
      "away_clean_sheet": 0.125,
      "p_over_2_5": 0.549,
-     "p_btts": 0.48,
+     "p_btts": 0.481,
      "likely_scores": [
       {
        "score": "2-0",
@@ -5620,16 +5549,16 @@
      "kickoff_jst": "",
      "venue_ja": "ノエスタ",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.474,
+     "p_home": 0.476,
      "p_draw": 0.248,
-     "p_away": 0.279,
+     "p_away": 0.276,
      "lean": "Lean Vissel Kobe",
      "home_xg": 1.6,
-     "away_xg": 1.17,
-     "home_clean_sheet": 0.31,
-     "away_clean_sheet": 0.201,
-     "p_over_2_5": 0.524,
-     "p_btts": 0.551,
+     "away_xg": 1.16,
+     "home_clean_sheet": 0.314,
+     "away_clean_sheet": 0.202,
+     "p_over_2_5": 0.521,
+     "p_btts": 0.548,
      "likely_scores": [
       {
        "score": "1-1",
@@ -5645,14 +5574,14 @@
       }
      ],
      "p_home_range80": [
-      0.433,
-      0.52
+      0.435,
+      0.522
      ],
      "confidence": "medium",
      "results_only": {
-      "p_home": 0.509,
+      "p_home": 0.511,
       "p_draw": 0.24,
-      "p_away": 0.251
+      "p_away": 0.249
      },
      "adjustments": [
       {
@@ -5684,8 +5613,8 @@
      "away_xg": 1.02,
      "home_clean_sheet": 0.362,
      "away_clean_sheet": 0.269,
-     "p_over_2_5": 0.411,
-     "p_btts": 0.466,
+     "p_over_2_5": 0.412,
+     "p_btts": 0.467,
      "likely_scores": [
       {
        "score": "1-1",
@@ -5729,7 +5658,7 @@
      "lean": "Strong lean Kashima Antlers",
      "home_xg": 2.04,
      "away_xg": 0.78,
-     "home_clean_sheet": 0.458,
+     "home_clean_sheet": 0.457,
      "away_clean_sheet": 0.13,
      "p_over_2_5": 0.536,
      "p_btts": 0.472,
@@ -5780,15 +5709,15 @@
      "venue_ja": "ヤンマー",
      "fixture_check": "official schedule; matches June PDF round",
      "p_home": 0.45,
-     "p_draw": 0.249,
+     "p_draw": 0.248,
      "p_away": 0.302,
-     "lean": "Open game",
+     "lean": "Lean Cerezo Osaka",
      "home_xg": 1.57,
      "away_xg": 1.24,
-     "home_clean_sheet": 0.289,
-     "away_clean_sheet": 0.208,
-     "p_over_2_5": 0.533,
-     "p_btts": 0.563,
+     "home_clean_sheet": 0.288,
+     "away_clean_sheet": 0.207,
+     "p_over_2_5": 0.534,
+     "p_btts": 0.564,
      "likely_scores": [
       {
        "score": "1-1",
@@ -5804,12 +5733,12 @@
       }
      ],
      "p_home_range80": [
-      0.406,
+      0.407,
       0.499
      ],
      "confidence": "medium",
      "results_only": {
-      "p_home": 0.397,
+      "p_home": 0.398,
       "p_draw": 0.255,
       "p_away": 0.347
      },
@@ -5836,14 +5765,14 @@
      "venue_ja": "MUFG国立",
      "fixture_check": "official schedule; matches June PDF round",
      "p_home": 0.294,
-     "p_draw": 0.281,
-     "p_away": 0.426,
+     "p_draw": 0.28,
+     "p_away": 0.425,
      "lean": "Open game",
-     "home_xg": 1.01,
+     "home_xg": 1.02,
      "away_xg": 1.28,
      "home_clean_sheet": 0.277,
      "away_clean_sheet": 0.362,
-     "p_over_2_5": 0.403,
+     "p_over_2_5": 0.404,
      "p_btts": 0.461,
      "likely_scores": [
       {
@@ -5861,13 +5790,13 @@
      ],
      "p_home_range80": [
       0.259,
-      0.333
+      0.334
      ],
      "confidence": "higher",
      "results_only": {
       "p_home": 0.294,
-      "p_draw": 0.281,
-      "p_away": 0.426
+      "p_draw": 0.28,
+      "p_away": 0.425
      },
      "adjustments": [],
      "market": null
@@ -5879,15 +5808,15 @@
   {
    "team": "FC Tokyo",
    "team_slug": "fc-tokyo",
-   "elo": 1619,
-   "rating": 57.5,
-   "goals_for_vs_avg": 1.41,
-   "goals_against_vs_avg": 0.97,
-   "points_now": 38,
-   "projected_points": 74.6,
-   "projected_gd": 39.5,
-   "p_title": 0.4242,
-   "p_top3": 0.8176,
+   "elo": 1621,
+   "rating": 57.8,
+   "goals_for_vs_avg": 1.4,
+   "goals_against_vs_avg": 0.96,
+   "points_now": 41,
+   "projected_points": 75.8,
+   "projected_gd": 39.9,
+   "p_title": 0.4844,
+   "p_top3": 0.8642,
    "p_relegation": 0.0
   },
   {
@@ -5899,23 +5828,9 @@
    "goals_against_vs_avg": 0.86,
    "points_now": 33,
    "projected_points": 71.7,
-   "projected_gd": 35.4,
-   "p_title": 0.2263,
-   "p_top3": 0.6542,
-   "p_relegation": 0.0
-  },
-  {
-   "team": "Sanfrecce Hiroshima",
-   "team_slug": "sanfrecce-hiroshima",
-   "elo": 1622,
-   "rating": 59.9,
-   "goals_for_vs_avg": 1.49,
-   "goals_against_vs_avg": 0.92,
-   "points_now": 32,
-   "projected_points": 69.6,
-   "projected_gd": 33.1,
-   "p_title": 0.14,
-   "p_top3": 0.5203,
+   "projected_gd": 35.5,
+   "p_title": 0.2056,
+   "p_top3": 0.6512,
    "p_relegation": 0.0
   },
   {
@@ -5924,26 +5839,40 @@
    "elo": 1604,
    "rating": 53.5,
    "goals_for_vs_avg": 1.41,
-   "goals_against_vs_avg": 1.1,
+   "goals_against_vs_avg": 1.11,
    "points_now": 34,
    "projected_points": 69.6,
-   "projected_gd": 19.8,
-   "p_title": 0.1236,
-   "p_top3": 0.4799,
+   "projected_gd": 19.9,
+   "p_title": 0.1132,
+   "p_top3": 0.4714,
+   "p_relegation": 0.0
+  },
+  {
+   "team": "Sanfrecce Hiroshima",
+   "team_slug": "sanfrecce-hiroshima",
+   "elo": 1622,
+   "rating": 59.9,
+   "goals_for_vs_avg": 1.49,
+   "goals_against_vs_avg": 0.93,
+   "points_now": 32,
+   "projected_points": 69.5,
+   "projected_gd": 32.9,
+   "p_title": 0.1207,
+   "p_top3": 0.5048,
    "p_relegation": 0.0
   },
   {
    "team": "Vissel Kobe",
    "team_slug": "vissel-kobe",
    "elo": 1614,
-   "rating": 56.3,
+   "rating": 56.2,
    "goals_for_vs_avg": 1.34,
    "goals_against_vs_avg": 0.95,
    "points_now": 30,
-   "projected_points": 66.9,
+   "projected_points": 67.0,
    "projected_gd": 19.9,
-   "p_title": 0.0616,
-   "p_top3": 0.3155,
+   "p_title": 0.0566,
+   "p_top3": 0.3106,
    "p_relegation": 0.0
   },
   {
@@ -5955,24 +5884,10 @@
    "goals_against_vs_avg": 0.97,
    "points_now": 25,
    "projected_points": 63.0,
-   "projected_gd": 16.6,
-   "p_title": 0.0182,
-   "p_top3": 0.1358,
-   "p_relegation": 0.0001
-  },
-  {
-   "team": "Kawasaki Frontale",
-   "team_slug": "kawasaki-frontale",
-   "elo": 1589,
-   "rating": 48.6,
-   "goals_for_vs_avg": 1.52,
-   "goals_against_vs_avg": 1.42,
-   "points_now": 28,
-   "projected_points": 58.3,
-   "projected_gd": 7.0,
-   "p_title": 0.0031,
-   "p_top3": 0.0332,
-   "p_relegation": 0.0001
+   "projected_gd": 16.7,
+   "p_title": 0.0149,
+   "p_top3": 0.1354,
+   "p_relegation": 0.0
   },
   {
    "team": "Yokohama F. Marinos",
@@ -5984,37 +5899,51 @@
    "points_now": 27,
    "projected_points": 58.3,
    "projected_gd": 10.6,
-   "p_title": 0.0028,
-   "p_top3": 0.0347,
+   "p_title": 0.003,
+   "p_top3": 0.0333,
    "p_relegation": 0.0002
+  },
+  {
+   "team": "Kawasaki Frontale",
+   "team_slug": "kawasaki-frontale",
+   "elo": 1587,
+   "rating": 48.3,
+   "goals_for_vs_avg": 1.5,
+   "goals_against_vs_avg": 1.41,
+   "points_now": 28,
+   "projected_points": 57.1,
+   "projected_gd": 6.4,
+   "p_title": 0.0012,
+   "p_top3": 0.0192,
+   "p_relegation": 0.0003
   },
   {
    "team": "Kyoto Sanga",
    "team_slug": "kyoto-sanga",
    "elo": 1580,
-   "rating": 45.9,
+   "rating": 45.8,
    "goals_for_vs_avg": 1.27,
    "goals_against_vs_avg": 1.27,
    "points_now": 22,
-   "projected_points": 52.9,
-   "projected_gd": 1.0,
-   "p_title": 0.0002,
-   "p_top3": 0.0048,
-   "p_relegation": 0.004
+   "projected_points": 52.7,
+   "projected_gd": 0.7,
+   "p_title": 0.0003,
+   "p_top3": 0.005,
+   "p_relegation": 0.0036
   },
   {
    "team": "Urawa Red Diamonds",
    "team_slug": "urawa-red-diamonds",
    "elo": 1578,
-   "rating": 45.5,
+   "rating": 45.4,
    "goals_for_vs_avg": 1.2,
    "goals_against_vs_avg": 1.2,
    "points_now": 23,
-   "projected_points": 52.0,
-   "projected_gd": -7.8,
+   "projected_points": 52.2,
+   "projected_gd": -7.6,
    "p_title": 0.0001,
-   "p_top3": 0.0027,
-   "p_relegation": 0.0053
+   "p_top3": 0.0032,
+   "p_relegation": 0.0052
   },
   {
    "team": "Fagiano Okayama",
@@ -6027,8 +5956,8 @@
    "projected_points": 49.7,
    "projected_gd": -7.4,
    "p_title": 0.0,
-   "p_top3": 0.0009,
-   "p_relegation": 0.0112
+   "p_top3": 0.001,
+   "p_relegation": 0.011
   },
   {
    "team": "Nagoya Grampus",
@@ -6038,11 +5967,11 @@
    "goals_for_vs_avg": 1.16,
    "goals_against_vs_avg": 1.32,
    "points_now": 21,
-   "projected_points": 48.0,
-   "projected_gd": -8.7,
+   "projected_points": 48.1,
+   "projected_gd": -8.5,
    "p_title": 0.0,
-   "p_top3": 0.0003,
-   "p_relegation": 0.0252
+   "p_top3": 0.0004,
+   "p_relegation": 0.0259
   },
   {
    "team": "Cerezo Osaka",
@@ -6052,25 +5981,25 @@
    "goals_for_vs_avg": 1.26,
    "goals_against_vs_avg": 1.39,
    "points_now": 18,
-   "projected_points": 45.3,
-   "projected_gd": -17.5,
+   "projected_points": 45.1,
+   "projected_gd": -17.8,
    "p_title": 0.0,
    "p_top3": 0.0001,
-   "p_relegation": 0.0716
+   "p_relegation": 0.0761
   },
   {
    "team": "Gamba Osaka",
    "team_slug": "gamba-osaka",
    "elo": 1573,
-   "rating": 44.5,
+   "rating": 44.6,
    "goals_for_vs_avg": 1.24,
    "goals_against_vs_avg": 1.26,
    "points_now": 15,
-   "projected_points": 44.7,
-   "projected_gd": -8.9,
+   "projected_points": 44.9,
+   "projected_gd": -8.5,
    "p_title": 0.0,
    "p_top3": 0.0001,
-   "p_relegation": 0.0785
+   "p_relegation": 0.0722
   },
   {
    "team": "Shimizu S-Pulse",
@@ -6080,11 +6009,11 @@
    "goals_for_vs_avg": 0.94,
    "goals_against_vs_avg": 1.28,
    "points_now": 18,
-   "projected_points": 40.8,
-   "projected_gd": -22.8,
+   "projected_points": 40.7,
+   "projected_gd": -22.9,
    "p_title": 0.0,
    "p_top3": 0.0,
-   "p_relegation": 0.2308
+   "p_relegation": 0.2311
   },
   {
    "team": "V-Varen Nagasaki",
@@ -6094,11 +6023,11 @@
    "goals_for_vs_avg": 1.12,
    "goals_against_vs_avg": 1.36,
    "points_now": 14,
-   "projected_points": 38.2,
-   "projected_gd": -14.1,
+   "projected_points": 38.3,
+   "projected_gd": -13.9,
    "p_title": 0.0,
    "p_top3": 0.0,
-   "p_relegation": 0.3537
+   "p_relegation": 0.344
   },
   {
    "team": "Mito HollyHock",
@@ -6109,10 +6038,10 @@
    "goals_against_vs_avg": 1.46,
    "points_now": 18,
    "projected_points": 37.5,
-   "projected_gd": -25.4,
+   "projected_gd": -25.6,
    "p_title": 0.0,
    "p_top3": 0.0,
-   "p_relegation": 0.436
+   "p_relegation": 0.437
   },
   {
    "team": "JEF United Chiba",
@@ -6122,11 +6051,11 @@
    "goals_for_vs_avg": 1.06,
    "goals_against_vs_avg": 1.47,
    "points_now": 16,
-   "projected_points": 37.2,
-   "projected_gd": -21.9,
+   "projected_points": 37.1,
+   "projected_gd": -22.1,
    "p_title": 0.0,
    "p_top3": 0.0,
-   "p_relegation": 0.4434
+   "p_relegation": 0.4542
   },
   {
    "team": "Tokyo Verdy",
@@ -6136,11 +6065,11 @@
    "goals_for_vs_avg": 0.83,
    "goals_against_vs_avg": 1.23,
    "points_now": 15,
-   "projected_points": 37.0,
-   "projected_gd": -23.8,
+   "projected_points": 36.9,
+   "projected_gd": -23.9,
    "p_title": 0.0,
    "p_top3": 0.0,
-   "p_relegation": 0.4631
+   "p_relegation": 0.4647
   },
   {
    "team": "Avispa Fukuoka",
@@ -6151,10 +6080,10 @@
    "goals_against_vs_avg": 1.2,
    "points_now": 8,
    "projected_points": 29.4,
-   "projected_gd": -24.6,
+   "projected_gd": -24.5,
    "p_title": 0.0,
    "p_top3": 0.0,
-   "p_relegation": 0.877
+   "p_relegation": 0.8747
   }
  ],
  "season_history": [
@@ -8828,6 +8757,22 @@
    "result": "Home win",
    "called_it": true,
    "p_on_result": 0.583,
+   "forecast_source": "published"
+  },
+  {
+   "round": 18,
+   "date_jst": "2026-12-04",
+   "site_match_slug": "fc-tokyo-vs-kawasaki-frontale-2026-12-04",
+   "home": "FC Tokyo",
+   "away": "Kawasaki Frontale",
+   "p_home": 0.489,
+   "p_draw": 0.242,
+   "p_away": 0.269,
+   "model_call": "Lean FC Tokyo",
+   "score": "1-0",
+   "result": "Home win",
+   "called_it": true,
+   "p_on_result": 0.489,
    "forecast_source": "published"
   }
  ],

@@ -1110,6 +1110,36 @@
     "p_draw": 0.246,
     "p_away": 0.152
    }
+  },
+  {
+   "round": 18,
+   "site_match_slug": "fc-tokyo-vs-kawasaki-frontale-2026-12-04",
+   "home": "FC Tokyo",
+   "away": "Kawasaki Frontale",
+   "score": "1-0",
+   "kickoff_utc": "2026-12-04T09:30:00+00:00",
+   "model_issued_utc": "2026-12-04T06:24:50Z",
+   "model_source_commit": "5454213cbc3fa038159dbb5568b801dd4ce815e4",
+   "market_captured_utc": "2026-12-04T06:24:37Z",
+   "model_rps": 0.166741,
+   "market_rps": 0.11303595888180473,
+   "model_probabilities": {
+    "p_home": 0.489,
+    "p_draw": 0.242,
+    "p_away": 0.269
+   },
+   "market_probabilities": {
+    "p_home": 0.571,
+    "p_draw": 0.222,
+    "p_away": 0.206
+   },
+   "issue_market_captured_utc": "2026-12-04T06:24:37Z",
+   "issue_market_rps": 0.11303595888180473,
+   "issue_market_probabilities": {
+    "p_home": 0.571,
+    "p_draw": 0.222,
+    "p_away": 0.206
+   }
   }
  ]
 }
