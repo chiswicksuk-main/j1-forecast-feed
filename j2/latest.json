@@ -2,7 +2,7 @@
  "schema": "jls-j2-forecast-feed/1",
  "league": "J2",
  "season": "2026-27",
- "created_utc": "2026-12-05T00:36:35+00:00",
+ "created_utc": "2026-12-05T06:25:09+00:00",
  "results_through_jst": "2026-11-29 15:03",
  "model": "Connected J1/J2 Elo, with home/draw/away probabilities calibrated on earlier regular J2 seasons",
  "track_record": {
@@ -59,72 +59,6 @@
   {
    "round": 21,
    "matches": [
-    {
-     "home": "Tokushima Vortis",
-     "away": "Jubilo Iwata",
-     "home_id": "tokushima_vortis",
-     "away_id": "jubilo_iwata",
-     "date_jst": "2026-12-05",
-     "kickoff_jst": "14:00",
-     "p_home": 0.3599574990049893,
-     "p_draw": 0.2851821778251172,
-     "p_away": 0.3548603231698935
-    },
-    {
-     "home": "Hokkaido Consadole Sapporo",
-     "away": "Albirex Niigata",
-     "home_id": "hokkaido_consadole_sapporo",
-     "away_id": "albirex_niigata",
-     "date_jst": "2026-12-05",
-     "kickoff_jst": "14:00",
-     "p_home": 0.35164442640262594,
-     "p_draw": 0.28514874153037006,
-     "p_away": 0.363206832067004
-    },
-    {
-     "home": "Tochigi City",
-     "away": "Tegevajaro Miyazaki",
-     "home_id": "tochigi_city",
-     "away_id": "tegevajaro_miyazaki",
-     "date_jst": "2026-12-05",
-     "kickoff_jst": "14:00",
-     "p_home": 0.27675380297531826,
-     "p_draw": 0.27621416743886773,
-     "p_away": 0.447032029585814
-    },
-    {
-     "home": "Yokohama FC",
-     "away": "Vanraure Hachinohe",
-     "home_id": "yokohama_fc",
-     "away_id": "vanraure_hachinohe",
-     "date_jst": "2026-12-05",
-     "kickoff_jst": "14:00",
-     "p_home": 0.6346444863596736,
-     "p_draw": 0.21418954218481662,
-     "p_away": 0.1511659714555098
-    },
-    {
-     "home": "Ventforet Kofu",
-     "away": "Sagan Tosu",
-     "home_id": "ventforet_kofu",
-     "away_id": "sagan_tosu",
-     "date_jst": "2026-12-05",
-     "kickoff_jst": "14:00",
-     "p_home": 0.22831046770066654,
-     "p_draw": 0.2605452033912511,
-     "p_away": 0.5111443289080824
-    },
-    {
-     "home": "Fujieda MYFC",
-     "away": "Blaublitz Akita",
-     "home_id": "fujieda_myfc",
-     "away_id": "blaublitz_akita",
-     "date_jst": "2026-12-05",
-     "kickoff_jst": "14:00",
-     "p_home": 0.3441543272750329,
-     "p_draw": 0.2849685718455514,
-     "p_away": 0.37087710087941567
-    },
     {
      "home": "Montedio Yamagata",
      "away": "Iwaki FC",
