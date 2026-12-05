@@ -1140,6 +1140,36 @@
     "p_draw": 0.222,
     "p_away": 0.206
    }
+  },
+  {
+   "round": 18,
+   "site_match_slug": "jef-united-chiba-vs-kashima-antlers-2026-12-05",
+   "home": "JEF United Chiba",
+   "away": "Kashima Antlers",
+   "score": "3-2",
+   "kickoff_utc": "2026-12-05T04:00:00+00:00",
+   "model_issued_utc": "2026-12-04T06:24:50Z",
+   "model_source_commit": "5454213cbc3fa038159dbb5568b801dd4ce815e4",
+   "market_captured_utc": "2026-12-05T00:24:15Z",
+   "model_rps": 0.44892200000000004,
+   "market_rps": 0.4960360000000001,
+   "model_probabilities": {
+    "p_home": 0.22,
+    "p_draw": 0.242,
+    "p_away": 0.538
+   },
+   "market_probabilities": {
+    "p_home": 0.186,
+    "p_draw": 0.24,
+    "p_away": 0.574
+   },
+   "issue_market_captured_utc": "2026-12-04T06:24:37Z",
+   "issue_market_rps": 0.49585828756657924,
+   "issue_market_probabilities": {
+    "p_home": 0.186,
+    "p_draw": 0.241,
+    "p_away": 0.574
+   }
   }
  ]
 }
