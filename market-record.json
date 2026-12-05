@@ -1170,6 +1170,126 @@
     "p_draw": 0.241,
     "p_away": 0.574
    }
+  },
+  {
+   "round": 18,
+   "site_match_slug": "tokyo-verdy-vs-kyoto-sanga-2026-12-05",
+   "home": "Tokyo Verdy",
+   "away": "Kyoto Sanga",
+   "score": "1-0",
+   "kickoff_utc": "2026-12-05T05:00:00+00:00",
+   "model_issued_utc": "2026-12-04T06:24:50Z",
+   "model_source_commit": "5454213cbc3fa038159dbb5568b801dd4ce815e4",
+   "market_captured_utc": "2026-12-05T00:24:15Z",
+   "model_rps": 0.32706900000000005,
+   "market_rps": 0.30386500000000005,
+   "model_probabilities": {
+    "p_home": 0.307,
+    "p_draw": 0.276,
+    "p_away": 0.417
+   },
+   "market_probabilities": {
+    "p_home": 0.321,
+    "p_draw": 0.296,
+    "p_away": 0.383
+   },
+   "issue_market_captured_utc": "2026-12-04T06:24:37Z",
+   "issue_market_rps": 0.28779249999999995,
+   "issue_market_probabilities": {
+    "p_home": 0.336,
+    "p_draw": 0.297,
+    "p_away": 0.367
+   }
+  },
+  {
+   "round": 18,
+   "site_match_slug": "urawa-red-diamonds-vs-nagoya-grampus-2026-12-05",
+   "home": "Urawa Red Diamonds",
+   "away": "Nagoya Grampus",
+   "score": "0-0",
+   "kickoff_utc": "2026-12-05T05:00:00+00:00",
+   "model_issued_utc": "2026-12-04T06:24:50Z",
+   "model_source_commit": "5454213cbc3fa038159dbb5568b801dd4ce815e4",
+   "market_captured_utc": "2026-12-05T00:24:15Z",
+   "model_rps": 0.14311508705903103,
+   "market_rps": 0.14226499999999997,
+   "model_probabilities": {
+    "p_home": 0.447,
+    "p_draw": 0.259,
+    "p_away": 0.293
+   },
+   "market_probabilities": {
+    "p_home": 0.439,
+    "p_draw": 0.258,
+    "p_away": 0.303
+   },
+   "issue_market_captured_utc": "2026-12-04T06:24:37Z",
+   "issue_market_rps": 0.140996,
+   "issue_market_probabilities": {
+    "p_home": 0.434,
+    "p_draw": 0.26,
+    "p_away": 0.306
+   }
+  },
+  {
+   "round": 18,
+   "site_match_slug": "cerezo-osaka-vs-mito-hollyhock-2026-12-05",
+   "home": "Cerezo Osaka",
+   "away": "Mito HollyHock",
+   "score": "1-1",
+   "kickoff_utc": "2026-12-05T06:00:00+00:00",
+   "model_issued_utc": "2026-12-04T06:24:50Z",
+   "model_source_commit": "5454213cbc3fa038159dbb5568b801dd4ce815e4",
+   "market_captured_utc": "2026-12-05T00:24:15Z",
+   "model_rps": 0.173813,
+   "market_rps": 0.15888249999999998,
+   "model_probabilities": {
+    "p_home": 0.549,
+    "p_draw": 0.236,
+    "p_away": 0.215
+   },
+   "market_probabilities": {
+    "p_home": 0.511,
+    "p_draw": 0.251,
+    "p_away": 0.238
+   },
+   "issue_market_captured_utc": "2026-12-04T06:24:37Z",
+   "issue_market_rps": 0.161074,
+   "issue_market_probabilities": {
+    "p_home": 0.518,
+    "p_draw": 0.25,
+    "p_away": 0.232
+   }
+  },
+  {
+   "round": 18,
+   "site_match_slug": "v-varen-nagasaki-vs-shimizu-s-pulse-2026-12-05",
+   "home": "V-Varen Nagasaki",
+   "away": "Shimizu S-Pulse",
+   "score": "2-2",
+   "kickoff_utc": "2026-12-05T06:00:00+00:00",
+   "model_issued_utc": "2026-12-04T06:24:50Z",
+   "model_source_commit": "5454213cbc3fa038159dbb5568b801dd4ce815e4",
+   "market_captured_utc": "2026-12-05T00:24:15Z",
+   "model_rps": 0.1362825,
+   "market_rps": 0.124265,
+   "model_probabilities": {
+    "p_home": 0.423,
+    "p_draw": 0.271,
+    "p_away": 0.306
+   },
+   "market_probabilities": {
+    "p_home": 0.333,
+    "p_draw": 0.296,
+    "p_away": 0.371
+   },
+   "issue_market_captured_utc": "2026-12-04T06:24:37Z",
+   "issue_market_rps": 0.1250945,
+   "issue_market_probabilities": {
+    "p_home": 0.342,
+    "p_draw": 0.293,
+    "p_away": 0.365
+   }
   }
  ]
 }
