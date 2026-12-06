@@ -1109,6 +1109,26 @@
    "site_match_slug": "cerezo-osaka-vs-mito-hollyhock-2026-12-05",
    "score": "1-1",
    "called_it": false
+  },
+  {
+   "site_match_slug": "sanfrecce-hiroshima-vs-vissel-kobe-2026-12-06",
+   "score": "0-1",
+   "called_it": false
+  },
+  {
+   "site_match_slug": "gamba-osaka-vs-yokohama-f-marinos-2026-12-06",
+   "score": "0-0",
+   "called_it": false
+  },
+  {
+   "site_match_slug": "kashiwa-reysol-vs-avispa-fukuoka-2026-12-06",
+   "score": "1-0",
+   "called_it": true
+  },
+  {
+   "site_match_slug": "machida-zelvia-vs-fagiano-okayama-2026-12-06",
+   "score": "1-1",
+   "called_it": false
   }
  ]
 }

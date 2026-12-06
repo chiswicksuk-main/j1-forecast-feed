@@ -1290,6 +1290,126 @@
     "p_draw": 0.293,
     "p_away": 0.365
    }
+  },
+  {
+   "round": 18,
+   "site_match_slug": "sanfrecce-hiroshima-vs-vissel-kobe-2026-12-06",
+   "home": "Sanfrecce Hiroshima",
+   "away": "Vissel Kobe",
+   "score": "0-1",
+   "kickoff_utc": "2026-12-06T05:00:00+00:00",
+   "model_issued_utc": "2026-12-04T06:24:50Z",
+   "model_source_commit": "5454213cbc3fa038159dbb5568b801dd4ce815e4",
+   "market_captured_utc": "2026-12-06T00:24:29Z",
+   "model_rps": 0.3472625000000001,
+   "market_rps": 0.397053,
+   "model_probabilities": {
+    "p_home": 0.438,
+    "p_draw": 0.271,
+    "p_away": 0.291
+   },
+   "market_probabilities": {
+    "p_home": 0.495,
+    "p_draw": 0.246,
+    "p_away": 0.259
+   },
+   "issue_market_captured_utc": "2026-12-04T06:24:37Z",
+   "issue_market_rps": 0.39972065896141834,
+   "issue_market_probabilities": {
+    "p_home": 0.496,
+    "p_draw": 0.249,
+    "p_away": 0.256
+   }
+  },
+  {
+   "round": 18,
+   "site_match_slug": "gamba-osaka-vs-yokohama-f-marinos-2026-12-06",
+   "home": "Gamba Osaka",
+   "away": "Yokohama F. Marinos",
+   "score": "0-0",
+   "kickoff_utc": "2026-12-06T06:00:00+00:00",
+   "model_issued_utc": "2026-12-04T06:24:50Z",
+   "model_source_commit": "5454213cbc3fa038159dbb5568b801dd4ce815e4",
+   "market_captured_utc": "2026-12-06T00:24:29Z",
+   "model_rps": 0.14498100000000003,
+   "market_rps": 0.1387865,
+   "model_probabilities": {
+    "p_home": 0.309,
+    "p_draw": 0.25,
+    "p_away": 0.441
+   },
+   "market_probabilities": {
+    "p_home": 0.417,
+    "p_draw": 0.261,
+    "p_away": 0.322
+   },
+   "issue_market_captured_utc": "2026-12-04T06:24:37Z",
+   "issue_market_rps": 0.13866099999999998,
+   "issue_market_probabilities": {
+    "p_home": 0.419,
+    "p_draw": 0.262,
+    "p_away": 0.319
+   }
+  },
+  {
+   "round": 18,
+   "site_match_slug": "kashiwa-reysol-vs-avispa-fukuoka-2026-12-06",
+   "home": "Kashiwa Reysol",
+   "away": "Avispa Fukuoka",
+   "score": "1-0",
+   "kickoff_utc": "2026-12-06T07:00:00+00:00",
+   "model_issued_utc": "2026-12-04T06:24:50Z",
+   "model_source_commit": "5454213cbc3fa038159dbb5568b801dd4ce815e4",
+   "market_captured_utc": "2026-12-06T06:24:37Z",
+   "model_rps": 0.09721000000000002,
+   "market_rps": 0.07139813233719322,
+   "model_probabilities": {
+    "p_home": 0.594,
+    "p_draw": 0.234,
+    "p_away": 0.172
+   },
+   "market_probabilities": {
+    "p_home": 0.65,
+    "p_draw": 0.21,
+    "p_away": 0.141
+   },
+   "issue_market_captured_utc": "2026-12-04T06:24:37Z",
+   "issue_market_rps": 0.08558600000000001,
+   "issue_market_probabilities": {
+    "p_home": 0.616,
+    "p_draw": 0.23,
+    "p_away": 0.154
+   }
+  },
+  {
+   "round": 18,
+   "site_match_slug": "machida-zelvia-vs-fagiano-okayama-2026-12-06",
+   "home": "Machida Zelvia",
+   "away": "Fagiano Okayama",
+   "score": "1-1",
+   "kickoff_utc": "2026-12-06T07:00:00+00:00",
+   "model_issued_utc": "2026-12-04T06:24:50Z",
+   "model_source_commit": "5454213cbc3fa038159dbb5568b801dd4ce815e4",
+   "market_captured_utc": "2026-12-06T06:24:37Z",
+   "model_rps": 0.17394244117520838,
+   "market_rps": 0.1784425,
+   "model_probabilities": {
+    "p_home": 0.559,
+    "p_draw": 0.252,
+    "p_away": 0.19
+   },
+   "market_probabilities": {
+    "p_home": 0.569,
+    "p_draw": 0.249,
+    "p_away": 0.182
+   },
+   "issue_market_captured_utc": "2026-12-04T06:24:37Z",
+   "issue_market_rps": 0.152269,
+   "issue_market_probabilities": {
+    "p_home": 0.503,
+    "p_draw": 0.27,
+    "p_away": 0.227
+   }
   }
  ]
 }
