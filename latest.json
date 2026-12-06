@@ -1,6 +1,6 @@
 {
  "schema": "jls-forecast-feed/1",
- "created_utc": "2026-12-05T18:25:08Z",
+ "created_utc": "2026-12-06T00:24:39Z",
  "data_through_jst": "2026-12-05 15:03",
  "model": {
   "name": "J League Scout forecaster",
@@ -198,19 +198,19 @@
  "market_odds": {
   "available": true,
   "source": "The Odds API",
-  "fetched_utc": "2026-12-05T18:24:57Z",
+  "fetched_utc": "2026-12-06T00:24:29Z",
   "regions": "eu",
   "events_in_snapshot": 4,
   "matched_fixtures": 4,
   "unmatched_names": [],
   "events_not_on_card": [],
-  "quota_remaining": "472",
+  "quota_remaining": "470",
   "method": "Latest eligible snapshot strictly before each fixture's kick-off; average bookmaker implied probabilities with the margin removed proportionally."
  },
  "status": {
-  "model_run_utc": "2026-12-05T18:25:08Z",
-  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/47553512790",
-  "odds_fetched_utc": "2026-12-05T18:24:57Z",
+  "model_run_utc": "2026-12-06T00:24:39Z",
+  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/47587538662",
+  "odds_fetched_utc": "2026-12-06T00:24:29Z",
   "odds_note": null,
   "team_news_sync": {
    "run_utc": "2026-12-05T10:34:32Z",
@@ -3511,31 +3511,31 @@
      },
      "adjustments": [],
      "market": {
-      "p_home": 0.493,
-      "p_draw": 0.247,
-      "p_away": 0.26,
+      "p_home": 0.495,
+      "p_draw": 0.246,
+      "p_away": 0.259,
       "p_over_2_5": 0.576,
       "model_minus_market": {
-       "home": -0.054,
-       "draw": 0.022,
+       "home": -0.056,
+       "draw": 0.024,
        "away": 0.032
       },
       "best_price": {
        "home": {
-        "price": 1.98,
-        "bookmaker": "Pinnacle"
+        "price": 1.97,
+        "bookmaker": "Betfair"
        },
        "draw": {
-        "price": 4.02,
-        "bookmaker": "Pinnacle"
+        "price": 4.1,
+        "bookmaker": "Betfair"
        },
        "away": {
-        "price": 3.8,
+        "price": 3.85,
         "bookmaker": "Betfair"
        }
       },
       "bookmakers": 20,
-      "fetched_utc": "2026-12-05T18:24:57Z"
+      "fetched_utc": "2026-12-06T00:24:29Z"
      }
     },
     {
@@ -3601,18 +3601,18 @@
       }
      ],
      "market": {
-      "p_home": 0.418,
+      "p_home": 0.417,
       "p_draw": 0.261,
-      "p_away": 0.321,
-      "p_over_2_5": 0.569,
+      "p_away": 0.322,
+      "p_over_2_5": 0.572,
       "model_minus_market": {
-       "home": -0.109,
+       "home": -0.108,
        "draw": -0.011,
-       "away": 0.12
+       "away": 0.119
       },
       "best_price": {
        "home": {
-        "price": 2.34,
+        "price": 2.38,
         "bookmaker": "Betfair"
        },
        "draw": {
@@ -3620,12 +3620,12 @@
         "bookmaker": "Betfair"
        },
        "away": {
-        "price": 3.05,
+        "price": 3.1,
         "bookmaker": "Betfair"
        }
       },
       "bookmakers": 20,
-      "fetched_utc": "2026-12-05T18:24:57Z"
+      "fetched_utc": "2026-12-06T00:24:29Z"
      }
     },
     {
@@ -3674,14 +3674,14 @@
      },
      "adjustments": [],
      "market": {
-      "p_home": 0.623,
+      "p_home": 0.621,
       "p_draw": 0.228,
-      "p_away": 0.15,
+      "p_away": 0.151,
       "p_over_2_5": 0.505,
       "model_minus_market": {
-       "home": -0.028,
+       "home": -0.027,
        "draw": 0.005,
-       "away": 0.023
+       "away": 0.021
       },
       "best_price": {
        "home": {
@@ -3689,8 +3689,8 @@
         "bookmaker": "LeoVegas (SE)"
        },
        "draw": {
-        "price": 4.39,
-        "bookmaker": "Pinnacle"
+        "price": 4.4,
+        "bookmaker": "Betfair"
        },
        "away": {
         "price": 7.4,
@@ -3698,7 +3698,7 @@
        }
       },
       "bookmakers": 20,
-      "fetched_utc": "2026-12-05T18:24:57Z"
+      "fetched_utc": "2026-12-06T00:24:29Z"
      }
     },
     {
@@ -3756,31 +3756,31 @@
       }
      ],
      "market": {
-      "p_home": 0.506,
-      "p_draw": 0.269,
-      "p_away": 0.225,
-      "p_over_2_5": 0.471,
+      "p_home": 0.524,
+      "p_draw": 0.263,
+      "p_away": 0.213,
+      "p_over_2_5": 0.488,
       "model_minus_market": {
-       "home": 0.054,
-       "draw": -0.018,
-       "away": -0.036
+       "home": 0.035,
+       "draw": -0.012,
+       "away": -0.024
       },
       "best_price": {
        "home": {
-        "price": 1.93,
-        "bookmaker": "LeoVegas (SE)"
+        "price": 1.83,
+        "bookmaker": "Betfair"
        },
        "draw": {
-        "price": 3.67,
-        "bookmaker": "1xBet"
+        "price": 3.75,
+        "bookmaker": "Coolbet"
        },
        "away": {
-        "price": 4.8,
+        "price": 4.9,
         "bookmaker": "Betfair"
        }
       },
       "bookmakers": 20,
-      "fetched_utc": "2026-12-05T18:24:57Z"
+      "fetched_utc": "2026-12-06T00:24:29Z"
      }
     }
    ]
