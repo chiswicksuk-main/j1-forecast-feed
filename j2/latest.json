@@ -2,8 +2,8 @@
  "schema": "jls-j2-forecast-feed/1",
  "league": "J2",
  "season": "2026-27",
- "created_utc": "2026-12-06T06:24:53+00:00",
- "results_through_jst": "2026-12-06 13:00",
+ "created_utc": "2026-12-06T10:36:13+00:00",
+ "results_through_jst": "2026-12-06 14:04",
  "model": "Connected J1/J2 Elo, with home/draw/away probabilities calibrated on earlier regular J2 seasons",
  "track_record": {
   "historical": {
@@ -12,9 +12,9 @@
    "baseline_rps": 0.23064824895346367
   },
   "current_season": {
-   "matches": 207,
-   "model_rps": 0.22358250206497524,
-   "baseline_rps": 0.23598918607997502
+   "matches": 209,
+   "model_rps": 0.2230041419709797,
+   "baseline_rps": 0.23551564336557618
   },
   "by_season": [
    {
@@ -49,9 +49,9 @@
    },
    {
     "season": "2026-27",
-    "matches": 207,
-    "model_rps": 0.22358250206497524,
-    "baseline_rps": 0.23598918607997502
+    "matches": 209,
+    "model_rps": 0.2230041419709797,
+    "baseline_rps": 0.23551564336557618
    }
   ]
  },
@@ -77,9 +77,9 @@
      "away_id": "kataller_toyama",
      "date_jst": "2026-12-12",
      "kickoff_jst": "13:45",
-     "p_home": 0.3948796607105295,
-     "p_draw": 0.2835239118453535,
-     "p_away": 0.321596427444117
+     "p_home": 0.3947371508758952,
+     "p_draw": 0.28353628158922756,
+     "p_away": 0.3217265675348772
     },
     {
      "home": "Oita Trinita",
@@ -99,9 +99,9 @@
      "away_id": "vegalta_sendai",
      "date_jst": "2026-12-12",
      "kickoff_jst": "14:00",
-     "p_home": 0.3200815219177071,
-     "p_draw": 0.2833763675159587,
-     "p_away": 0.3965421105663342
+     "p_home": 0.3108705997948913,
+     "p_draw": 0.28233638519569565,
+     "p_away": 0.40679301500941306
     },
     {
      "home": "Fujieda MYFC",
@@ -154,9 +154,9 @@
      "away_id": "fc_imabari",
      "date_jst": "2026-12-13",
      "kickoff_jst": "14:00",
-     "p_home": 0.5776021824159392,
-     "p_draw": 0.23790940991221393,
-     "p_away": 0.18448840767184688
+     "p_home": 0.5673087126445976,
+     "p_draw": 0.2417909056764512,
+     "p_away": 0.1909003816789512
     },
     {
      "home": "Jubilo Iwata",
