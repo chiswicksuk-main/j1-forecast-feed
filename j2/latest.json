@@ -2,8 +2,8 @@
  "schema": "jls-j2-forecast-feed/1",
  "league": "J2",
  "season": "2026-27",
- "created_utc": "2026-12-06T00:24:45+00:00",
- "results_through_jst": "2026-12-05 14:03",
+ "created_utc": "2026-12-06T06:24:53+00:00",
+ "results_through_jst": "2026-12-06 13:00",
  "model": "Connected J1/J2 Elo, with home/draw/away probabilities calibrated on earlier regular J2 seasons",
  "track_record": {
   "historical": {
@@ -12,9 +12,9 @@
    "baseline_rps": 0.23064824895346367
   },
   "current_season": {
-   "matches": 206,
-   "model_rps": 0.22404449228907783,
-   "baseline_rps": 0.2364791641862749
+   "matches": 207,
+   "model_rps": 0.22358250206497524,
+   "baseline_rps": 0.23598918607997502
   },
   "by_season": [
    {
@@ -49,62 +49,13 @@
    },
    {
     "season": "2026-27",
-    "matches": 206,
-    "model_rps": 0.22404449228907783,
-    "baseline_rps": 0.2364791641862749
+    "matches": 207,
+    "model_rps": 0.22358250206497524,
+    "baseline_rps": 0.23598918607997502
    }
   ]
  },
  "rounds": [
-  {
-   "round": 21,
-   "matches": [
-    {
-     "home": "Montedio Yamagata",
-     "away": "Iwaki FC",
-     "home_id": "montedio_yamagata",
-     "away_id": "iwaki_fc",
-     "date_jst": "2026-12-06",
-     "kickoff_jst": "13:00",
-     "p_home": 0.33608517412224836,
-     "p_draw": 0.28461047903356246,
-     "p_away": 0.3793043468441892
-    },
-    {
-     "home": "Vegalta Sendai",
-     "away": "Shonan Bellmare",
-     "home_id": "vegalta_sendai",
-     "away_id": "shonan_bellmare",
-     "date_jst": "2026-12-06",
-     "kickoff_jst": "14:00",
-     "p_home": 0.43782763714707906,
-     "p_draw": 0.277888020323203,
-     "p_away": 0.28428434252971796
-    },
-    {
-     "home": "Kataller Toyama",
-     "away": "RB Omiya Ardija",
-     "home_id": "kataller_toyama",
-     "away_id": "omiya_ardija",
-     "date_jst": "2026-12-06",
-     "kickoff_jst": "14:00",
-     "p_home": 0.36664277196904016,
-     "p_draw": 0.2850854752725394,
-     "p_away": 0.3482717527584204
-    },
-    {
-     "home": "FC Imabari",
-     "away": "Oita Trinita",
-     "home_id": "fc_imabari",
-     "away_id": "oita_trinita",
-     "date_jst": "2026-12-06",
-     "kickoff_jst": "15:00",
-     "p_home": 0.3542498362102017,
-     "p_draw": 0.28517783396049456,
-     "p_away": 0.36057232982930376
-    }
-   ]
-  },
   {
    "round": 22,
    "matches": [
@@ -181,9 +132,9 @@
      "away_id": "tokushima_vortis",
      "date_jst": "2026-12-12",
      "kickoff_jst": "15:00",
-     "p_home": 0.3880099871278925,
-     "p_draw": 0.2840697080937173,
-     "p_away": 0.32792030477839024
+     "p_home": 0.3876852858976423,
+     "p_draw": 0.284092932099762,
+     "p_away": 0.3282217820025957
     },
     {
      "home": "Montedio Yamagata",
@@ -192,9 +143,9 @@
      "away_id": "vanraure_hachinohe",
      "date_jst": "2026-12-13",
      "kickoff_jst": "13:00",
-     "p_home": 0.4863917198082379,
-     "p_draw": 0.26738262618329617,
-     "p_away": 0.2462256540084659
+     "p_home": 0.48673337614364975,
+     "p_draw": 0.26729470880814826,
+     "p_away": 0.24597191504820198
     },
     {
      "home": "Shonan Bellmare",
