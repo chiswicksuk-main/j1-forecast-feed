@@ -1,6 +1,6 @@
 {
  "schema": "jls-forecast-feed/1",
- "created_utc": "2026-12-06T00:24:39Z",
+ "created_utc": "2026-12-06T00:26:11Z",
  "data_through_jst": "2026-12-05 15:03",
  "model": {
   "name": "J League Scout forecaster",
@@ -208,12 +208,12 @@
   "method": "Latest eligible snapshot strictly before each fixture's kick-off; average bookmaker implied probabilities with the margin removed proportionally."
  },
  "status": {
-  "model_run_utc": "2026-12-06T00:24:39Z",
-  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/47587538662",
+  "model_run_utc": "2026-12-06T00:26:11Z",
+  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/47587672939",
   "odds_fetched_utc": "2026-12-06T00:24:29Z",
   "odds_note": null,
   "team_news_sync": {
-   "run_utc": "2026-12-05T10:34:32Z",
+   "run_utc": "2026-12-06T00:25:13Z",
    "result": "ok",
    "round": 18,
    "error": null
