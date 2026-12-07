@@ -1,6 +1,6 @@
 {
  "schema": "jls-forecast-feed/1",
- "created_utc": "2026-12-07T12:25:30Z",
+ "created_utc": "2026-12-07T13:49:48Z",
  "data_through_jst": "2026-12-06 16:03",
  "model": {
   "name": "J League Scout forecaster",
@@ -213,8 +213,8 @@
   "method": "Latest eligible snapshot strictly before each fixture's kick-off; average bookmaker implied probabilities with the margin removed proportionally."
  },
  "status": {
-  "model_run_utc": "2026-12-07T12:25:30Z",
-  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/47819793040",
+  "model_run_utc": "2026-12-07T13:49:48Z",
+  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/47834702193",
   "odds_fetched_utc": "2026-12-06T06:24:37Z",
   "odds_note": null,
   "team_news_sync": {
@@ -241,7 +241,7 @@
   "note": "Ranked probability score, lower is better. Rounds before publishing are walk-forward backtest forecasts."
  },
  "season_race": {
-  "note": "Chart through R15, completed rounds only. The Season Odds table above updates after individual matches, so its latest figures can differ until the round is finished. Pre = pre-season. History uses today's model, not forecasts published at the time.",
+  "note": "Chart through R18, completed rounds only (R16 omitted until rearranged fixtures finish). The Season Odds table above updates after individual matches, so its latest figures can differ until the round is finished. Pre = pre-season. History uses today's model, not forecasts published at the time.",
   "rows": [
    {
     "after_round": 0,
@@ -3442,6 +3442,406 @@
     "p_title": 0.0016,
     "p_top3": 0.0241,
     "p_relegation": 0.001
+   },
+   {
+    "after_round": 17,
+    "team": "Avispa Fukuoka",
+    "team_slug": "avispa-fukuoka",
+    "points": 8,
+    "projected_points": 29.4,
+    "p_title": 0.0,
+    "p_top3": 0.0,
+    "p_relegation": 0.8762
+   },
+   {
+    "after_round": 17,
+    "team": "Cerezo Osaka",
+    "team_slug": "cerezo-osaka",
+    "points": 18,
+    "projected_points": 45.3,
+    "p_title": 0.0,
+    "p_top3": 0.0001,
+    "p_relegation": 0.0709
+   },
+   {
+    "after_round": 17,
+    "team": "FC Tokyo",
+    "team_slug": "fc-tokyo",
+    "points": 38,
+    "projected_points": 74.6,
+    "p_title": 0.4236,
+    "p_top3": 0.8176,
+    "p_relegation": 0.0
+   },
+   {
+    "after_round": 17,
+    "team": "Fagiano Okayama",
+    "team_slug": "fagiano-okayama",
+    "points": 24,
+    "projected_points": 49.7,
+    "p_title": 0.0,
+    "p_top3": 0.0008,
+    "p_relegation": 0.0115
+   },
+   {
+    "after_round": 17,
+    "team": "Gamba Osaka",
+    "team_slug": "gamba-osaka",
+    "points": 15,
+    "projected_points": 44.7,
+    "p_title": 0.0,
+    "p_top3": 0.0,
+    "p_relegation": 0.0778
+   },
+   {
+    "after_round": 17,
+    "team": "JEF United Chiba",
+    "team_slug": "jef-united-chiba",
+    "points": 16,
+    "projected_points": 37.2,
+    "p_title": 0.0,
+    "p_top3": 0.0,
+    "p_relegation": 0.4422
+   },
+   {
+    "after_round": 17,
+    "team": "Kashima Antlers",
+    "team_slug": "kashima-antlers",
+    "points": 25,
+    "projected_points": 62.9,
+    "p_title": 0.0178,
+    "p_top3": 0.1352,
+    "p_relegation": 0.0
+   },
+   {
+    "after_round": 17,
+    "team": "Kashiwa Reysol",
+    "team_slug": "kashiwa-reysol",
+    "points": 34,
+    "projected_points": 69.6,
+    "p_title": 0.1246,
+    "p_top3": 0.4823,
+    "p_relegation": 0.0
+   },
+   {
+    "after_round": 17,
+    "team": "Kawasaki Frontale",
+    "team_slug": "kawasaki-frontale",
+    "points": 28,
+    "projected_points": 58.3,
+    "p_title": 0.0028,
+    "p_top3": 0.0328,
+    "p_relegation": 0.0001
+   },
+   {
+    "after_round": 17,
+    "team": "Kyoto Sanga",
+    "team_slug": "kyoto-sanga",
+    "points": 22,
+    "projected_points": 52.9,
+    "p_title": 0.0002,
+    "p_top3": 0.0046,
+    "p_relegation": 0.0039
+   },
+   {
+    "after_round": 17,
+    "team": "Machida Zelvia",
+    "team_slug": "machida-zelvia",
+    "points": 33,
+    "projected_points": 71.7,
+    "p_title": 0.227,
+    "p_top3": 0.6528,
+    "p_relegation": 0.0
+   },
+   {
+    "after_round": 17,
+    "team": "Mito HollyHock",
+    "team_slug": "mito-hollyhock",
+    "points": 18,
+    "projected_points": 37.5,
+    "p_title": 0.0,
+    "p_top3": 0.0,
+    "p_relegation": 0.4392
+   },
+   {
+    "after_round": 17,
+    "team": "Nagoya Grampus",
+    "team_slug": "nagoya-grampus",
+    "points": 21,
+    "projected_points": 48.0,
+    "p_title": 0.0,
+    "p_top3": 0.0002,
+    "p_relegation": 0.0254
+   },
+   {
+    "after_round": 17,
+    "team": "Sanfrecce Hiroshima",
+    "team_slug": "sanfrecce-hiroshima",
+    "points": 32,
+    "projected_points": 69.6,
+    "p_title": 0.1396,
+    "p_top3": 0.5202,
+    "p_relegation": 0.0
+   },
+   {
+    "after_round": 17,
+    "team": "Shimizu S-Pulse",
+    "team_slug": "shimizu-s-pulse",
+    "points": 18,
+    "projected_points": 40.8,
+    "p_title": 0.0,
+    "p_top3": 0.0,
+    "p_relegation": 0.2312
+   },
+   {
+    "after_round": 17,
+    "team": "Tokyo Verdy",
+    "team_slug": "tokyo-verdy",
+    "points": 15,
+    "projected_points": 37.0,
+    "p_title": 0.0,
+    "p_top3": 0.0,
+    "p_relegation": 0.4632
+   },
+   {
+    "after_round": 17,
+    "team": "Urawa Red Diamonds",
+    "team_slug": "urawa-red-diamonds",
+    "points": 23,
+    "projected_points": 51.9,
+    "p_title": 0.0,
+    "p_top3": 0.0026,
+    "p_relegation": 0.0056
+   },
+   {
+    "after_round": 17,
+    "team": "V-Varen Nagasaki",
+    "team_slug": "v-varen-nagasaki",
+    "points": 14,
+    "projected_points": 38.3,
+    "p_title": 0.0,
+    "p_top3": 0.0,
+    "p_relegation": 0.3526
+   },
+   {
+    "after_round": 17,
+    "team": "Vissel Kobe",
+    "team_slug": "vissel-kobe",
+    "points": 30,
+    "projected_points": 66.9,
+    "p_title": 0.0614,
+    "p_top3": 0.316,
+    "p_relegation": 0.0
+   },
+   {
+    "after_round": 17,
+    "team": "Yokohama F. Marinos",
+    "team_slug": "yokohama-f-marinos",
+    "points": 27,
+    "projected_points": 58.3,
+    "p_title": 0.003,
+    "p_top3": 0.035,
+    "p_relegation": 0.0001
+   },
+   {
+    "after_round": 18,
+    "team": "Avispa Fukuoka",
+    "team_slug": "avispa-fukuoka",
+    "points": 8,
+    "projected_points": 28.6,
+    "p_title": 0.0,
+    "p_top3": 0.0,
+    "p_relegation": 0.9222
+   },
+   {
+    "after_round": 18,
+    "team": "Cerezo Osaka",
+    "team_slug": "cerezo-osaka",
+    "points": 19,
+    "projected_points": 44.4,
+    "p_title": 0.0,
+    "p_top3": 0.0,
+    "p_relegation": 0.107
+   },
+   {
+    "after_round": 18,
+    "team": "FC Tokyo",
+    "team_slug": "fc-tokyo",
+    "points": 41,
+    "projected_points": 75.9,
+    "p_title": 0.5004,
+    "p_top3": 0.8686,
+    "p_relegation": 0.0
+   },
+   {
+    "after_round": 18,
+    "team": "Fagiano Okayama",
+    "team_slug": "fagiano-okayama",
+    "points": 25,
+    "projected_points": 50.0,
+    "p_title": 0.0,
+    "p_top3": 0.001,
+    "p_relegation": 0.0125
+   },
+   {
+    "after_round": 18,
+    "team": "Gamba Osaka",
+    "team_slug": "gamba-osaka",
+    "points": 16,
+    "projected_points": 44.2,
+    "p_title": 0.0,
+    "p_top3": 0.0,
+    "p_relegation": 0.1006
+   },
+   {
+    "after_round": 18,
+    "team": "JEF United Chiba",
+    "team_slug": "jef-united-chiba",
+    "points": 19,
+    "projected_points": 39.8,
+    "p_title": 0.0,
+    "p_top3": 0.0,
+    "p_relegation": 0.3044
+   },
+   {
+    "after_round": 18,
+    "team": "Kashima Antlers",
+    "team_slug": "kashima-antlers",
+    "points": 25,
+    "projected_points": 60.7,
+    "p_title": 0.0064,
+    "p_top3": 0.0706,
+    "p_relegation": 0.0001
+   },
+   {
+    "after_round": 18,
+    "team": "Kashiwa Reysol",
+    "team_slug": "kashiwa-reysol",
+    "points": 37,
+    "projected_points": 70.9,
+    "p_title": 0.159,
+    "p_top3": 0.5726,
+    "p_relegation": 0.0
+   },
+   {
+    "after_round": 18,
+    "team": "Kawasaki Frontale",
+    "team_slug": "kawasaki-frontale",
+    "points": 28,
+    "projected_points": 57.2,
+    "p_title": 0.001,
+    "p_top3": 0.0222,
+    "p_relegation": 0.0002
+   },
+   {
+    "after_round": 18,
+    "team": "Kyoto Sanga",
+    "team_slug": "kyoto-sanga",
+    "points": 22,
+    "projected_points": 50.6,
+    "p_title": 0.0,
+    "p_top3": 0.0012,
+    "p_relegation": 0.0115
+   },
+   {
+    "after_round": 18,
+    "team": "Machida Zelvia",
+    "team_slug": "machida-zelvia",
+    "points": 34,
+    "projected_points": 70.7,
+    "p_title": 0.1651,
+    "p_top3": 0.5962,
+    "p_relegation": 0.0
+   },
+   {
+    "after_round": 18,
+    "team": "Mito HollyHock",
+    "team_slug": "mito-hollyhock",
+    "points": 19,
+    "projected_points": 37.8,
+    "p_title": 0.0,
+    "p_top3": 0.0,
+    "p_relegation": 0.451
+   },
+   {
+    "after_round": 18,
+    "team": "Nagoya Grampus",
+    "team_slug": "nagoya-grampus",
+    "points": 22,
+    "projected_points": 47.9,
+    "p_title": 0.0,
+    "p_top3": 0.0003,
+    "p_relegation": 0.0318
+   },
+   {
+    "after_round": 18,
+    "team": "Sanfrecce Hiroshima",
+    "team_slug": "sanfrecce-hiroshima",
+    "points": 32,
+    "projected_points": 67.7,
+    "p_title": 0.0725,
+    "p_top3": 0.392,
+    "p_relegation": 0.0
+   },
+   {
+    "after_round": 18,
+    "team": "Shimizu S-Pulse",
+    "team_slug": "shimizu-s-pulse",
+    "points": 19,
+    "projected_points": 40.7,
+    "p_title": 0.0,
+    "p_top3": 0.0,
+    "p_relegation": 0.261
+   },
+   {
+    "after_round": 18,
+    "team": "Tokyo Verdy",
+    "team_slug": "tokyo-verdy",
+    "points": 18,
+    "projected_points": 39.0,
+    "p_title": 0.0,
+    "p_top3": 0.0,
+    "p_relegation": 0.3643
+   },
+   {
+    "after_round": 18,
+    "team": "Urawa Red Diamonds",
+    "team_slug": "urawa-red-diamonds",
+    "points": 24,
+    "projected_points": 51.4,
+    "p_title": 0.0,
+    "p_top3": 0.0013,
+    "p_relegation": 0.0077
+   },
+   {
+    "after_round": 18,
+    "team": "V-Varen Nagasaki",
+    "team_slug": "v-varen-nagasaki",
+    "points": 15,
+    "projected_points": 37.7,
+    "p_title": 0.0,
+    "p_top3": 0.0,
+    "p_relegation": 0.4253
+   },
+   {
+    "after_round": 18,
+    "team": "Vissel Kobe",
+    "team_slug": "vissel-kobe",
+    "points": 33,
+    "projected_points": 69.0,
+    "p_title": 0.0942,
+    "p_top3": 0.4477,
+    "p_relegation": 0.0
+   },
+   {
+    "after_round": 18,
+    "team": "Yokohama F. Marinos",
+    "team_slug": "yokohama-f-marinos",
+    "points": 28,
+    "projected_points": 57.7,
+    "p_title": 0.0014,
+    "p_top3": 0.0262,
+    "p_relegation": 0.0002
    }
   ]
  },
