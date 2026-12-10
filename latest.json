@@ -1,6 +1,6 @@
 {
  "schema": "jls-forecast-feed/1",
- "created_utc": "2026-12-10T00:25:53Z",
+ "created_utc": "2026-12-10T10:35:59Z",
  "data_through_jst": "2026-12-06 16:03",
  "model": {
   "name": "J League Scout forecaster",
@@ -238,12 +238,12 @@
   "method": "Latest eligible snapshot strictly before each fixture's kick-off; average of deduplicated bookmaker feeds (regional skins collapsed to one vote per feed) with margin removed proportionally, plus Pinnacle open/latest line moves."
  },
  "status": {
-  "model_run_utc": "2026-12-10T00:25:53Z",
-  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/48439547272",
+  "model_run_utc": "2026-12-10T10:35:59Z",
+  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/48526518973",
   "odds_fetched_utc": "2026-12-10T00:25:38Z",
   "odds_note": null,
   "team_news_sync": {
-   "run_utc": "2026-12-10T00:24:54Z",
+   "run_utc": "2026-12-10T10:34:39Z",
    "result": "ok",
    "round": 19,
    "error": null
@@ -4339,7 +4339,7 @@
        "elo": -10.0,
        "category": "team_news",
        "reason": "Rafael Elias out (key player)",
-       "source": "official: https://www.jleague.jp/news/article/35563/"
+       "source": "official: https://www.jleague.jp/match/emperor/2026/120907/lineup/"
       }
      ],
      "market": {
