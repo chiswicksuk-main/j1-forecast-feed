@@ -1470,6 +1470,36 @@
     "p_draw": 0.279,
     "p_away": 0.471
    }
+  },
+  {
+   "round": 19,
+   "site_match_slug": "gamba-osaka-vs-tokyo-verdy-2026-12-12",
+   "home": "Gamba Osaka",
+   "away": "Tokyo Verdy",
+   "score": "1-0",
+   "kickoff_utc": "2026-12-12T07:00:00+00:00",
+   "model_issued_utc": "2026-12-12T00:26:46Z",
+   "model_source_commit": "abecf9bb017987c2aa13c2703c2aeb8b9f9bf08f",
+   "market_captured_utc": "2026-12-12T05:35:56Z",
+   "model_rps": 0.1563125,
+   "market_rps": 0.15249649999999998,
+   "model_probabilities": {
+    "p_home": 0.495,
+    "p_draw": 0.265,
+    "p_away": 0.24
+   },
+   "market_probabilities": {
+    "p_home": 0.497,
+    "p_draw": 0.275,
+    "p_away": 0.228
+   },
+   "issue_market_captured_utc": "2026-12-12T00:24:48Z",
+   "issue_market_rps": 0.1441225,
+   "issue_market_probabilities": {
+    "p_home": 0.513,
+    "p_draw": 0.261,
+    "p_away": 0.226
+   }
   }
  ]
 }

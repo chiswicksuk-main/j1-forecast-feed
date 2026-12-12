@@ -2,8 +2,8 @@
  "schema": "jls-j2-forecast-feed/1",
  "league": "J2",
  "season": "2026-27",
- "created_utc": "2026-12-12T09:29:44+00:00",
- "results_through_jst": "2026-12-12 14:03",
+ "created_utc": "2026-12-12T10:36:52+00:00",
+ "results_through_jst": "2026-12-12 15:03",
  "model": "Connected J1/J2 Elo, with home/draw/away probabilities calibrated on earlier regular J2 seasons",
  "track_record": {
   "historical": {
@@ -12,9 +12,9 @@
    "baseline_rps": 0.230648
   },
   "current_season": {
-   "matches": 215,
-   "model_rps": 0.222995,
-   "baseline_rps": 0.234435
+   "matches": 216,
+   "model_rps": 0.22256,
+   "baseline_rps": 0.233975
   },
   "by_season": [
    {
@@ -49,9 +49,9 @@
    },
    {
     "season": "2026-27",
-    "matches": 215,
-    "model_rps": 0.222995,
-    "baseline_rps": 0.234435
+    "matches": 216,
+    "model_rps": 0.22256,
+    "baseline_rps": 0.233975
    }
   ]
  },
@@ -373,7 +373,7 @@
      "date_jst": "2027-03-06",
      "kickoff_jst": "14:00",
      "p_home": 0.4283,
-     "p_draw": 0.2795,
+     "p_draw": 0.2794,
      "p_away": 0.2922
     },
     {

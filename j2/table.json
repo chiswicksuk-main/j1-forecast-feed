@@ -1,8 +1,8 @@
 {
  "schema": "jls-j2-table/1",
  "season": "2026-27",
- "forecast_created_utc": "2026-12-12T09:29:44+00:00",
- "results_through_jst": "2026-12-12 14:03",
+ "forecast_created_utc": "2026-12-12T10:36:52+00:00",
+ "results_through_jst": "2026-12-12 15:03",
  "completed_rounds": 20,
  "completed_round_numbers": [
   1,
@@ -26,7 +26,7 @@
   19,
   20
  ],
- "completed_matches": 215,
+ "completed_matches": 216,
  "model_version": "elo-0.1.1",
  "rows": [
   {
@@ -206,13 +206,13 @@
    "current_elo": 1504.6,
    "elo_change": 4.5,
    "elo_rank": 10,
-   "played": 21,
+   "played": 22,
    "won": 8,
-   "drawn": 5,
+   "drawn": 6,
    "lost": 8,
    "goals_for": 35,
    "goals_against": 30,
-   "points": 29,
+   "points": 30,
    "goal_difference": 5,
    "league_position": 11
   },
@@ -223,13 +223,13 @@
    "current_elo": 1505.6,
    "elo_change": -6.7,
    "elo_rank": 9,
-   "played": 21,
+   "played": 22,
    "won": 8,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 10,
    "goals_for": 21,
    "goals_against": 24,
-   "points": 27,
+   "points": 28,
    "goal_difference": -3,
    "league_position": 12
   },
