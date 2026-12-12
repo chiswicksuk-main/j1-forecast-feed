@@ -2,8 +2,8 @@
  "schema": "jls-j2-forecast-feed/1",
  "league": "J2",
  "season": "2026-27",
- "created_utc": "2026-12-12T05:36:19+00:00",
- "results_through_jst": "2026-12-06 14:04",
+ "created_utc": "2026-12-12T09:29:44+00:00",
+ "results_through_jst": "2026-12-12 14:03",
  "model": "Connected J1/J2 Elo, with home/draw/away probabilities calibrated on earlier regular J2 seasons",
  "track_record": {
   "historical": {
@@ -12,9 +12,9 @@
    "baseline_rps": 0.230648
   },
   "current_season": {
-   "matches": 209,
-   "model_rps": 0.223004,
-   "baseline_rps": 0.235516
+   "matches": 215,
+   "model_rps": 0.222995,
+   "baseline_rps": 0.234435
   },
   "by_season": [
    {
@@ -49,9 +49,9 @@
    },
    {
     "season": "2026-27",
-    "matches": 209,
-    "model_rps": 0.223004,
-    "baseline_rps": 0.235516
+    "matches": 215,
+    "model_rps": 0.222995,
+    "baseline_rps": 0.234435
    }
   ]
  },
@@ -59,17 +59,6 @@
   {
    "round": 22,
    "matches": [
-    {
-     "home": "Iwaki FC",
-     "away": "Tokushima Vortis",
-     "home_id": "iwaki_fc",
-     "away_id": "tokushima_vortis",
-     "date_jst": "2026-12-12",
-     "kickoff_jst": "15:00",
-     "p_home": 0.3877,
-     "p_draw": 0.2841,
-     "p_away": 0.3282
-    },
     {
      "home": "Montedio Yamagata",
      "away": "Vanraure Hachinohe",
@@ -115,9 +104,9 @@
      "away_id": "oita_trinita",
      "date_jst": "2027-02-14",
      "kickoff_jst": "14:00",
-     "p_home": 0.3542,
+     "p_home": 0.3538,
      "p_draw": 0.2852,
-     "p_away": 0.3606
+     "p_away": 0.361
     }
    ]
   },
@@ -131,9 +120,9 @@
      "away_id": "hokkaido_consadole_sapporo",
      "date_jst": "2027-02-20",
      "kickoff_jst": "14:00",
-     "p_home": 0.2564,
-     "p_draw": 0.2707,
-     "p_away": 0.4729
+     "p_home": 0.2568,
+     "p_draw": 0.2708,
+     "p_away": 0.4723
     },
     {
      "home": "Yokohama FC",
@@ -142,9 +131,9 @@
      "away_id": "omiya_ardija",
      "date_jst": "2027-02-20",
      "kickoff_jst": "14:00",
-     "p_home": 0.4757,
-     "p_draw": 0.27,
-     "p_away": 0.2542
+     "p_home": 0.4633,
+     "p_draw": 0.2729,
+     "p_away": 0.2638
     },
     {
      "home": "Shonan Bellmare",
@@ -164,9 +153,9 @@
      "away_id": "ventforet_kofu",
      "date_jst": "2027-02-20",
      "kickoff_jst": "14:00",
-     "p_home": 0.6111,
-     "p_draw": 0.2244,
-     "p_away": 0.1645
+     "p_home": 0.6103,
+     "p_draw": 0.2248,
+     "p_away": 0.1649
     },
     {
      "home": "Sagan Tosu",
@@ -175,9 +164,9 @@
      "away_id": "albirex_niigata",
      "date_jst": "2027-02-20",
      "kickoff_jst": "14:00",
-     "p_home": 0.3604,
-     "p_draw": 0.2852,
-     "p_away": 0.3544
+     "p_home": 0.3715,
+     "p_draw": 0.2849,
+     "p_away": 0.3436
     },
     {
      "home": "Iwaki FC",
@@ -186,9 +175,9 @@
      "away_id": "fujieda_myfc",
      "date_jst": "2027-02-21",
      "kickoff_jst": "13:00",
-     "p_home": 0.4674,
-     "p_draw": 0.272,
-     "p_away": 0.2606
+     "p_home": 0.4749,
+     "p_draw": 0.2702,
+     "p_away": 0.2549
     },
     {
      "home": "Tegevajaro Miyazaki",
@@ -197,9 +186,9 @@
      "away_id": "montedio_yamagata",
      "date_jst": "2027-02-21",
      "kickoff_jst": "13:10",
-     "p_home": 0.4359,
-     "p_draw": 0.2782,
-     "p_away": 0.2858
+     "p_home": 0.4355,
+     "p_draw": 0.2783,
+     "p_away": 0.2862
     },
     {
      "home": "Tokushima Vortis",
@@ -208,9 +197,9 @@
      "away_id": "kataller_toyama",
      "date_jst": "2027-02-21",
      "kickoff_jst": "13:10",
-     "p_home": 0.3968,
-     "p_draw": 0.2834,
-     "p_away": 0.3199
+     "p_home": 0.4034,
+     "p_draw": 0.2827,
+     "p_away": 0.3139
     },
     {
      "home": "FC Imabari",
@@ -219,9 +208,9 @@
      "away_id": "blaublitz_akita",
      "date_jst": "2027-02-21",
      "kickoff_jst": "14:00",
-     "p_home": 0.3059,
-     "p_draw": 0.2817,
-     "p_away": 0.4125
+     "p_home": 0.3066,
+     "p_draw": 0.2818,
+     "p_away": 0.4116
     },
     {
      "home": "Oita Trinita",
@@ -230,9 +219,9 @@
      "away_id": "vegalta_sendai",
      "date_jst": "2027-02-21",
      "kickoff_jst": "14:00",
-     "p_home": 0.2181,
-     "p_draw": 0.2561,
-     "p_away": 0.5258
+     "p_home": 0.2188,
+     "p_draw": 0.2564,
+     "p_away": 0.5248
     }
    ]
   },
@@ -246,9 +235,9 @@
      "away_id": "jubilo_iwata",
      "date_jst": "2027-02-27",
      "kickoff_jst": "14:00",
-     "p_home": 0.3786,
+     "p_home": 0.379,
      "p_draw": 0.2846,
-     "p_away": 0.3368
+     "p_away": 0.3363
     },
     {
      "home": "Hokkaido Consadole Sapporo",
@@ -257,9 +246,9 @@
      "away_id": "vanraure_hachinohe",
      "date_jst": "2027-02-27",
      "kickoff_jst": "14:00",
-     "p_home": 0.5467,
-     "p_draw": 0.2491,
-     "p_away": 0.2041
+     "p_home": 0.5536,
+     "p_draw": 0.2468,
+     "p_away": 0.1996
     },
     {
      "home": "Yokohama FC",
@@ -268,9 +257,9 @@
      "away_id": "montedio_yamagata",
      "date_jst": "2027-02-27",
      "kickoff_jst": "14:00",
-     "p_home": 0.5573,
-     "p_draw": 0.2454,
-     "p_away": 0.1972
+     "p_home": 0.5455,
+     "p_draw": 0.2496,
+     "p_away": 0.2049
     },
     {
      "home": "Ventforet Kofu",
@@ -279,9 +268,9 @@
      "away_id": "shonan_bellmare",
      "date_jst": "2027-02-27",
      "kickoff_jst": "14:00",
-     "p_home": 0.204,
-     "p_draw": 0.2491,
-     "p_away": 0.5468
+     "p_home": 0.2046,
+     "p_draw": 0.2494,
+     "p_away": 0.546
     },
     {
      "home": "Fujieda MYFC",
@@ -290,9 +279,9 @@
      "away_id": "oita_trinita",
      "date_jst": "2027-02-27",
      "kickoff_jst": "14:00",
-     "p_home": 0.4092,
-     "p_draw": 0.2821,
-     "p_away": 0.3088
+     "p_home": 0.4015,
+     "p_draw": 0.2829,
+     "p_away": 0.3156
     },
     {
      "home": "Tegevajaro Miyazaki",
@@ -301,9 +290,9 @@
      "away_id": "albirex_niigata",
      "date_jst": "2027-02-28",
      "kickoff_jst": "13:00",
-     "p_home": 0.3273,
+     "p_home": 0.3269,
      "p_draw": 0.284,
-     "p_away": 0.3887
+     "p_away": 0.3891
     },
     {
      "home": "FC Imabari",
@@ -312,9 +301,9 @@
      "away_id": "kataller_toyama",
      "date_jst": "2027-02-28",
      "kickoff_jst": "14:00",
-     "p_home": 0.2732,
-     "p_draw": 0.2753,
-     "p_away": 0.4515
+     "p_home": 0.2787,
+     "p_draw": 0.2767,
+     "p_away": 0.4446
     },
     {
      "home": "Vegalta Sendai",
@@ -323,9 +312,9 @@
      "away_id": "iwaki_fc",
      "date_jst": "2027-02-28",
      "kickoff_jst": "14:00",
-     "p_home": 0.5006,
-     "p_draw": 0.2636,
-     "p_away": 0.2358
+     "p_home": 0.5001,
+     "p_draw": 0.2637,
+     "p_away": 0.2362
     },
     {
      "home": "Tokushima Vortis",
@@ -334,9 +323,9 @@
      "away_id": "blaublitz_akita",
      "date_jst": "2027-02-28",
      "kickoff_jst": "14:00",
-     "p_home": 0.4354,
-     "p_draw": 0.2783,
-     "p_away": 0.2863
+     "p_home": 0.4362,
+     "p_draw": 0.2782,
+     "p_away": 0.2856
     },
     {
      "home": "Tochigi City",
@@ -345,9 +334,9 @@
      "away_id": "sagan_tosu",
      "date_jst": "2027-02-28",
      "kickoff_jst": "14:00",
-     "p_home": 0.2393,
-     "p_draw": 0.2649,
-     "p_away": 0.4958
+     "p_home": 0.2361,
+     "p_draw": 0.2637,
+     "p_away": 0.5002
     }
    ]
   },
@@ -361,9 +350,9 @@
      "away_id": "hokkaido_consadole_sapporo",
      "date_jst": "2027-03-06",
      "kickoff_jst": "14:00",
-     "p_home": 0.4119,
-     "p_draw": 0.2817,
-     "p_away": 0.3064
+     "p_home": 0.4057,
+     "p_draw": 0.2825,
+     "p_away": 0.3119
     },
     {
      "home": "Albirex Niigata",
@@ -372,9 +361,9 @@
      "away_id": "tochigi_city",
      "date_jst": "2027-03-06",
      "kickoff_jst": "14:00",
-     "p_home": 0.5989,
-     "p_draw": 0.2295,
-     "p_away": 0.1716
+     "p_home": 0.5917,
+     "p_draw": 0.2324,
+     "p_away": 0.1759
     },
     {
      "home": "Shonan Bellmare",
@@ -394,9 +383,9 @@
      "away_id": "montedio_yamagata",
      "date_jst": "2027-03-06",
      "kickoff_jst": "14:00",
-     "p_home": 0.4724,
-     "p_draw": 0.2708,
-     "p_away": 0.2568
+     "p_home": 0.4843,
+     "p_draw": 0.2679,
+     "p_away": 0.2478
     },
     {
      "home": "Jubilo Iwata",
@@ -405,9 +394,9 @@
      "away_id": "fujieda_myfc",
      "date_jst": "2027-03-06",
      "kickoff_jst": "14:30",
-     "p_home": 0.5037,
-     "p_draw": 0.2627,
-     "p_away": 0.2336
+     "p_home": 0.5111,
+     "p_draw": 0.2606,
+     "p_away": 0.2283
     },
     {
      "home": "Vanraure Hachinohe",
@@ -427,9 +416,9 @@
      "away_id": "oita_trinita",
      "date_jst": "2027-03-07",
      "kickoff_jst": "13:00",
-     "p_home": 0.309,
+     "p_home": 0.3093,
      "p_draw": 0.2821,
-     "p_away": 0.4089
+     "p_away": 0.4086
     },
     {
      "home": "Vegalta Sendai",
@@ -438,9 +427,9 @@
      "away_id": "yokohama_fc",
      "date_jst": "2027-03-07",
      "kickoff_jst": "14:00",
-     "p_home": 0.3927,
-     "p_draw": 0.2837,
-     "p_away": 0.3236
+     "p_home": 0.4037,
+     "p_draw": 0.2827,
+     "p_away": 0.3136
     },
     {
      "home": "Kataller Toyama",
@@ -449,9 +438,9 @@
      "away_id": "blaublitz_akita",
      "date_jst": "2027-03-07",
      "kickoff_jst": "14:00",
-     "p_home": 0.4295,
-     "p_draw": 0.2793,
-     "p_away": 0.2912
+     "p_home": 0.4235,
+     "p_draw": 0.2802,
+     "p_away": 0.2963
     },
     {
      "home": "Iwaki FC",
@@ -460,9 +449,9 @@
      "away_id": "tegevajaro_miyazaki",
      "date_jst": "2027-03-07",
      "kickoff_jst": "15:00",
-     "p_home": 0.4029,
-     "p_draw": 0.2828,
-     "p_away": 0.3143
+     "p_home": 0.4034,
+     "p_draw": 0.2827,
+     "p_away": 0.3139
     }
    ]
   }

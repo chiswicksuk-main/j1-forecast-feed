@@ -1410,6 +1410,66 @@
     "p_draw": 0.27,
     "p_away": 0.227
    }
+  },
+  {
+   "round": 19,
+   "site_match_slug": "cerezo-osaka-vs-machida-zelvia-2026-12-12",
+   "home": "Cerezo Osaka",
+   "away": "Machida Zelvia",
+   "score": "1-2",
+   "kickoff_utc": "2026-12-12T05:00:00+00:00",
+   "model_issued_utc": "2026-12-12T00:26:46Z",
+   "model_source_commit": "abecf9bb017987c2aa13c2703c2aeb8b9f9bf08f",
+   "market_captured_utc": "2026-12-12T00:24:48Z",
+   "model_rps": 0.1452125,
+   "market_rps": 0.151117,
+   "model_probabilities": {
+    "p_home": 0.237,
+    "p_draw": 0.247,
+    "p_away": 0.516
+   },
+   "market_probabilities": {
+    "p_home": 0.235,
+    "p_draw": 0.262,
+    "p_away": 0.503
+   },
+   "issue_market_captured_utc": "2026-12-12T00:24:48Z",
+   "issue_market_rps": 0.151117,
+   "issue_market_probabilities": {
+    "p_home": 0.235,
+    "p_draw": 0.262,
+    "p_away": 0.503
+   }
+  },
+  {
+   "round": 19,
+   "site_match_slug": "shimizu-s-pulse-vs-vissel-kobe-2026-12-12",
+   "home": "Shimizu S-Pulse",
+   "away": "Vissel Kobe",
+   "score": "3-2",
+   "kickoff_utc": "2026-12-12T05:00:00+00:00",
+   "model_issued_utc": "2026-12-12T00:26:46Z",
+   "model_source_commit": "abecf9bb017987c2aa13c2703c2aeb8b9f9bf08f",
+   "market_captured_utc": "2026-12-12T00:24:48Z",
+   "model_rps": 0.44856250000000003,
+   "market_rps": 0.3913873339447764,
+   "model_probabilities": {
+    "p_home": 0.215,
+    "p_draw": 0.255,
+    "p_away": 0.53
+   },
+   "market_probabilities": {
+    "p_home": 0.251,
+    "p_draw": 0.279,
+    "p_away": 0.471
+   },
+   "issue_market_captured_utc": "2026-12-12T00:24:48Z",
+   "issue_market_rps": 0.3913873339447764,
+   "issue_market_probabilities": {
+    "p_home": 0.251,
+    "p_draw": 0.279,
+    "p_away": 0.471
+   }
   }
  ]
 }

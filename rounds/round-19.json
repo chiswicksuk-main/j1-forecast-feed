@@ -1310,5 +1310,16 @@
    }
   }
  ],
- "results": []
+ "results": [
+  {
+   "site_match_slug": "shimizu-s-pulse-vs-vissel-kobe-2026-12-12",
+   "score": "3-2",
+   "called_it": false
+  },
+  {
+   "site_match_slug": "cerezo-osaka-vs-machida-zelvia-2026-12-12",
+   "score": "1-2",
+   "called_it": true
+  }
+ ]
 }
