@@ -2,7 +2,7 @@
  "schema": "jls-j2-forecast-feed/1",
  "league": "J2",
  "season": "2026-27",
- "created_utc": "2026-12-11T10:25:46+00:00",
+ "created_utc": "2026-12-12T05:36:19+00:00",
  "results_through_jst": "2026-12-06 14:04",
  "model": "Connected J1/J2 Elo, with home/draw/away probabilities calibrated on earlier regular J2 seasons",
  "track_record": {
@@ -59,72 +59,6 @@
   {
    "round": 22,
    "matches": [
-    {
-     "home": "Ventforet Kofu",
-     "away": "Blaublitz Akita",
-     "home_id": "ventforet_kofu",
-     "away_id": "blaublitz_akita",
-     "date_jst": "2026-12-12",
-     "kickoff_jst": "13:30",
-     "p_home": 0.2643,
-     "p_draw": 0.273,
-     "p_away": 0.4627
-    },
-    {
-     "home": "Hokkaido Consadole Sapporo",
-     "away": "Kataller Toyama",
-     "home_id": "hokkaido_consadole_sapporo",
-     "away_id": "kataller_toyama",
-     "date_jst": "2026-12-12",
-     "kickoff_jst": "13:45",
-     "p_home": 0.3947,
-     "p_draw": 0.2835,
-     "p_away": 0.3217
-    },
-    {
-     "home": "Oita Trinita",
-     "away": "Tegevajaro Miyazaki",
-     "home_id": "oita_trinita",
-     "away_id": "tegevajaro_miyazaki",
-     "date_jst": "2026-12-12",
-     "kickoff_jst": "14:00",
-     "p_home": 0.314,
-     "p_draw": 0.2827,
-     "p_away": 0.4033
-    },
-    {
-     "home": "RB Omiya Ardija",
-     "away": "Vegalta Sendai",
-     "home_id": "omiya_ardija",
-     "away_id": "vegalta_sendai",
-     "date_jst": "2026-12-12",
-     "kickoff_jst": "14:00",
-     "p_home": 0.3109,
-     "p_draw": 0.2823,
-     "p_away": 0.4068
-    },
-    {
-     "home": "Fujieda MYFC",
-     "away": "Tochigi City",
-     "home_id": "fujieda_myfc",
-     "away_id": "tochigi_city",
-     "date_jst": "2026-12-12",
-     "kickoff_jst": "14:00",
-     "p_home": 0.4652,
-     "p_draw": 0.2725,
-     "p_away": 0.2624
-    },
-    {
-     "home": "Sagan Tosu",
-     "away": "Yokohama FC",
-     "home_id": "sagan_tosu",
-     "away_id": "yokohama_fc",
-     "date_jst": "2026-12-12",
-     "kickoff_jst": "14:00",
-     "p_home": 0.3135,
-     "p_draw": 0.2827,
-     "p_away": 0.4039
-    },
     {
      "home": "Iwaki FC",
      "away": "Tokushima Vortis",
