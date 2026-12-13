@@ -1325,6 +1325,41 @@
    "site_match_slug": "gamba-osaka-vs-tokyo-verdy-2026-12-12",
    "score": "1-0",
    "called_it": true
+  },
+  {
+   "site_match_slug": "yokohama-f-marinos-vs-v-varen-nagasaki-2026-12-13",
+   "score": "1-0",
+   "called_it": true
+  },
+  {
+   "site_match_slug": "kyoto-sanga-vs-jef-united-chiba-2026-12-13",
+   "score": "1-3",
+   "called_it": false
+  },
+  {
+   "site_match_slug": "fagiano-okayama-vs-kashiwa-reysol-2026-12-13",
+   "score": "0-0",
+   "called_it": false
+  },
+  {
+   "site_match_slug": "sanfrecce-hiroshima-vs-kashima-antlers-2026-12-13",
+   "score": "3-1",
+   "called_it": true
+  },
+  {
+   "site_match_slug": "nagoya-grampus-vs-mito-hollyhock-2026-12-13",
+   "score": "1-1",
+   "called_it": false
+  },
+  {
+   "site_match_slug": "urawa-red-diamonds-vs-kawasaki-frontale-2026-12-13",
+   "score": "0-3",
+   "called_it": false
+  },
+  {
+   "site_match_slug": "avispa-fukuoka-vs-fc-tokyo-2026-12-13",
+   "score": "1-3",
+   "called_it": true
   }
  ]
 }
