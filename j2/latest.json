@@ -2,7 +2,7 @@
  "schema": "jls-j2-forecast-feed/1",
  "league": "J2",
  "season": "2026-27",
- "created_utc": "2026-12-12T10:36:52+00:00",
+ "created_utc": "2026-12-13T05:25:59+00:00",
  "results_through_jst": "2026-12-12 15:03",
  "model": "Connected J1/J2 Elo, with home/draw/away probabilities calibrated on earlier regular J2 seasons",
  "track_record": {
@@ -56,44 +56,6 @@
   ]
  },
  "rounds": [
-  {
-   "round": 22,
-   "matches": [
-    {
-     "home": "Montedio Yamagata",
-     "away": "Vanraure Hachinohe",
-     "home_id": "montedio_yamagata",
-     "away_id": "vanraure_hachinohe",
-     "date_jst": "2026-12-13",
-     "kickoff_jst": "13:00",
-     "p_home": 0.4867,
-     "p_draw": 0.2673,
-     "p_away": 0.246
-    },
-    {
-     "home": "Shonan Bellmare",
-     "away": "FC Imabari",
-     "home_id": "shonan_bellmare",
-     "away_id": "fc_imabari",
-     "date_jst": "2026-12-13",
-     "kickoff_jst": "14:00",
-     "p_home": 0.5673,
-     "p_draw": 0.2418,
-     "p_away": 0.1909
-    },
-    {
-     "home": "Jubilo Iwata",
-     "away": "Albirex Niigata",
-     "home_id": "jubilo_iwata",
-     "away_id": "albirex_niigata",
-     "date_jst": "2026-12-13",
-     "kickoff_jst": "14:00",
-     "p_home": 0.3715,
-     "p_draw": 0.2849,
-     "p_away": 0.3435
-    }
-   ]
-  },
   {
    "round": 21,
    "matches": [
@@ -452,6 +414,121 @@
      "p_home": 0.4034,
      "p_draw": 0.2827,
      "p_away": 0.3139
+    }
+   ]
+  },
+  {
+   "round": 26,
+   "matches": [
+    {
+     "home": "Oita Trinita",
+     "away": "Jubilo Iwata",
+     "home_id": "oita_trinita",
+     "away_id": "jubilo_iwata",
+     "date_jst": "2027-03-13",
+     "kickoff_jst": "13:00",
+     "p_home": 0.274,
+     "p_draw": 0.2756,
+     "p_away": 0.4504
+    },
+    {
+     "home": "Vegalta Sendai",
+     "away": "Vanraure Hachinohe",
+     "home_id": "vegalta_sendai",
+     "away_id": "vanraure_hachinohe",
+     "date_jst": "2027-03-13",
+     "kickoff_jst": "14:00",
+     "p_home": 0.6514,
+     "p_draw": 0.2065,
+     "p_away": 0.142
+    },
+    {
+     "home": "Tegevajaro Miyazaki",
+     "away": "Ventforet Kofu",
+     "home_id": "tegevajaro_miyazaki",
+     "away_id": "ventforet_kofu",
+     "date_jst": "2027-03-13",
+     "kickoff_jst": "14:00",
+     "p_home": 0.5627,
+     "p_draw": 0.2435,
+     "p_away": 0.1938
+    },
+    {
+     "home": "Montedio Yamagata",
+     "away": "Albirex Niigata",
+     "home_id": "montedio_yamagata",
+     "away_id": "albirex_niigata",
+     "date_jst": "2027-03-13",
+     "kickoff_jst": "14:00",
+     "p_home": 0.2879,
+     "p_draw": 0.2786,
+     "p_away": 0.4335
+    },
+    {
+     "home": "Tochigi City",
+     "away": "Tokushima Vortis",
+     "home_id": "tochigi_city",
+     "away_id": "tokushima_vortis",
+     "date_jst": "2027-03-13",
+     "kickoff_jst": "14:00",
+     "p_home": 0.2605,
+     "p_draw": 0.2719,
+     "p_away": 0.4675
+    },
+    {
+     "home": "Shonan Bellmare",
+     "away": "RB Omiya Ardija",
+     "home_id": "shonan_bellmare",
+     "away_id": "omiya_ardija",
+     "date_jst": "2027-03-13",
+     "kickoff_jst": "14:00",
+     "p_home": 0.4087,
+     "p_draw": 0.2821,
+     "p_away": 0.3091
+    },
+    {
+     "home": "Blaublitz Akita",
+     "away": "Iwaki FC",
+     "home_id": "blaublitz_akita",
+     "away_id": "iwaki_fc",
+     "date_jst": "2027-03-13",
+     "kickoff_jst": "14:00",
+     "p_home": 0.3508,
+     "p_draw": 0.2851,
+     "p_away": 0.3641
+    },
+    {
+     "home": "Fujieda MYFC",
+     "away": "Kataller Toyama",
+     "home_id": "fujieda_myfc",
+     "away_id": "kataller_toyama",
+     "date_jst": "2027-03-13",
+     "kickoff_jst": "14:00",
+     "p_home": 0.3213,
+     "p_draw": 0.2835,
+     "p_away": 0.3952
+    },
+    {
+     "home": "Sagan Tosu",
+     "away": "FC Imabari",
+     "home_id": "sagan_tosu",
+     "away_id": "fc_imabari",
+     "date_jst": "2027-03-13",
+     "kickoff_jst": "14:00",
+     "p_home": 0.5616,
+     "p_draw": 0.2439,
+     "p_away": 0.1945
+    },
+    {
+     "home": "Hokkaido Consadole Sapporo",
+     "away": "Yokohama FC",
+     "home_id": "hokkaido_consadole_sapporo",
+     "away_id": "yokohama_fc",
+     "date_jst": "2027-03-14",
+     "kickoff_jst": "13:05",
+     "p_home": 0.31,
+     "p_draw": 0.2822,
+     "p_away": 0.4078
     }
    ]
   }
