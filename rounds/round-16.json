@@ -975,6 +975,16 @@
    "site_match_slug": "urawa-red-diamonds-vs-cerezo-osaka-2026-11-25",
    "score": "2-2",
    "called_it": false
+  },
+  {
+   "site_match_slug": "kashima-antlers-vs-machida-zelvia-2026-12-16",
+   "score": "1-0",
+   "called_it": true
+  },
+  {
+   "site_match_slug": "gamba-osaka-vs-kashiwa-reysol-2026-12-16",
+   "score": "1-0",
+   "called_it": false
   }
  ]
 }

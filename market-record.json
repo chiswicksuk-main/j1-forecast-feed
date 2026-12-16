@@ -812,6 +812,66 @@
    }
   },
   {
+   "round": 16,
+   "site_match_slug": "gamba-osaka-vs-kashiwa-reysol-2026-12-16",
+   "home": "Gamba Osaka",
+   "away": "Kashiwa Reysol",
+   "score": "1-0",
+   "kickoff_utc": "2026-12-16T10:00:00+00:00",
+   "model_issued_utc": "2026-12-16T06:24:45Z",
+   "model_source_commit": "00a5bb93a69f42dab2d1050c51dcae2b3a01c46d",
+   "market_captured_utc": "2026-12-16T06:24:33Z",
+   "model_rps": 0.30044799999999994,
+   "market_rps": 0.4082525,
+   "model_probabilities": {
+    "p_home": 0.336,
+    "p_draw": 0.264,
+    "p_away": 0.4
+   },
+   "market_probabilities": {
+    "p_home": 0.248,
+    "p_draw": 0.251,
+    "p_away": 0.501
+   },
+   "issue_market_captured_utc": "2026-12-16T06:24:33Z",
+   "issue_market_rps": 0.4082525,
+   "issue_market_probabilities": {
+    "p_home": 0.248,
+    "p_draw": 0.251,
+    "p_away": 0.501
+   }
+  },
+  {
+   "round": 16,
+   "site_match_slug": "kashima-antlers-vs-machida-zelvia-2026-12-16",
+   "home": "Kashima Antlers",
+   "away": "Machida Zelvia",
+   "score": "1-0",
+   "kickoff_utc": "2026-12-16T10:00:00+00:00",
+   "model_issued_utc": "2026-12-16T06:24:45Z",
+   "model_source_commit": "00a5bb93a69f42dab2d1050c51dcae2b3a01c46d",
+   "market_captured_utc": "2026-12-16T06:24:33Z",
+   "model_rps": 0.2734265,
+   "market_rps": 0.26303881459036615,
+   "model_probabilities": {
+    "p_home": 0.358,
+    "p_draw": 0.275,
+    "p_away": 0.367
+   },
+   "market_probabilities": {
+    "p_home": 0.364,
+    "p_draw": 0.286,
+    "p_away": 0.349
+   },
+   "issue_market_captured_utc": "2026-12-16T06:24:33Z",
+   "issue_market_rps": 0.26303881459036615,
+   "issue_market_probabilities": {
+    "p_home": 0.364,
+    "p_draw": 0.286,
+    "p_away": 0.349
+   }
+  },
+  {
    "round": 17,
    "site_match_slug": "kyoto-sanga-vs-cerezo-osaka-2026-11-28",
    "home": "Kyoto Sanga",
