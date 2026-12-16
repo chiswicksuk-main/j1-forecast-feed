@@ -1,6 +1,6 @@
 {
  "schema": "jls-forecast-feed/1",
- "created_utc": "2026-12-16T00:24:48Z",
+ "created_utc": "2026-12-16T02:15:37Z",
  "data_through_jst": "2026-12-13 15:04",
  "model": {
   "name": "J League Scout forecaster",
@@ -247,12 +247,12 @@
   "method": "Latest eligible snapshot strictly before each fixture's kick-off; average of deduplicated bookmaker feeds (regional skins collapsed to one vote per feed) with margin removed proportionally, plus Pinnacle open/latest line moves."
  },
  "status": {
-  "model_run_utc": "2026-12-16T00:24:48Z",
-  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/49682997474",
+  "model_run_utc": "2026-12-16T02:15:37Z",
+  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/49699754960",
   "odds_fetched_utc": "2026-12-16T00:24:32Z",
   "odds_note": null,
   "team_news_sync": {
-   "run_utc": "2026-12-15T10:34:56Z",
+   "run_utc": "2026-12-16T00:24:33Z",
    "result": "ok",
    "round": 16,
    "error": null
@@ -3935,7 +3935,7 @@
     "projected_points": 43.1,
     "p_title": 0.0,
     "p_top3": 0.0,
-    "p_relegation": 0.1699
+    "p_relegation": 0.1698
    },
    {
     "after_round": 19,
@@ -3975,7 +3975,7 @@
     "projected_points": 48.1,
     "p_title": 0.0,
     "p_top3": 0.0011,
-    "p_relegation": 0.0485
+    "p_relegation": 0.0486
    },
    {
     "after_round": 19,
