@@ -1,6 +1,6 @@
 {
  "schema": "jls-forecast-feed/1",
- "created_utc": "2026-12-17T10:36:01Z",
+ "created_utc": "2026-12-17T15:46:05Z",
  "data_through_jst": "2026-12-16 19:03",
  "model": {
   "name": "J League Scout forecaster",
@@ -247,12 +247,12 @@
   "method": "Latest eligible snapshot strictly before each fixture's kick-off; average of deduplicated bookmaker feeds (regional skins collapsed to one vote per feed) with margin removed proportionally, plus Pinnacle open/latest line moves."
  },
  "status": {
-  "model_run_utc": "2026-12-17T10:36:01Z",
-  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/50032883340",
+  "model_run_utc": "2026-12-17T15:46:05Z",
+  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/50092279362",
   "odds_fetched_utc": "2026-12-17T10:35:41Z",
   "odds_note": null,
   "team_news_sync": {
-   "run_utc": "2026-12-17T10:34:52Z",
+   "run_utc": "2026-12-17T15:44:34Z",
    "result": "ok",
    "round": 20,
    "error": null
@@ -4114,15 +4114,15 @@
      "kickoff_jst": "13:00",
      "venue_ja": "サンガS",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.376,
-     "p_draw": 0.275,
-     "p_away": 0.349,
+     "p_home": 0.41,
+     "p_draw": 0.273,
+     "p_away": 0.317,
      "lean": "Open game",
-     "home_xg": 1.24,
-     "away_xg": 1.18,
-     "home_clean_sheet": 0.307,
-     "away_clean_sheet": 0.29,
-     "p_over_2_5": 0.435,
+     "home_xg": 1.31,
+     "away_xg": 1.12,
+     "home_clean_sheet": 0.327,
+     "away_clean_sheet": 0.269,
+     "p_over_2_5": 0.438,
      "p_btts": 0.492,
      "likely_scores": [
       {
@@ -4131,16 +4131,16 @@
       },
       {
        "score": "1-0",
-       "p": 0.11
+       "p": 0.12
       },
       {
        "score": "0-1",
-       "p": 0.11
+       "p": 0.1
       }
      ],
      "p_home_range80": [
-      0.337,
-      0.415
+      0.37,
+      0.45
      ],
      "confidence": "higher",
      "results_only": {
@@ -4149,14 +4149,6 @@
       "p_away": 0.302
      },
      "adjustments": [
-      {
-       "side": "home",
-       "team_id": "kyoto_sanga",
-       "elo": -10.0,
-       "category": "team_news",
-       "reason": "Rafael Elias out (key player)",
-       "source": "official: https://www.jleague.jp/match/j1/2026/121303/live/"
-      },
       {
        "side": "home",
        "team_id": "kyoto_sanga",
@@ -4172,9 +4164,9 @@
       "p_away": 0.311,
       "p_over_2_5": 0.462,
       "model_minus_market": {
-       "home": -0.017,
-       "draw": -0.02,
-       "away": 0.038
+       "home": 0.017,
+       "draw": -0.022,
+       "away": 0.006
       },
       "best_price": {
        "home": {
@@ -4227,16 +4219,16 @@
      "kickoff_jst": "13:00",
      "venue_ja": "フクアリ",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.376,
+     "p_home": 0.392,
      "p_draw": 0.256,
-     "p_away": 0.368,
+     "p_away": 0.352,
      "lean": "Open game",
-     "home_xg": 1.38,
-     "away_xg": 1.37,
-     "home_clean_sheet": 0.255,
-     "away_clean_sheet": 0.251,
-     "p_over_2_5": 0.518,
-     "p_btts": 0.558,
+     "home_xg": 1.41,
+     "away_xg": 1.32,
+     "home_clean_sheet": 0.267,
+     "away_clean_sheet": 0.245,
+     "p_over_2_5": 0.513,
+     "p_btts": 0.553,
      "likely_scores": [
       {
        "score": "1-1",
@@ -4252,8 +4244,8 @@
       }
      ],
      "p_home_range80": [
-      0.334,
-      0.422
+      0.349,
+      0.438
      ],
      "confidence": "medium",
      "results_only": {
@@ -4267,8 +4259,16 @@
        "team_id": "cerezo_osaka",
        "elo": -5.0,
        "category": "team_news",
-       "reason": "Ohata Ayumu out",
-       "source": "official: https://www.jleague.jp/match/j1/2026/121202/"
+       "reason": "Kagawa Shinji out",
+       "source": "official: https://www.cerezo.jp/news/2026-1216-1400/"
+      },
+      {
+       "side": "away",
+       "team_id": "cerezo_osaka",
+       "elo": -5.0,
+       "category": "team_news",
+       "reason": "Thiago Andrade out",
+       "source": "official: https://www.cerezo.jp/news/2026-1213-1500/"
       },
       {
        "side": "away",
@@ -4285,9 +4285,9 @@
       "p_away": 0.348,
       "p_over_2_5": 0.529,
       "model_minus_market": {
-       "home": 0.001,
-       "draw": -0.022,
-       "away": 0.02
+       "home": 0.017,
+       "draw": -0.021,
+       "away": 0.004
       },
       "best_price": {
        "home": {
@@ -4445,16 +4445,16 @@
      "kickoff_jst": "14:00",
      "venue_ja": "水戸信ス",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.15,
-     "p_draw": 0.208,
-     "p_away": 0.643,
+     "p_home": 0.167,
+     "p_draw": 0.222,
+     "p_away": 0.611,
      "lean": "Strong lean FC Tokyo",
-     "home_xg": 0.84,
-     "away_xg": 1.98,
-     "home_clean_sheet": 0.137,
-     "away_clean_sheet": 0.434,
-     "p_over_2_5": 0.535,
-     "p_btts": 0.488,
+     "home_xg": 0.85,
+     "away_xg": 1.85,
+     "home_clean_sheet": 0.157,
+     "away_clean_sheet": 0.429,
+     "p_over_2_5": 0.506,
+     "p_btts": 0.481,
      "likely_scores": [
       {
        "score": "0-1",
@@ -4466,12 +4466,12 @@
       },
       {
        "score": "1-1",
-       "p": 0.1
+       "p": 0.11
       }
      ],
      "p_home_range80": [
-      0.13,
-      0.178
+      0.145,
+      0.197
      ],
      "confidence": "higher",
      "results_only": {
@@ -4479,25 +4479,16 @@
       "p_draw": 0.222,
       "p_away": 0.611
      },
-     "adjustments": [
-      {
-       "side": "home",
-       "team_id": "mito_hollyhock",
-       "elo": -10.0,
-       "category": "team_news",
-       "reason": "Mase Takumi out (key player)",
-       "source": "official: https://www.jleague.jp/match/j1/2026/121307/live/"
-      }
-     ],
+     "adjustments": [],
      "market": {
       "p_home": 0.129,
       "p_draw": 0.214,
       "p_away": 0.657,
       "p_over_2_5": 0.514,
       "model_minus_market": {
-       "home": 0.021,
-       "draw": -0.006,
-       "away": -0.014
+       "home": 0.038,
+       "draw": 0.008,
+       "away": -0.046
       },
       "best_price": {
        "home": {
@@ -4865,16 +4856,16 @@
      "kickoff_jst": "15:00",
      "venue_ja": "MUFG国立",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.611,
-     "p_draw": 0.229,
-     "p_away": 0.16,
+     "p_home": 0.628,
+     "p_draw": 0.222,
+     "p_away": 0.15,
      "lean": "Strong lean Kashima Antlers",
-     "home_xg": 1.77,
-     "away_xg": 0.77,
-     "home_clean_sheet": 0.461,
-     "away_clean_sheet": 0.17,
-     "p_over_2_5": 0.467,
-     "p_btts": 0.447,
+     "home_xg": 1.83,
+     "away_xg": 0.76,
+     "home_clean_sheet": 0.468,
+     "away_clean_sheet": 0.161,
+     "p_over_2_5": 0.478,
+     "p_btts": 0.446,
      "likely_scores": [
       {
        "score": "1-0",
@@ -4882,16 +4873,16 @@
       },
       {
        "score": "2-0",
-       "p": 0.12
+       "p": 0.13
       },
       {
        "score": "1-1",
-       "p": 0.11
+       "p": 0.1
       }
      ],
      "p_home_range80": [
-      0.574,
-      0.657
+      0.591,
+      0.673
      ],
      "confidence": "medium",
      "results_only": {
@@ -4899,25 +4890,16 @@
       "p_draw": 0.222,
       "p_away": 0.15
      },
-     "adjustments": [
-      {
-       "side": "home",
-       "team_id": "kashima_antlers",
-       "elo": -5.0,
-       "category": "team_news",
-       "reason": "Misao Kento out",
-       "source": "official: https://www.jleague.jp/match/j1/2026/121305/live/"
-      }
-     ],
+     "adjustments": [],
      "market": {
       "p_home": 0.598,
       "p_draw": 0.237,
       "p_away": 0.165,
       "p_over_2_5": 0.49,
       "model_minus_market": {
-       "home": 0.014,
-       "draw": -0.008,
-       "away": -0.006
+       "home": 0.03,
+       "draw": -0.015,
+       "away": -0.015
       },
       "best_price": {
        "home": {
