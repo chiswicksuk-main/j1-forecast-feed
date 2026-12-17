@@ -1,6 +1,6 @@
 {
  "schema": "jls-forecast-feed/1",
- "created_utc": "2026-12-16T18:25:01Z",
+ "created_utc": "2026-12-17T00:35:52Z",
  "data_through_jst": "2026-12-16 19:03",
  "model": {
   "name": "J League Scout forecaster",
@@ -247,14 +247,14 @@
   "method": "Latest eligible snapshot strictly before each fixture's kick-off; average of deduplicated bookmaker feeds (regional skins collapsed to one vote per feed) with margin removed proportionally, plus Pinnacle open/latest line moves."
  },
  "status": {
-  "model_run_utc": "2026-12-16T18:25:01Z",
-  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/49871298203",
+  "model_run_utc": "2026-12-17T00:35:52Z",
+  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/49942667290",
   "odds_fetched_utc": "2026-12-16T18:24:40Z",
   "odds_note": null,
   "team_news_sync": {
-   "run_utc": "2026-12-16T10:25:36Z",
+   "run_utc": "2026-12-17T00:34:45Z",
    "result": "ok",
-   "round": 16,
+   "round": 20,
    "error": null
   },
   "adjustment_warnings": []
@@ -4114,15 +4114,15 @@
      "kickoff_jst": "13:00",
      "venue_ja": "サンガS",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.427,
-     "p_draw": 0.271,
-     "p_away": 0.302,
+     "p_home": 0.376,
+     "p_draw": 0.275,
+     "p_away": 0.349,
      "lean": "Open game",
-     "home_xg": 1.35,
-     "away_xg": 1.09,
-     "home_clean_sheet": 0.337,
-     "away_clean_sheet": 0.259,
-     "p_over_2_5": 0.441,
+     "home_xg": 1.24,
+     "away_xg": 1.18,
+     "home_clean_sheet": 0.307,
+     "away_clean_sheet": 0.29,
+     "p_over_2_5": 0.435,
      "p_btts": 0.492,
      "likely_scores": [
       {
@@ -4131,33 +4131,50 @@
       },
       {
        "score": "1-0",
-       "p": 0.12
+       "p": 0.11
       },
       {
        "score": "0-1",
-       "p": 0.09
+       "p": 0.11
       }
      ],
      "p_home_range80": [
-      0.386,
-      0.467
+      0.337,
+      0.415
      ],
-     "confidence": "medium",
+     "confidence": "higher",
      "results_only": {
       "p_home": 0.427,
       "p_draw": 0.271,
       "p_away": 0.302
      },
-     "adjustments": [],
+     "adjustments": [
+      {
+       "side": "home",
+       "team_id": "kyoto_sanga",
+       "elo": -10.0,
+       "category": "team_news",
+       "reason": "Rafael Elias out (key player)",
+       "source": "official: https://www.jleague.jp/match/j1/2026/121303/live/"
+      },
+      {
+       "side": "home",
+       "team_id": "kyoto_sanga",
+       "elo": -5.0,
+       "category": "team_news",
+       "reason": "Souza Alex out",
+       "source": "official: https://www.jleague.jp/news/article/35607/"
+      }
+     ],
      "market": {
       "p_home": 0.392,
       "p_draw": 0.295,
       "p_away": 0.313,
       "p_over_2_5": 0.461,
       "model_minus_market": {
-       "home": 0.036,
-       "draw": -0.024,
-       "away": -0.011
+       "home": -0.016,
+       "draw": -0.02,
+       "away": 0.036
       },
       "best_price": {
        "home": {
@@ -4210,33 +4227,33 @@
      "kickoff_jst": "13:00",
      "venue_ja": "フクアリ",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.345,
-     "p_draw": 0.252,
-     "p_away": 0.403,
+     "p_home": 0.376,
+     "p_draw": 0.256,
+     "p_away": 0.368,
      "lean": "Open game",
-     "home_xg": 1.34,
-     "away_xg": 1.46,
-     "home_clean_sheet": 0.231,
-     "away_clean_sheet": 0.263,
-     "p_over_2_5": 0.531,
-     "p_btts": 0.567,
+     "home_xg": 1.38,
+     "away_xg": 1.37,
+     "home_clean_sheet": 0.255,
+     "away_clean_sheet": 0.251,
+     "p_over_2_5": 0.518,
+     "p_btts": 0.558,
      "likely_scores": [
       {
        "score": "1-1",
        "p": 0.12
       },
       {
-       "score": "0-1",
+       "score": "1-0",
        "p": 0.09
       },
       {
-       "score": "1-2",
+       "score": "0-1",
        "p": 0.09
       }
      ],
      "p_home_range80": [
-      0.304,
-      0.389
+      0.334,
+      0.422
      ],
      "confidence": "medium",
      "results_only": {
@@ -4244,16 +4261,33 @@
       "p_draw": 0.252,
       "p_away": 0.403
      },
-     "adjustments": [],
+     "adjustments": [
+      {
+       "side": "away",
+       "team_id": "cerezo_osaka",
+       "elo": -5.0,
+       "category": "team_news",
+       "reason": "Ohata Ayumu out",
+       "source": "official: https://www.jleague.jp/match/j1/2026/121202/"
+      },
+      {
+       "side": "away",
+       "team_id": "cerezo_osaka",
+       "elo": -5.0,
+       "category": "team_news",
+       "reason": "Sakuragawa Solomon out",
+       "source": "official: https://www.jleague.jp/match/j1/2026/121202/live/"
+      }
+     ],
      "market": {
       "p_home": 0.374,
       "p_draw": 0.278,
       "p_away": 0.348,
       "p_over_2_5": 0.528,
       "model_minus_market": {
-       "home": -0.029,
-       "draw": -0.025,
-       "away": 0.055
+       "home": 0.002,
+       "draw": -0.022,
+       "away": 0.02
       },
       "best_price": {
        "home": {
@@ -4306,16 +4340,16 @@
      "kickoff_jst": "14:00",
      "venue_ja": "パロ瑞穂",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.234,
-     "p_draw": 0.247,
-     "p_away": 0.518,
+     "p_home": 0.241,
+     "p_draw": 0.25,
+     "p_away": 0.509,
      "lean": "Lean Sanfrecce Hiroshima",
-     "home_xg": 1.01,
-     "away_xg": 1.63,
-     "home_clean_sheet": 0.197,
-     "away_clean_sheet": 0.365,
-     "p_over_2_5": 0.49,
-     "p_btts": 0.51,
+     "home_xg": 1.02,
+     "away_xg": 1.6,
+     "home_clean_sheet": 0.202,
+     "away_clean_sheet": 0.362,
+     "p_over_2_5": 0.486,
+     "p_btts": 0.509,
      "likely_scores": [
       {
        "score": "1-1",
@@ -4331,8 +4365,8 @@
       }
      ],
      "p_home_range80": [
-      0.204,
-      0.267
+      0.209,
+      0.274
      ],
      "confidence": "higher",
      "results_only": {
@@ -4340,16 +4374,25 @@
       "p_draw": 0.247,
       "p_away": 0.518
      },
-     "adjustments": [],
+     "adjustments": [
+      {
+       "side": "away",
+       "team_id": "sanfrecce_hiroshima",
+       "elo": -2.5,
+       "category": "team_news",
+       "reason": "Suga Daiki out",
+       "source": "official: https://www.jleague.jp/news/article/35563/"
+      }
+     ],
      "market": {
       "p_home": 0.266,
       "p_draw": 0.246,
       "p_away": 0.488,
       "p_over_2_5": 0.59,
       "model_minus_market": {
-       "home": -0.031,
-       "draw": 0.001,
-       "away": 0.03
+       "home": -0.025,
+       "draw": 0.004,
+       "away": 0.021
       },
       "best_price": {
        "home": {
@@ -4402,16 +4445,16 @@
      "kickoff_jst": "14:00",
      "venue_ja": "水戸信ス",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.167,
-     "p_draw": 0.222,
-     "p_away": 0.611,
+     "p_home": 0.15,
+     "p_draw": 0.208,
+     "p_away": 0.643,
      "lean": "Strong lean FC Tokyo",
-     "home_xg": 0.85,
-     "away_xg": 1.85,
-     "home_clean_sheet": 0.157,
-     "away_clean_sheet": 0.429,
-     "p_over_2_5": 0.506,
-     "p_btts": 0.481,
+     "home_xg": 0.84,
+     "away_xg": 1.98,
+     "home_clean_sheet": 0.137,
+     "away_clean_sheet": 0.434,
+     "p_over_2_5": 0.535,
+     "p_btts": 0.488,
      "likely_scores": [
       {
        "score": "0-1",
@@ -4423,12 +4466,12 @@
       },
       {
        "score": "1-1",
-       "p": 0.11
+       "p": 0.1
       }
      ],
      "p_home_range80": [
-      0.145,
-      0.197
+      0.13,
+      0.178
      ],
      "confidence": "higher",
      "results_only": {
@@ -4436,16 +4479,25 @@
       "p_draw": 0.222,
       "p_away": 0.611
      },
-     "adjustments": [],
+     "adjustments": [
+      {
+       "side": "home",
+       "team_id": "mito_hollyhock",
+       "elo": -10.0,
+       "category": "team_news",
+       "reason": "Mase Takumi out (key player)",
+       "source": "official: https://www.jleague.jp/match/j1/2026/121307/live/"
+      }
+     ],
      "market": {
       "p_home": 0.129,
       "p_draw": 0.213,
       "p_away": 0.658,
       "p_over_2_5": 0.513,
       "model_minus_market": {
-       "home": 0.038,
-       "draw": 0.009,
-       "away": -0.047
+       "home": 0.02,
+       "draw": -0.005,
+       "away": -0.015
       },
       "best_price": {
        "home": {
@@ -4498,14 +4550,14 @@
      "kickoff_jst": "14:30",
      "venue_ja": "ベススタ",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.359,
+     "p_home": 0.35,
      "p_draw": 0.292,
-     "p_away": 0.349,
+     "p_away": 0.358,
      "lean": "Open game",
-     "home_xg": 1.1,
-     "away_xg": 1.09,
-     "home_clean_sheet": 0.337,
-     "away_clean_sheet": 0.331,
+     "home_xg": 1.09,
+     "away_xg": 1.1,
+     "home_clean_sheet": 0.332,
+     "away_clean_sheet": 0.337,
      "p_over_2_5": 0.375,
      "p_btts": 0.443,
      "likely_scores": [
@@ -4514,17 +4566,17 @@
        "p": 0.13
       },
       {
-       "score": "1-0",
+       "score": "0-1",
        "p": 0.12
       },
       {
-       "score": "0-1",
+       "score": "1-0",
        "p": 0.12
       }
      ],
      "p_home_range80": [
-      0.321,
-      0.398
+      0.314,
+      0.39
      ],
      "confidence": "higher",
      "results_only": {
@@ -4532,16 +4584,25 @@
       "p_draw": 0.292,
       "p_away": 0.349
      },
-     "adjustments": [],
+     "adjustments": [
+      {
+       "side": "home",
+       "team_id": "avispa_fukuoka",
+       "elo": -2.5,
+       "category": "team_news",
+       "reason": "Oka Teppei out",
+       "source": "official: https://www.fctokyo.co.jp/?p=336988"
+      }
+     ],
      "market": {
       "p_home": 0.369,
       "p_draw": 0.312,
       "p_away": 0.319,
       "p_over_2_5": 0.388,
       "model_minus_market": {
-       "home": -0.01,
+       "home": -0.018,
        "draw": -0.02,
-       "away": 0.03
+       "away": 0.039
       },
       "best_price": {
        "home": {
@@ -4594,16 +4655,16 @@
      "kickoff_jst": "14:30",
      "venue_ja": "ピースタ",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.342,
-     "p_draw": 0.266,
-     "p_away": 0.392,
+     "p_home": 0.357,
+     "p_draw": 0.268,
+     "p_away": 0.375,
      "lean": "Open game",
-     "home_xg": 1.23,
-     "away_xg": 1.33,
-     "home_clean_sheet": 0.264,
-     "away_clean_sheet": 0.294,
-     "p_over_2_5": 0.471,
-     "p_btts": 0.52,
+     "home_xg": 1.25,
+     "away_xg": 1.29,
+     "home_clean_sheet": 0.276,
+     "away_clean_sheet": 0.287,
+     "p_over_2_5": 0.465,
+     "p_btts": 0.516,
      "likely_scores": [
       {
        "score": "1-1",
@@ -4615,12 +4676,12 @@
       },
       {
        "score": "1-0",
-       "p": 0.09
+       "p": 0.1
       }
      ],
      "p_home_range80": [
-      0.304,
-      0.385
+      0.319,
+      0.401
      ],
      "confidence": "medium",
      "results_only": {
@@ -4628,16 +4689,25 @@
       "p_draw": 0.266,
       "p_away": 0.392
      },
-     "adjustments": [],
+     "adjustments": [
+      {
+       "side": "away",
+       "team_id": "urawa_red_diamonds",
+       "elo": -5.0,
+       "category": "team_news",
+       "reason": "Nemoto Kenta out",
+       "source": "official: https://www.jleague.jp/news/article/35607/"
+      }
+     ],
      "market": {
       "p_home": 0.222,
       "p_draw": 0.251,
       "p_away": 0.527,
       "p_over_2_5": 0.549,
       "model_minus_market": {
-       "home": 0.12,
-       "draw": 0.015,
-       "away": -0.135
+       "home": 0.135,
+       "draw": 0.017,
+       "away": -0.152
       },
       "best_price": {
        "home": {
@@ -4690,16 +4760,16 @@
      "kickoff_jst": "15:00",
      "venue_ja": "ノエスタ",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.483,
-     "p_draw": 0.256,
-     "p_away": 0.261,
+     "p_home": 0.519,
+     "p_draw": 0.246,
+     "p_away": 0.235,
      "lean": "Lean Vissel Kobe",
-     "home_xg": 1.53,
-     "away_xg": 1.06,
-     "home_clean_sheet": 0.348,
-     "away_clean_sheet": 0.216,
-     "p_over_2_5": 0.479,
-     "p_btts": 0.511,
+     "home_xg": 1.64,
+     "away_xg": 1.01,
+     "home_clean_sheet": 0.363,
+     "away_clean_sheet": 0.195,
+     "p_over_2_5": 0.494,
+     "p_btts": 0.513,
      "likely_scores": [
       {
        "score": "1-1",
@@ -4711,12 +4781,12 @@
       },
       {
        "score": "2-1",
-       "p": 0.09
+       "p": 0.1
       }
      ],
      "p_home_range80": [
-      0.438,
-      0.526
+      0.474,
+      0.562
      ],
      "confidence": "medium",
      "results_only": {
@@ -4724,16 +4794,25 @@
       "p_draw": 0.256,
       "p_away": 0.261
      },
-     "adjustments": [],
+     "adjustments": [
+      {
+       "side": "away",
+       "team_id": "yokohama_f_marinos",
+       "elo": -10.0,
+       "category": "team_news",
+       "reason": "Suwama Kosei out (key player)",
+       "source": "official: https://www.jleague.jp/news/article/35607/"
+      }
+     ],
      "market": {
       "p_home": 0.483,
       "p_draw": 0.259,
       "p_away": 0.258,
       "p_over_2_5": 0.542,
       "model_minus_market": {
-       "home": 0.0,
-       "draw": -0.004,
-       "away": 0.003
+       "home": 0.036,
+       "draw": -0.013,
+       "away": -0.023
       },
       "best_price": {
        "home": {
@@ -4786,16 +4865,16 @@
      "kickoff_jst": "15:00",
      "venue_ja": "MUFG国立",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.628,
-     "p_draw": 0.222,
-     "p_away": 0.15,
+     "p_home": 0.611,
+     "p_draw": 0.229,
+     "p_away": 0.16,
      "lean": "Strong lean Kashima Antlers",
-     "home_xg": 1.83,
-     "away_xg": 0.76,
-     "home_clean_sheet": 0.468,
-     "away_clean_sheet": 0.161,
-     "p_over_2_5": 0.478,
-     "p_btts": 0.446,
+     "home_xg": 1.77,
+     "away_xg": 0.77,
+     "home_clean_sheet": 0.461,
+     "away_clean_sheet": 0.17,
+     "p_over_2_5": 0.467,
+     "p_btts": 0.447,
      "likely_scores": [
       {
        "score": "1-0",
@@ -4803,16 +4882,16 @@
       },
       {
        "score": "2-0",
-       "p": 0.13
+       "p": 0.12
       },
       {
        "score": "1-1",
-       "p": 0.1
+       "p": 0.11
       }
      ],
      "p_home_range80": [
-      0.591,
-      0.673
+      0.574,
+      0.657
      ],
      "confidence": "medium",
      "results_only": {
@@ -4820,16 +4899,25 @@
       "p_draw": 0.222,
       "p_away": 0.15
      },
-     "adjustments": [],
+     "adjustments": [
+      {
+       "side": "home",
+       "team_id": "kashima_antlers",
+       "elo": -5.0,
+       "category": "team_news",
+       "reason": "Misao Kento out",
+       "source": "official: https://www.jleague.jp/match/j1/2026/121305/live/"
+      }
+     ],
      "market": {
       "p_home": 0.598,
       "p_draw": 0.237,
       "p_away": 0.165,
       "p_over_2_5": 0.49,
       "model_minus_market": {
-       "home": 0.029,
-       "draw": -0.015,
-       "away": -0.015
+       "home": 0.013,
+       "draw": -0.008,
+       "away": -0.005
       },
       "best_price": {
        "home": {
@@ -4882,15 +4970,15 @@
      "kickoff_jst": "16:00",
      "venue_ja": "U等々力",
      "fixture_check": "official schedule; matches June PDF round",
-     "p_home": 0.373,
-     "p_draw": 0.251,
-     "p_away": 0.376,
+     "p_home": 0.407,
+     "p_draw": 0.25,
+     "p_away": 0.344,
      "lean": "Open game",
-     "home_xg": 1.42,
-     "away_xg": 1.42,
-     "home_clean_sheet": 0.241,
-     "away_clean_sheet": 0.242,
-     "p_over_2_5": 0.54,
+     "home_xg": 1.49,
+     "away_xg": 1.35,
+     "home_clean_sheet": 0.258,
+     "away_clean_sheet": 0.224,
+     "p_over_2_5": 0.542,
      "p_btts": 0.575,
      "likely_scores": [
       {
@@ -4898,17 +4986,17 @@
        "p": 0.12
       },
       {
-       "score": "1-2",
-       "p": 0.08
+       "score": "2-1",
+       "p": 0.09
       },
       {
-       "score": "2-1",
-       "p": 0.08
+       "score": "1-0",
+       "p": 0.09
       }
      ],
      "p_home_range80": [
-      0.329,
-      0.418
+      0.362,
+      0.452
      ],
      "confidence": "medium",
      "results_only": {
@@ -4916,16 +5004,25 @@
       "p_draw": 0.251,
       "p_away": 0.376
      },
-     "adjustments": [],
+     "adjustments": [
+      {
+       "side": "away",
+       "team_id": "kashiwa_reysol",
+       "elo": -10.0,
+       "category": "team_news",
+       "reason": "Koizumi Yoshio out (key player)",
+       "source": "official: https://www.jleague.jp/news/article/35607/"
+      }
+     ],
      "market": {
       "p_home": 0.297,
       "p_draw": 0.255,
       "p_away": 0.448,
       "p_over_2_5": 0.632,
       "model_minus_market": {
-       "home": 0.077,
-       "draw": -0.004,
-       "away": -0.072
+       "home": 0.11,
+       "draw": -0.005,
+       "away": -0.105
       },
       "best_price": {
        "home": {
