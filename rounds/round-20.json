@@ -1357,6 +1357,26 @@
    "site_match_slug": "v-varen-nagasaki-vs-urawa-red-diamonds-2026-12-19",
    "score": "1-1",
    "called_it": false
+  },
+  {
+   "site_match_slug": "vissel-kobe-vs-yokohama-f-marinos-2026-12-19",
+   "score": "2-1",
+   "called_it": true
+  },
+  {
+   "site_match_slug": "kashima-antlers-vs-tokyo-verdy-2026-12-19",
+   "score": "2-1",
+   "called_it": true
+  },
+  {
+   "site_match_slug": "kawasaki-frontale-vs-kashiwa-reysol-2026-12-19",
+   "score": "4-0",
+   "called_it": true
+  },
+  {
+   "site_match_slug": "gamba-osaka-vs-machida-zelvia-2026-12-19",
+   "score": "1-0",
+   "called_it": false
   }
  ]
 }

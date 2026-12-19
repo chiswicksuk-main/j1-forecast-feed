@@ -1950,6 +1950,126 @@
     "p_draw": 0.247,
     "p_away": 0.527
    }
+  },
+  {
+   "round": 20,
+   "site_match_slug": "kashima-antlers-vs-tokyo-verdy-2026-12-19",
+   "home": "Kashima Antlers",
+   "away": "Tokyo Verdy",
+   "score": "2-1",
+   "kickoff_utc": "2026-12-19T06:00:00+00:00",
+   "model_issued_utc": "2026-12-19T00:31:23Z",
+   "model_source_commit": "58a61c2e8edf8bf4537e5d597be2e0f8ee8abbfe",
+   "market_captured_utc": "2026-12-19T05:25:31Z",
+   "model_rps": 0.08044200000000001,
+   "market_rps": 0.10969250000000003,
+   "model_probabilities": {
+    "p_home": 0.628,
+    "p_draw": 0.222,
+    "p_away": 0.15
+   },
+   "market_probabilities": {
+    "p_home": 0.568,
+    "p_draw": 0.251,
+    "p_away": 0.181
+   },
+   "issue_market_captured_utc": "2026-12-19T00:31:06Z",
+   "issue_market_rps": 0.11661799999999997,
+   "issue_market_probabilities": {
+    "p_home": 0.556,
+    "p_draw": 0.254,
+    "p_away": 0.19
+   }
+  },
+  {
+   "round": 20,
+   "site_match_slug": "vissel-kobe-vs-yokohama-f-marinos-2026-12-19",
+   "home": "Vissel Kobe",
+   "away": "Yokohama F. Marinos",
+   "score": "2-1",
+   "kickoff_utc": "2026-12-19T06:00:00+00:00",
+   "model_issued_utc": "2026-12-19T00:31:23Z",
+   "model_source_commit": "58a61c2e8edf8bf4537e5d597be2e0f8ee8abbfe",
+   "market_captured_utc": "2026-12-19T05:25:31Z",
+   "model_rps": 0.143293,
+   "market_rps": 0.20491299999999996,
+   "model_probabilities": {
+    "p_home": 0.519,
+    "p_draw": 0.246,
+    "p_away": 0.235
+   },
+   "market_probabilities": {
+    "p_home": 0.435,
+    "p_draw": 0.264,
+    "p_away": 0.301
+   },
+   "issue_market_captured_utc": "2026-12-19T00:31:06Z",
+   "issue_market_rps": 0.19327249999999999,
+   "issue_market_probabilities": {
+    "p_home": 0.449,
+    "p_draw": 0.263,
+    "p_away": 0.288
+   }
+  },
+  {
+   "round": 20,
+   "site_match_slug": "gamba-osaka-vs-machida-zelvia-2026-12-19",
+   "home": "Gamba Osaka",
+   "away": "Machida Zelvia",
+   "score": "1-0",
+   "kickoff_utc": "2026-12-19T07:00:00+00:00",
+   "model_issued_utc": "2026-12-19T00:31:23Z",
+   "model_source_commit": "58a61c2e8edf8bf4537e5d597be2e0f8ee8abbfe",
+   "market_captured_utc": "2026-12-19T05:25:31Z",
+   "model_rps": 0.3719961202443685,
+   "market_rps": 0.35845573008410175,
+   "model_probabilities": {
+    "p_home": 0.271,
+    "p_draw": 0.267,
+    "p_away": 0.461
+   },
+   "market_probabilities": {
+    "p_home": 0.276,
+    "p_draw": 0.286,
+    "p_away": 0.439
+   },
+   "issue_market_captured_utc": "2026-12-19T00:31:06Z",
+   "issue_market_rps": 0.36686899999999995,
+   "issue_market_probabilities": {
+    "p_home": 0.273,
+    "p_draw": 0.274,
+    "p_away": 0.453
+   }
+  },
+  {
+   "round": 20,
+   "site_match_slug": "kawasaki-frontale-vs-kashiwa-reysol-2026-12-19",
+   "home": "Kawasaki Frontale",
+   "away": "Kashiwa Reysol",
+   "score": "4-0",
+   "kickoff_utc": "2026-12-19T07:00:00+00:00",
+   "model_issued_utc": "2026-12-19T00:31:23Z",
+   "model_source_commit": "58a61c2e8edf8bf4537e5d597be2e0f8ee8abbfe",
+   "market_captured_utc": "2026-12-19T05:25:31Z",
+   "model_rps": 0.23511553381683248,
+   "market_rps": 0.3039139999999999,
+   "model_probabilities": {
+    "p_home": 0.407,
+    "p_draw": 0.25,
+    "p_away": 0.344
+   },
+   "market_probabilities": {
+    "p_home": 0.332,
+    "p_draw": 0.266,
+    "p_away": 0.402
+   },
+   "issue_market_captured_utc": "2026-12-19T00:31:06Z",
+   "issue_market_rps": 0.3298399901796505,
+   "issue_market_probabilities": {
+    "p_home": 0.311,
+    "p_draw": 0.26,
+    "p_away": 0.43
+   }
   }
  ]
 }
