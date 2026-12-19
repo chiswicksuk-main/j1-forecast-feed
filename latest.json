@@ -1,6 +1,6 @@
 {
  "schema": "jls-forecast-feed/1",
- "created_utc": "2026-12-19T10:25:30Z",
+ "created_utc": "2026-12-19T12:24:51Z",
  "data_through_jst": "2026-12-19 16:03",
  "model": {
   "name": "J League Scout forecaster",
@@ -268,8 +268,8 @@
   "note": "10 events in the latest snapshot, 0 attached. Club names resolved, but none of those fixtures are still upcoming: JEF United Chiba vs Cerezo Osaka (2026-12-19 13:03 JST); Kyoto Purple Sanga vs Fagiano Okayama (2026-12-19 13:03 JST); Mito HollyHock vs FC Tokyo (2026-12-19 14:00 JST); Nagoya Grampus vs Hiroshima Sanfrecce FC (2026-12-19 14:00 JST); Avispa Fukuoka vs Shimizu S Pulse (2026-12-19 14:30 JST); V-Varen Nagasaki vs Urawa Red Diamonds (2026-12-19 14:30 JST); Kashima Antlers vs Tokyo Verdy (2026-12-19 15:00 JST); Vissel Kobe vs Yokohama F Marinos (2026-12-19 15:00 JST); Gamba Osaka vs FC Machida Zelvia (2026-12-19 16:00 JST); Kawasaki Frontale vs Kashiwa Reysol (2026-12-19 16:00 JST)."
  },
  "status": {
-  "model_run_utc": "2026-12-19T10:25:30Z",
-  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/50475983630",
+  "model_run_utc": "2026-12-19T12:24:51Z",
+  "run_url": "https://github.com/chiswicksuk-main/j1-forecast/actions/runs/50486950108",
   "odds_fetched_utc": "2026-12-19T05:25:31Z",
   "odds_note": "10 events in the latest snapshot, 0 attached. Club names resolved, but none of those fixtures are still upcoming: JEF United Chiba vs Cerezo Osaka (2026-12-19 13:03 JST); Kyoto Purple Sanga vs Fagiano Okayama (2026-12-19 13:03 JST); Mito HollyHock vs FC Tokyo (2026-12-19 14:00 JST); Nagoya Grampus vs Hiroshima Sanfrecce FC (2026-12-19 14:00 JST); Avispa Fukuoka vs Shimizu S Pulse (2026-12-19 14:30 JST); V-Varen Nagasaki vs Urawa Red Diamonds (2026-12-19 14:30 JST); Kashima Antlers vs Tokyo Verdy (2026-12-19 15:00 JST); Vissel Kobe vs Yokohama F Marinos (2026-12-19 15:00 JST); Gamba Osaka vs FC Machida Zelvia (2026-12-19 16:00 JST); Kawasaki Frontale vs Kashiwa Reysol (2026-12-19 16:00 JST).",
   "team_news_sync": {
@@ -6805,7 +6805,7 @@
    "projected_points": 71.0,
    "projected_gd": 37.9,
    "p_title": 0.1991,
-   "p_top3": 0.6422,
+   "p_top3": 0.6421,
    "p_relegation": 0.0
   },
   {
@@ -6874,8 +6874,8 @@
    "points_now": 31,
    "projected_points": 61.8,
    "projected_gd": 13.3,
-   "p_title": 0.0124,
-   "p_top3": 0.121,
+   "p_title": 0.0125,
+   "p_top3": 0.1211,
    "p_relegation": 0.0
   },
   {
@@ -6960,7 +6960,7 @@
    "projected_gd": -13.5,
    "p_title": 0.0,
    "p_top3": 0.0002,
-   "p_relegation": 0.0857
+   "p_relegation": 0.0856
   },
   {
    "team": "JEF United Chiba",
@@ -10217,22 +10217,6 @@
   {
    "round": 20,
    "date_jst": "2026-12-19",
-   "site_match_slug": "kawasaki-frontale-vs-kashiwa-reysol-2026-12-19",
-   "home": "Kawasaki Frontale",
-   "away": "Kashiwa Reysol",
-   "p_home": 0.407,
-   "p_draw": 0.25,
-   "p_away": 0.344,
-   "model_call": "Open game",
-   "score": "4-0",
-   "result": "Home win",
-   "called_it": true,
-   "p_on_result": 0.407,
-   "forecast_source": "published"
-  },
-  {
-   "round": 20,
-   "date_jst": "2026-12-19",
    "site_match_slug": "gamba-osaka-vs-machida-zelvia-2026-12-19",
    "home": "Gamba Osaka",
    "away": "Machida Zelvia",
@@ -10244,6 +10228,22 @@
    "result": "Home win",
    "called_it": false,
    "p_on_result": 0.271,
+   "forecast_source": "published"
+  },
+  {
+   "round": 20,
+   "date_jst": "2026-12-19",
+   "site_match_slug": "kawasaki-frontale-vs-kashiwa-reysol-2026-12-19",
+   "home": "Kawasaki Frontale",
+   "away": "Kashiwa Reysol",
+   "p_home": 0.407,
+   "p_draw": 0.25,
+   "p_away": 0.344,
+   "model_call": "Open game",
+   "score": "4-0",
+   "result": "Home win",
+   "called_it": true,
+   "p_on_result": 0.407,
    "forecast_source": "published"
   }
  ],
