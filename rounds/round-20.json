@@ -1327,5 +1327,36 @@
    }
   }
  ],
- "results": []
+ "results": [
+  {
+   "site_match_slug": "kyoto-sanga-vs-fagiano-okayama-2026-12-19",
+   "score": "5-1",
+   "called_it": true
+  },
+  {
+   "site_match_slug": "jef-united-chiba-vs-cerezo-osaka-2026-12-19",
+   "score": "1-0",
+   "called_it": true
+  },
+  {
+   "site_match_slug": "nagoya-grampus-vs-sanfrecce-hiroshima-2026-12-19",
+   "score": "0-4",
+   "called_it": true
+  },
+  {
+   "site_match_slug": "mito-hollyhock-vs-fc-tokyo-2026-12-19",
+   "score": "0-0",
+   "called_it": false
+  },
+  {
+   "site_match_slug": "avispa-fukuoka-vs-shimizu-s-pulse-2026-12-19",
+   "score": "1-1",
+   "called_it": false
+  },
+  {
+   "site_match_slug": "v-varen-nagasaki-vs-urawa-red-diamonds-2026-12-19",
+   "score": "1-1",
+   "called_it": false
+  }
+ ]
 }
